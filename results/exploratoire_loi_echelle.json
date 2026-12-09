@@ -1,0 +1,108 @@
+{
+ "n_points": 903,
+ "n_objets": 60,
+ "modeles": {
+  "nul (constante par horizon ≈ lh seul)": {
+   "coefficients": [
+    0.492,
+    1.191
+   ],
+   "ecart_abs_median_cv_dex": 1.207,
+   "facteur_median_cv": 16.09,
+   "part_a_facteur_2_cv": 0.113
+  },
+  "v1 libre (a, b, c, d)": {
+   "coefficients": [
+    0.475,
+    -1.472,
+    1.466,
+    -0.011
+   ],
+   "ecart_abs_median_cv_dex": 0.443,
+   "facteur_median_cv": 2.77,
+   "part_a_facteur_2_cv": 0.348
+  },
+  "rapport seul : a + k·log10(H/L)": {
+   "coefficients": [
+    0.459,
+    1.479
+   ],
+   "ecart_abs_median_cv_dex": 0.44,
+   "facteur_median_cv": 2.75,
+   "part_a_facteur_2_cv": 0.351
+  },
+  "rapport + log10(stations)": {
+   "coefficients": [
+    0.94,
+    1.343,
+    -0.578
+   ],
+   "ecart_abs_median_cv_dex": 0.444,
+   "facteur_median_cv": 2.78,
+   "part_a_facteur_2_cv": 0.362
+  },
+  "rapport + log10(n mesures)": {
+   "coefficients": [
+    1.424,
+    1.297,
+    -0.662
+   ],
+   "ecart_abs_median_cv_dex": 0.436,
+   "facteur_median_cv": 2.73,
+   "part_a_facteur_2_cv": 0.373
+  },
+  "rapport + stations + n mesures + méthode": {
+   "coefficients": [
+    1.232,
+    1.277,
+    0.139,
+    -0.633,
+    0.223
+   ],
+   "ecart_abs_median_cv_dex": 0.433,
+   "facteur_median_cv": 2.71,
+   "part_a_facteur_2_cv": 0.38
+  }
+ },
+ "dispersion_rapport_seul": {
+  "variance_totale": 0.561,
+  "part_entre_objets": 0.303,
+  "part_dans_objet": 0.697
+ },
+ "pente_k_IC95": [
+  1.411,
+  1.479,
+  1.543
+ ],
+ "b_plus_c_IC95": [
+  -0.174,
+  -0.025,
+  0.131
+ ],
+ "residus_par_rapport": {
+  "[-3;-1[": {
+   "n": 10,
+   "residu_median": 0.914
+  },
+  "[-1;0[": {
+   "n": 164,
+   "residu_median": -0.069
+  },
+  "[0;1[": {
+   "n": 362,
+   "residu_median": -0.184
+  },
+  "[1;2[": {
+   "n": 221,
+   "residu_median": 0.143
+  },
+  "[2;3[": {
+   "n": 96,
+   "residu_median": 0.238
+  },
+  "[3;6[": {
+   "n": 50,
+   "residu_median": -0.24
+  }
+ }
+}
