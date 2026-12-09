@@ -1,0 +1,56 @@
+{
+ "A": {
+  "cachee": "2004-2008",
+  "n_ajustement": 6759,
+  "n_cache": 1403,
+  "7p": {
+   "A2": 4.73e-14,
+   "rms_ajustement": 0.3545,
+   "erreur_mediane": 1.465,
+   "erreur_p95": 2.998
+  },
+  "6p": {
+   "A2": 0.0,
+   "rms_ajustement": 0.3543,
+   "erreur_mediane": 0.57,
+   "erreur_p95": 1.62
+  },
+  "gain_7p": 0.39
+ },
+ "B": {
+  "cachee": "2011-2015",
+  "n_ajustement": 5102,
+  "n_cache": 3060,
+  "7p": {
+   "A2": -1.67e-13,
+   "rms_ajustement": 0.3978,
+   "erreur_mediane": 3.144,
+   "erreur_p95": 4.049
+  },
+  "6p": {
+   "A2": 0.0,
+   "rms_ajustement": 0.3998,
+   "erreur_mediane": 0.686,
+   "erreur_p95": 1.313
+  },
+  "gain_7p": 0.22
+ },
+ "C": {
+  "cachee": "2019-2021",
+  "n_ajustement": 4463,
+  "n_cache": 3699,
+  "7p": {
+   "A2": -1.027e-13,
+   "rms_ajustement": 0.3311,
+   "erreur_mediane": 3.114,
+   "erreur_p95": 4.174
+  },
+  "6p": {
+   "A2": 0.0,
+   "rms_ajustement": 0.3316,
+   "erreur_mediane": 1.068,
+   "erreur_p95": 1.945
+  },
+  "gain_7p": 0.34
+ }
+}

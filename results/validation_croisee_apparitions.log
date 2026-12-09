@@ -1,0 +1,46 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+  A 7p it0: rms=0.4179" gardées 6759/6759 A2=-4.297e-15
+  A 7p it1: rms=0.4096" gardées 6759/6759 A2=4.752e-15
+  A 7p it2: rms=0.3545" gardées 6721/6759 A2=4.006e-14
+  A 7p it3: rms=0.3545" gardées 6721/6759 A2=4.607e-14
+  A 7p it4: rms=0.3545" gardées 6721/6759 A2=4.710e-14
+  A 7p it5: rms=0.3545" gardées 6721/6759 A2=4.725e-14
+  A 7p it6: rms=0.3545" gardées 6721/6759 A2=4.730e-14
+  A 6p it0: rms=0.4179" gardées 6759/6759 A2=0.000e+00
+  A 6p it1: rms=0.4097" gardées 6759/6759 A2=0.000e+00
+  A 6p it2: rms=0.3545" gardées 6721/6759 A2=0.000e+00
+  A 6p it3: rms=0.3543" gardées 6721/6759 A2=0.000e+00
+  A 6p it4: rms=0.3543" gardées 6721/6759 A2=0.000e+00
+  A 6p it5: rms=0.3543" gardées 6721/6759 A2=0.000e+00
+  A 6p it6: rms=0.3543" gardées 6721/6759 A2=0.000e+00
+{"A": {"cachee": "2004-2008", "n_ajustement": 6759, "n_cache": 1403, "7p": {"A2": 4.73e-14, "rms_ajustement": 0.3545, "erreur_mediane": 1.465, "erreur_p95": 2.998}, "6p": {"A2": 0.0, "rms_ajustement": 0.3543, "erreur_mediane": 0.57, "erreur_p95": 1.62}, "gain_7p": 0.39}}
+  B 7p it0: rms=0.4779" gardées 5102/5102 A2=-1.774e-13
+  B 7p it1: rms=0.4616" gardées 5102/5102 A2=-1.822e-13
+  B 7p it2: rms=0.3981" gardées 5065/5102 A2=-1.670e-13
+  B 7p it3: rms=0.3978" gardées 5065/5102 A2=-1.670e-13
+  B 7p it4: rms=0.3978" gardées 5065/5102 A2=-1.670e-13
+  B 7p it5: rms=0.3978" gardées 5065/5102 A2=-1.670e-13
+  B 7p it6: rms=0.3978" gardées 5065/5102 A2=-1.670e-13
+  B 6p it0: rms=0.4779" gardées 5102/5102 A2=0.000e+00
+  B 6p it1: rms=0.4636" gardées 5102/5102 A2=0.000e+00
+  B 6p it2: rms=0.4001" gardées 5065/5102 A2=0.000e+00
+  B 6p it3: rms=0.3998" gardées 5065/5102 A2=0.000e+00
+  B 6p it4: rms=0.3998" gardées 5065/5102 A2=0.000e+00
+  B 6p it5: rms=0.3998" gardées 5065/5102 A2=0.000e+00
+  B 6p it6: rms=0.3998" gardées 5065/5102 A2=0.000e+00
+{"B": {"cachee": "2011-2015", "n_ajustement": 5102, "n_cache": 3060, "7p": {"A2": -1.67e-13, "rms_ajustement": 0.3978, "erreur_mediane": 3.144, "erreur_p95": 4.049}, "6p": {"A2": 0.0, "rms_ajustement": 0.3998, "erreur_mediane": 0.686, "erreur_p95": 1.313}, "gain_7p": 0.22}}
+  C 7p it0: rms=0.3741" gardées 4463/4463 A2=-1.016e-13
+  C 7p it1: rms=0.3530" gardées 4463/4463 A2=-1.022e-13
+  C 7p it2: rms=0.3311" gardées 4452/4463 A2=-1.027e-13
+  C 7p it3: rms=0.3311" gardées 4452/4463 A2=-1.027e-13
+  C 7p it4: rms=0.3311" gardées 4452/4463 A2=-1.027e-13
+  C 7p it5: rms=0.3311" gardées 4452/4463 A2=-1.027e-13
+  C 7p it6: rms=0.3311" gardées 4452/4463 A2=-1.027e-13
+  C 6p it0: rms=0.3741" gardées 4463/4463 A2=0.000e+00
+  C 6p it1: rms=0.3534" gardées 4463/4463 A2=0.000e+00
+  C 6p it2: rms=0.3316" gardées 4452/4463 A2=0.000e+00
+  C 6p it3: rms=0.3316" gardées 4452/4463 A2=0.000e+00
+  C 6p it4: rms=0.3316" gardées 4452/4463 A2=0.000e+00
+  C 6p it5: rms=0.3316" gardées 4452/4463 A2=0.000e+00
+  C 6p it6: rms=0.3316" gardées 4452/4463 A2=0.000e+00
+{"C": {"cachee": "2019-2021", "n_ajustement": 4463, "n_cache": 3699, "7p": {"A2": -1.027e-13, "rms_ajustement": 0.3311, "erreur_mediane": 3.114, "erreur_p95": 4.174}, "6p": {"A2": 0.0, "rms_ajustement": 0.3316, "erreur_mediane": 1.068, "erreur_p95": 1.945}, "gain_7p": 0.34}}

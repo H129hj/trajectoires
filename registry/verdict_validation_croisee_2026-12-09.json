@@ -1,0 +1,29 @@
+{
+ "apparitions_ou_7p_gagne": [],
+ "date_utc": "2026-12-09T11:58:32+00:00",
+ "fichier_source": "results/validation_croisee_apparitions.json",
+ "lecture": "avec deux apparitions, A2 n'est pas identifiable : la dérive en t² se confond avec le mouvement moyen (A2 ajusté : +4,7e−14, −16,7e−14, −10,3e−14 contre −2,75e−14 sur trois apparitions). Ce test mesure l'identifiabilité de A2, pas la réalité de l'effet ; il ne réfute pas A1, mais il retire à A1 l'appui d'une validation croisée.",
+ "objet": "Validation croisée par apparition de Yarkovsky (registry/prereg_validation_croisee_2026-12-09.json)",
+ "resultats": {
+  "A": {
+   "A2_7p": 4.73e-14,
+   "cachee": "2004-2008",
+   "err_6p": 0.57,
+   "err_7p": 1.465
+  },
+  "B": {
+   "A2_7p": -1.67e-13,
+   "cachee": "2011-2015",
+   "err_6p": 0.686,
+   "err_7p": 3.144
+  },
+  "C": {
+   "A2_7p": -1.027e-13,
+   "cachee": "2019-2021",
+   "err_6p": 1.068,
+   "err_7p": 3.114
+  }
+ },
+ "sha256_source": "0fddaa8d60ceb47edde230549f2c47439bd315054d0b4ca335675af294fb83da",
+ "verdict": "réfuté : le modèle à 7 paramètres prédit plus mal l'apparition cachée sur les 3 apparitions"
+}
