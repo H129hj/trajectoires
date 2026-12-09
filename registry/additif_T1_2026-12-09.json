@@ -1,0 +1,8 @@
+{
+ "consequence": "les cellules exclues sont des cas où la prédiction aurait été très mauvaise ; leur exclusion flatte la loi. Sur 29 cellules éligibles, l'effet maximal est de faire basculer quelques cellules : le verdict de la v2 (75,9 % pour 70 % requis) reste fragile à ce titre.",
+ "correction_prevue": "quand une durée n'ajoute rien après la première nuit, relancer la détermination initiale (grille ou Gauss) sur l'arc courant au lieu de repartir d'une solution de 3 h ; le défaut est une dépendance à la méthode, pas à l'objet.",
+ "date_utc": "2026-12-09T13:59:56+00:00",
+ "diagnostic": "2025 SH85 et 2025 UF10 n'ont aucune mesure entre 3 h et 2 jours ; l'ajustement à 4 jours (puis 8, 16, 32) part alors de la solution de la grille de 3 h, fausse de ≈ 100° (rms d'ajustement 364 000″ dès la première itération sur UF10), diverge, et l'intégration s'arrête (fonction de position hors de son intervalle).",
+ "objet": "Additif au verdict T1 (registry/verdict_loi_precision_2026-12-09.json) : les 6 exclusions « NoneType » ne sont pas neutres",
+ "statut_verdict": "inchangé dans le registre ; lecture : corroboré avec réserve"
+}
