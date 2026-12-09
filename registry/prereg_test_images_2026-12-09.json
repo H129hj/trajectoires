@@ -1,0 +1,48 @@
+{
+ "date_utc": "2026-12-09T15:14:07+00:00",
+ "objet": "Test de la chaîne image (pixels ZTF -> nos positions) sur des quadrants-nuits jamais vus",
+ "question": "Nos positions, mesurées nous-mêmes sur des images ZTF récentes, sont-elles justes (contre JPL Horizons), meilleures que le catalogue livré par ZTF, complètes, et leur incertitude annoncée est-elle honnête ?",
+ "developpement": "champ 520 c11 q4, 3 poses (results/images_essai1.json) : 18/18 objets, erreur médiane 0,040″ contre 0,145″ ZTF, écart type des résidus normalisés 1,56. Ce champ est exclu du tirage",
+ "regle": {
+  "longitudes_ecliptiques": [
+   80,
+   90,
+   100,
+   110,
+   120,
+   130,
+   140,
+   150,
+   160,
+   170
+  ],
+  "jd_min": 2461010.0,
+  "jd_max": 2461100.0,
+  "seeing_max": 3.0,
+  "poses_max_par_nuit": 3,
+  "quadrants_nuits": 8,
+  "objets_min": 3,
+  "v_max": 19.5,
+  "graine": 20261209
+ },
+ "unite": "objet connu × pose ; seuls comptent les objets dans le cadre (à plus de 20 pixels du bord) dont Horizons rend la position",
+ "inflation_incertitude": 1.56,
+ "hypotheses": {
+  "H1": "justesse : erreur médiane de nos positions contre Horizons ≤ 0,08″ (deux fois la valeur de développement)",
+  "H2": "meilleur que la base : sur les paires trouvées sans ambiguïté par les deux chaînes, test de Wilcoxon apparié unilatéral, p < 0,05 en faveur de nos positions",
+  "H3": "rappel : au moins 90 % des objets éligibles trouvés à moins de 4″",
+  "H4": "honnêteté : écart type des résidus normalisés, divisés par 1,56, dans [0,8 ; 1,25]"
+ },
+ "complements": "intervalles par bootstrap sur les quadrants-nuits (les poses d'une même nuit sont corrélées) pour la médiane et la part de paires gagnées ; décalage d'horloge estimé et son intervalle",
+ "limites_connues": [
+  "Horizons a sa propre incertitude (faible pour les objets numérotés)",
+  "objets V < 19,5 seulement : la justesse à la limite de détection n'est pas testée",
+  "une seule source d'images (ZTF)"
+ ],
+ "ordre": "écrit et poussé avant tout téléchargement d'image des quadrants de test ; seules les métadonnées IRSA du champ de développement et SkyBoT ont été lues",
+ "empreintes": {
+  "src/trajectoires/images.py": "4080d1eda5c22f3360b030655db2dbdab7ce4cab4a419b46e7cce3df0a27cfed",
+  "pipeline/35_essai_images.py": "e76afe471b52dcc5ce568ddcbf85bc0432b6e0b16fa1fadfac7ac7d218720be6",
+  "pipeline/36_test_images.py": "b4bc29a2baed44c954e2d484768f866ceb19f4462d73a80cf131c6c59cc1c95a"
+ }
+}

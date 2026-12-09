@@ -36,8 +36,8 @@ def _get(url, nom, timeout=300):
 # ---------- 1. poses ----------
 def poses(ra, dec, jd_min, jd_max):
     q = urllib.parse.urlencode({"POS": f"{ra},{dec}", "ct": "csv", "WHERE": f"obsjd>{jd_min} AND obsjd<{jd_max}",
-                                "COLUMNS": "field,ccdid,qid,filtercode,filefracday,obsjd,exptime,maglimit,seeing"})
-    f = _get(f"{IRSA}/search/ztf/products/sci?{q}", f"poses_{ra}_{dec}_{jd_min}_{jd_max}.csv")
+                                "COLUMNS": "field,ccdid,qid,filtercode,filefracday,obsjd,exptime,maglimit,seeing,ra,dec"})
+    f = _get(f"{IRSA}/search/ztf/products/sci?{q}", f"poses2_{ra}_{dec}_{jd_min}_{jd_max}.csv")
     return list(csv.DictReader(io.StringIO(f.read_text())))
 
 
