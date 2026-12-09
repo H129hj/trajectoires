@@ -21,6 +21,7 @@ SCEAUX = {
     "verdict_iter5_T5ab_2026-12-09.json": "1c6bd289decefa768d39d68d4633949899a2c0c0d3462227ad814895552094db",
     "verdict_O3_2026-12-09.json": "9337edacb3a3f96c66ce6e6ee71bdc053eaae37a09e2aa9f47a5d80d977a38ae",
     "verdict_O1bis_2026-12-09.json": "4357146df65ff2e947bdeaf6348f28d5ee109c0a6c5fe4665bee08f51c3bc38f",
+    "prereg_loi_precision_2026-12-09.json": "6d003e2afb379728baa21e1732b51d92d837d0504ac221e8fa780ae92dd2c3aa",
     "additif_audit_2026-12-09.json": "c4a80b7485a6552b4b8cba9149b02fd756ca785323e1c0f69751a3705e69aece",
 }
 
