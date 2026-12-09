@@ -3,6 +3,7 @@
 | Document | Contenu |
 | --- | --- |
 | [Spécification](https://claude.ai/artifact/LJPpvt8fmUp6AvjsMwNtbT) | définitions, périmètre, données, chaîne, méthode, protocole, objectifs O1 à O7, énoncés E1 à E6, risques, feuille de route |
+| [decouvertes.md](decouvertes.md) | découvertes astronomiques et de méthode, avec preuve et statut |
 | [decisions.md](decisions.md) | journal des décisions de méthode, avec motif mesuré |
 | [eda.md](eda.md) | analyse exploratoire des données brutes (16 figures dans `results/eda/`) |
 | [mapping-ia-humain.md](mapping-ia-humain.md) | story map, carte des compétences, points d'appel à l'humain |
