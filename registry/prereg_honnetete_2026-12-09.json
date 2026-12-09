@@ -1,0 +1,133 @@
+{
+ "objet": "Honnêteté de l'incertitude annoncée par un ajustement, testée contre les vraies observations futures, sur tout géocroiseur",
+ "question": "Quand l'ajustement annonce une ellipse d'erreur à 95 %, la vraie position future tombe-t-elle dedans 95 fois sur 100 ? Généralisation agnostique du constat fait sur Apophis (erreurs corrélées par station et par nuit, facteur 3,55).",
+ "objets": [
+  "2025 RG5",
+  "2025 RH2",
+  "2025 RK1",
+  "2025 RL3",
+  "2025 RM1",
+  "2025 RS5",
+  "2025 RW4",
+  "2025 RY1",
+  "2025 SC42",
+  "2025 SE3",
+  "2025 SE4",
+  "2025 SE7",
+  "2025 SJ15",
+  "2025 SK2",
+  "2025 SM",
+  "2025 SN3",
+  "2025 SO6",
+  "2025 SS1",
+  "2025 ST20",
+  "2025 SV",
+  "2025 SW",
+  "2025 SX14",
+  "2025 SX21",
+  "2025 SY2",
+  "2025 TD12",
+  "2025 TO8",
+  "2025 TR11",
+  "2025 TT2",
+  "2025 TZ",
+  "2025 TZ2",
+  "2025 UA4",
+  "2025 UB3",
+  "2025 UB5",
+  "2025 UE12",
+  "2025 UF4",
+  "2025 UG2",
+  "2025 UG5",
+  "2025 UO43",
+  "2025 UO6",
+  "2025 UQ3",
+  "2025 UQ4",
+  "2025 UT12",
+  "2025 UT9",
+  "2025 UU3",
+  "2025 UV",
+  "2025 UW7",
+  "2025 UX6",
+  "2025 UZ4",
+  "2025 VA4",
+  "2025 VB7",
+  "2025 VC5",
+  "2025 VF1",
+  "2025 VG1",
+  "2025 VH1",
+  "2025 VM1",
+  "2025 VP",
+  "2025 VQ1",
+  "2025 VU2",
+  "2025 WT3",
+  "2025 XH3",
+  "2025 SF4",
+  "2025 SK15",
+  "2025 SJ27",
+  "2025 SE29",
+  "2025 SL29",
+  "2025 SB33",
+  "2025 SW36",
+  "2025 SC38",
+  "2025 SC79",
+  "2025 SG81",
+  "2025 SH85",
+  "2025 TK11",
+  "2025 UW2",
+  "2025 UA3",
+  "2025 UN3",
+  "2025 UY5",
+  "2025 UF10",
+  "2025 US14",
+  "2025 VT1",
+  "2025 VW1"
+ ],
+ "durees_j": [
+  2,
+  4,
+  8,
+  16,
+  32
+ ],
+ "classes_horizon_j": [
+  [
+   0.5,
+   2
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   7,
+   30
+  ],
+  [
+   30,
+   100
+  ],
+  [
+   100,
+   1000000000.0
+  ]
+ ],
+ "processus": 8,
+ "mesure": "d² = rᵀ S⁻¹ r par observation future, S = J V Jᵀ + rms²·I ; couverture = part des d² ≤ 5,991 (χ² à 2 degrés, 95 %) ; une valeur par objet et par durée (moyenne pondérée des cellules), puis moyenne sur les objets",
+ "hypotheses": {
+  "H1": "l'ellipse FORMELLE (erreurs indépendantes) est trop petite : couverture moyenne < 85 % pour chacune des durées 4, 8 et 16 jours. Réfutée si l'une d'elles atteint 85 %.",
+  "H2": "l'ellipse ROBUSTE (sandwich, blocs station × nuit) est honnête : couverture moyenne dans [85 ; 99] % pour chacune des durées 4, 8 et 16 jours. Réfutée sinon."
+ },
+ "ordre": "lancé après le téléchargement des 20 objets de test de la loi de précision ; aucune couverture n'a été calculée avant ce préenregistrement",
+ "limites_connues": [
+  "le sandwich est instable avec peu de blocs (arcs de quelques nuits)",
+  "vérité = mesure MPC avec son propre bruit, modélisé par rms²·I",
+  "biais de survie de l'univers"
+ ],
+ "empreintes": {
+  "pipeline/28_honnetete_incertitude.py": "267155f06a25c2ae43b1a59a6e9155b07b4f07732ec70ca0fdca5b5233cda0a5",
+  "src/trajectoires/corps_neuf.py": "ffe88832cb0cf9c958868e111c28ffbc6e6349e82ad9c1db1d3a6774a53ef5f5",
+  "src/trajectoires/yarkovsky.py": "13995d3cce9fe88bfe538913e0d7bca8a2597dd2e607adb8f41eea34d8441430",
+  "src/trajectoires/orbite.py": "7294318b5502b1ec4660c9846254d6dc218cbff6d2833d43a9768a65dee828bf"
+ }
+}
