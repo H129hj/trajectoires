@@ -93,4 +93,46 @@ L'inventaire des sources publiques (API, formats, licences) est en section 6.
 
 ## 6. Sources publiques
 
-Section complétée par l'inventaire des sources (en cours).
+Inventaire vérifié le 09/12/2026 sur la documentation officielle. Accès libre et sans clé, sauf mention contraire. Aucune licence n'est indiquée par le MPC ; les limites de débit ne sont pas documentées, ce qui ne veut pas dire qu'il n'y en a pas.
+
+### À obtenir (DOIT)
+
+| Source | Accès | Ce qu'elle apporte | Question |
+| --- | --- | --- | --- |
+| MPC, observations [`get-obs`](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-obs/) au format **ADES** | API JSON | `rmsra` / `rmsdec`, catalogue (`astcat`), programme, `trkid` / `trksub` (tracklets), drapeau de découverte | incertitudes réelles, blocs station-nuit, indépendance de la vérité |
+| MPC, [`query-identifier`](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/query-identifier/) | API, 100 désignations par requête | lignées de désignations (provisoire → numérotée) | dédoublonner, relier une nuit à l'objet retrouvé |
+| JPL [SBDB](https://ssd-api.jpl.nasa.gov/doc/sbdb.html) et [SBDB Query](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html) | API JSON | orbite et covariance JPL par objet ; population de tirage reproductible | vérité indépendante, univers élargi |
+| JPL [Scout](https://ssd-api.jpl.nasa.gov/doc/scout.html) | API JSON, objets de la NEOCP, fenêtre de 30 jours | orbites échantillonnées d'un arc court, `sigma-pos` | **le concurrent direct** : notre méthode contre celle du JPL, sur les mêmes nuits |
+| JPL [Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html) | API | éphémérides de tout objet numéroté | contrôler la propagation |
+| [Tables de débiaisage d'Eggl et al. 2020](https://ssd.jpl.nasa.gov/ftp/ssd/debias/) | archive de 9,4 Mo | correction du biais de chaque catalogue d'étoiles | biais systématiques (Q3) |
+| Schéma de poids de [Vereš et al. 2017](https://arxiv.org/abs/1703.03479) | article ; implémentation dans [layup](https://layup.readthedocs.io/) | poids par station, date, magnitude | pondérer quand l'ADES n'a pas d'incertitude |
+
+### Utile (PEUT)
+
+| Source | Ce qu'elle apporte |
+| --- | --- |
+| Archives de la NEOCP (`neocp_obs_archive`, `neocp_prev_des`, tables répliquées du MPC) et [`get-obs-neocp`](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-obs-neocp/) | des tracklets d'une seule nuit, y compris d'objets jamais retrouvés : la réponse au biais de survie |
+| ESA [NEOCC](https://neo.ssa.esa.int/computer-access) (interface expérimentale) | orbites, covariances et résidus `.rwo` indépendants du JPL |
+| MPC [`get-orb`](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-orb/), [`cnd`](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/cnd/) (quasi-doublons), [`obscodes`](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/obscodes/) (types de station) | orbite MPC de référence, nettoyage, géométrie des stations à jour |
+| [Gaia DR3, objets du système solaire](https://www.cosmos.esa.int/web/gaia/dr3) | 23 millions de positions sans biais de catalogue, pour mesurer nos vraies erreurs |
+| [digest2](https://arxiv.org/abs/1904.09188) du MPC | score « est-ce un géocroiseur ? » d'un tracklet : une méthode naïve de plus |
+| Rubin / LSST (station X05) | astrométrie de relevé moderne, déjà dans `get-obs` |
+| [Find_Orb, `sigma.txt`](https://projectpluto.com/sigma.txt) | incertitudes de repli par station |
+
+**Inutiles ici** : Sentry (risque d'impact), radar (sauf pour Apophis), NEO Surveyor (pas de données avant 2027), météo de nuit (aucune source publique liée aux observations : on la dérive de la géométrie, section 4).
+
+### Pièges
+
+- **Temps.** L'ADES est en UTC, CAD en TDB, Horizons au choix ; le format 80 colonnes arrondit le temps à environ 0,9 s.
+- **Une API qui répond 200 peut être vide ou en erreur** (CAD, Scout, Horizons, et le MPC, comme vu sur O1-bis) : contrôler le contenu avant de le mettre en cache.
+- **Ne pas pénaliser deux fois** les mesures d'une même nuit : certains résidus publiés sont déjà corrigés de √N.
+- **Débiaisage.** Les tables d'Eggl corrigent l'astrométrie publiée, selon le champ `astcat`.
+- **Désignations.** Formes packées et non packées coexistent ; les observations d'une désignation secondaire sont rattachées à la primaire.
+
+## 7. Ordre de marche proposé
+
+1. Garder les nuages et rejouer O3, O1 et O1-bis avec un rang de Mahalanobis (Q4) : tout le reste en dépend.
+2. Télécharger l'ADES des 60 corps neufs, et calculer le drapeau « station de vérité partagée ».
+3. Préenregistrer la série suivante (section 5) ; tirer environ 270 objets d'un univers SBDB enregistré.
+4. Ajouter Scout comme second concurrent, à côté du grand cercle.
+5. Construire un jeu NEOCP « une seule nuit, dont des objets perdus » pour mesurer le biais de survie.
