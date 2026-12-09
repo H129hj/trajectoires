@@ -400,3 +400,74 @@ def teste_grille(des, fenetre=1.0, horizons=(1, 3, 7, 30), dossier=INTERIM / 'gr
                         err_meilleure_arcmin=round(err(vec(ra[:1], de[:1])[0]), 3), err_centre_arcmin=round(err(cm), 3),
                         err_grand_cercle_arcmin=round(err(grand_cercle(nuit, o[j][1])), 3)))
     return dict(des=des, fenetre_j=fenetre, n_nuit=len(nuit), arc_h=round((nuit[-1][1] - nuit[0][1]) * 24, 2), methode='grille', **info, cibles=res)
+
+
+def grille_adaptative(nuit, Rn, sig0=0.5, n1=(36, 31), n2=(30, 30), iters=6, ess_min=30, zooms_max=6, n_ech=1200):
+    """Itération 4 de la méthode grille (décision D-15).
+
+    Deux corrections, diagnostiquées sur la porte O3 réfutée :
+    1. σ = max(sig0, √(χ²min/ddl)) (gonflé seulement si le χ² l'exige, à la Birge), avec le χ²min de la grille LA PLUS FINE.
+       La version 3 prenait le χ² de la grille grossière, très loin du minimum à 24 h.
+       Avec moins de 4 degrés de liberté, σ = sig0.
+    2. Zoom adaptatif : on raffine autour des nœuds de log-poids > −25 tant que la taille d'échantillon
+       effective 1/Σw² reste sous ess_min, au plus zooms_max fois.
+    sig0 = 0,5″ : bruit a priori d'une mesure (ordre de grandeur de l'astrométrie moderne ; rms d'Apophis 0,38″).
+    """
+    t0 = nuit[0][1]; O = Rn[0]; Ov = (terre(t0 + 1e-3) - terre(t0 - 1e-3)) / 2e-3
+    att0 = attr_initial(nuit); m = 2 * len(nuit); ddl = m - 6
+    d = np.array([1e-7, 1e-7, 1e-6, 1e-6])
+
+    def passe(lr, rd):
+        LR, RD = np.meshgrid(lr, rd, indexing='ij'); rho, rdot = np.exp(LR.ravel()), RD.ravel(); N = len(rho)
+        att = np.tile(att0, (N, 1))
+        for _ in range(iters):
+            A5 = np.concatenate([att[:, None]] + [att[:, None] + np.eye(4)[k] * d[k] for k in range(4)], 1).reshape(-1, 4)
+            X = etat_attr(A5, np.repeat(rho, 5), np.repeat(rdot, 5), t0, O, Ov)
+            c2, E = chi2_nuage(X, nuit, Rn, t0); E = E.reshape(N, 5, -1)
+            J = (E[:, 1:] - E[:, :1]) / d[None, :, None]; r0 = E[:, 0]
+            H = np.einsum('nim,njm->nij', J, J); g = np.einsum('nim,nm->ni', J, r0)
+            att = att - np.linalg.solve(H + 1e-9 * np.eye(4), g[..., None])[..., 0]
+        X = etat_attr(att, rho, rdot, t0, O, Ov)
+        c2, _ = chi2_nuage(X, nuit, Rn, t0)
+        ok = admissible(X, t0) & np.isfinite(c2)
+        return rho, rdot, att, c2, H, ok, X
+
+    def poids(c2, H, ok, sig):
+        ld = -0.5 * np.linalg.slogdet(H / sig**2 + 1e-12 * np.eye(4))[1]
+        lw = np.where(ok, -c2 / (2 * sig**2) + ld, -np.inf); return lw - lw.max()
+
+    def bruit(c2, ok):
+        cmin = float(c2[ok].min() if ok.any() else c2.min())
+        return cmin, (sig0 if ddl < 4 else max(sig0, math.sqrt(cmin / ddl)))   # χ² en arcsec² : √(χ²/ddl) estime σ
+
+    lo_l, hi_l, lo_r, hi_r = np.log(1e-3), np.log(5.0), -0.03, 0.03
+    lr = np.linspace(lo_l, hi_l, n1[0]); rd = np.linspace(lo_r, hi_r, n1[1])
+    rho, rdot, att, c2, H, ok, X = passe(lr, rd)
+    cmin, sig = bruit(c2, ok)
+    lw = poids(c2, H, ok, sig); w = np.exp(lw); w /= w.sum()
+    zooms = 0
+    while zooms < zooms_max and (zooms == 0 or 1.0 / (w**2).sum() < ess_min):
+        sel = lw > -25
+        lrs, rds = np.log(rho[sel]), rdot[sel]
+        pl, pr = lr[1] - lr[0], rd[1] - rd[0]
+        lr = np.linspace(max(lrs.min() - pl, lo_l), min(lrs.max() + pl, hi_l), n2[0])
+        rd = np.linspace(max(rds.min() - pr, lo_r), min(rds.max() + pr, hi_r), n2[1])
+        rho, rdot, att, c2, H, ok, X = passe(lr, rd)
+        cmin, sig = bruit(c2, ok)
+        lw = poids(c2, H, ok, sig); w = np.exp(lw); w /= w.sum()
+        zooms += 1
+    ess = 1.0 / (w**2).sum()
+    k = rng.choice(len(w), size=n_ech, p=w)
+    dl, dr = lr[1] - lr[0], rd[1] - rd[0]
+    rho_s = np.exp(np.log(rho[k]) + rng.uniform(-dl / 2, dl / 2, n_ech)); rdot_s = rdot[k] + rng.uniform(-dr / 2, dr / 2, n_ech)
+    cov = np.linalg.inv(H[k] / sig**2 + 1e-12 * np.eye(4))
+    L = np.linalg.cholesky(cov + 1e-30 * np.eye(4))
+    att_s = att[k] + np.einsum('nij,nj->ni', L, rng.normal(size=(n_ech, 4)))
+    Xs = etat_attr(att_s, rho_s, rdot_s, t0, O, Ov)
+    keep = admissible(Xs, t0); Xs = Xs[keep]
+    ib = np.argmax(w)
+    info = dict(methode='grille4', sigma=round(sig, 3), ddl=ddl, chi2_min=round(cmin, 2), zooms=zooms, ess=round(float(ess), 1),
+                n_ech=int(keep.sum()), zoom=[float(np.exp(lr[0])), float(np.exp(lr[-1])), float(rd[0]), float(rd[-1])],
+                rho_med=float(np.median(rho_s[keep])), part_admissible=round(float(keep.mean()), 3))
+    grille_adaptative.dernier = dict(rho=rho, rdot=rdot, w=w, ok=ok, lr=lr, rd=rd)
+    return t0, Xs, X[ib], info
