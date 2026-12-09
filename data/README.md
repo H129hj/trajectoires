@@ -1,0 +1,23 @@
+# Données
+
+| Dossier | Contenu | Versionné | Recréer |
+| --- | --- | --- | --- |
+| `raw/` | mesures brutes telles que téléchargées, jamais retouchées à la main | oui | se remplit tout seul : `corps_neuf.obs_objet` télécharge et met en cache un objet absent |
+| `external/` | éphémérides planétaires JPL DE440s (31 Mo) | non | `make data` |
+| `interim/` | nuages de points `.npy` des bancs (rang de la vérité, visuels) | non | relancer `pipeline/04` ou `pipeline/13` |
+| `processed/` | états ajustés d'Apophis `etat_<coupure JD>.json` (t0, x, covariance, rms) | oui | `make apophis` |
+
+## Fiche des données brutes
+
+| Fichier | Source | Récupéré | Contenu | Usage |
+| --- | --- | --- | --- | --- |
+| `apophis_obs.json` | [MPC get-obs](https://data.minorplanetcenter.net/api/get-obs) | 09/12/2026 | astrométrie d'Apophis 2004-2026 (OBS80 80 colonnes, ADES, XML) | ajustement et validation |
+| `obs_2025_*.json` | MPC get-obs | 09/12/2026 | 23 géocroiseurs découverts en 2025 (banc de réglage) | bancs réels et synthétiques |
+| `neo_recents.json` | [JPL SBDB Query](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html) | 09/12/2026 | géocroiseurs récents : q, e, i, H, arc, nombre d'obs | tirage des bancs |
+| `ObsCodes.html` | [MPC ObsCodes](https://minorplanetcenter.net/iau/lists/ObsCodes.html) | 09/12/2026 | longitude et constantes de parallaxe de chaque station | position des observateurs |
+| `jpl_cad_2029.json` | [JPL CAD API](https://ssd-api.jpl.nasa.gov/doc/cad.html) | 09/12/2026 | approche d'Apophis du 13/04/2029 selon le JPL | comparaison seulement |
+| `horizons_2026.txt` | [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) | 09/12/2026 | position d'Apophis le 01/01/2026 | comparaison seulement |
+
+Règle d'aveugle : les 20 objets tirés pour O1 (`registry/prereg_2026-12-09.json`) n'ont aucune observation dans `raw/` avant le lancement d'O1. L'EDA les exclut aussi de `neo_recents.json`.
+
+Limites connues : les lignes satellite, radar et roving (types s, S, r, R, v, V, x, X) sont écartées à la lecture ; la table des secondes intercalaires de `orbite.py` vaut à partir de 1999.
