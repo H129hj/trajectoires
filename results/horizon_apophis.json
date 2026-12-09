@@ -1,0 +1,258 @@
+{
+ "n_tirages": 200,
+ "graine": 20261209,
+ "rms_arcsec": 0.36329083522423855,
+ "A2": -2.7501182731232633e-14,
+ "sigma_A2_robuste": 2.5887469276844127e-15,
+ "sigma_A2_formel": 7.283030209848166e-16,
+ "covariances": {
+  "robuste": [
+   {
+    "date": "2021-05-20 (dernière mesure au sol)",
+    "jd": 2459355.5,
+    "sigma_axes_km": [
+     12.395,
+     5.935,
+     1.181
+    ],
+    "sigma_dist_terre_km": 10.26,
+    "dist_terre_med_km": 25416376.2
+   },
+   {
+    "date": "2028-01-01",
+    "jd": 2461771.5,
+    "sigma_axes_km": [
+     20.76,
+     5.083,
+     1.724
+    ],
+    "sigma_dist_terre_km": 18.282,
+    "dist_terre_med_km": 43988370.0
+   },
+   {
+    "date": "2029-04-12",
+    "jd": 2462238.5,
+    "sigma_axes_km": [
+     16.037,
+     3.446,
+     1.288
+    ],
+    "sigma_dist_terre_km": 3.885,
+    "dist_terre_med_km": 995788.1
+   },
+   {
+    "date": "2029-04-13 21:46 (rencontre)",
+    "jd": 2462240.407,
+    "sigma_axes_km": [
+     16.179,
+     4.11,
+     1.027
+    ],
+    "sigma_dist_terre_km": 15.399,
+    "dist_terre_med_km": 38027.9
+   },
+   {
+    "date": "2029-04-15",
+    "jd": 2462241.5,
+    "sigma_axes_km": [
+     103.414,
+     7.853,
+     2.655
+    ],
+    "sigma_dist_terre_km": 5.014,
+    "dist_terre_med_km": 579257.0
+   },
+   {
+    "date": "2030-01-01",
+    "jd": 2462502.5,
+    "sigma_axes_km": [
+     67688.422,
+     576.841,
+     15.062
+    ],
+    "sigma_dist_terre_km": 44558.512,
+    "dist_terre_med_km": 59336441.5
+   },
+   {
+    "date": "2033-01-01",
+    "jd": 2463598.5,
+    "sigma_axes_km": [
+     342242.386,
+     509.635,
+     356.796
+    ],
+    "sigma_dist_terre_km": 67743.69,
+    "dist_terre_med_km": 275354353.1
+   },
+   {
+    "date": "2036-04-13",
+    "jd": 2464797.5,
+    "sigma_axes_km": [
+     654931.644,
+     1562.311,
+     147.484
+    ],
+    "sigma_dist_terre_km": 645909.222,
+    "dist_terre_med_km": 50372471.4
+   },
+   {
+    "date": "2040-01-01",
+    "jd": 2466154.5,
+    "sigma_axes_km": [
+     946786.048,
+     3293.743,
+     352.446
+    ],
+    "sigma_dist_terre_km": 296746.469,
+    "dist_terre_med_km": 262794142.3
+   },
+   {
+    "date": "2045-01-01",
+    "jd": 2467981.5,
+    "sigma_axes_km": [
+     1010640.047,
+     4297.937,
+     465.656
+    ],
+    "sigma_dist_terre_km": 666332.039,
+    "dist_terre_med_km": 84822738.3
+   },
+   {
+    "date": "2050-01-01",
+    "jd": 2469807.5,
+    "sigma_axes_km": [
+     1152708.965,
+     6106.311,
+     351.229
+    ],
+    "sigma_dist_terre_km": 766587.029,
+    "dist_terre_med_km": 165018281.5
+   }
+  ],
+  "formelle": [
+   {
+    "date": "2021-05-20 (dernière mesure au sol)",
+    "jd": 2459355.5,
+    "sigma_axes_km": [
+     4.322,
+     1.338,
+     0.704
+    ],
+    "sigma_dist_terre_km": 3.166,
+    "dist_terre_med_km": 25416375.5
+   },
+   {
+    "date": "2028-01-01",
+    "jd": 2461771.5,
+    "sigma_axes_km": [
+     7.558,
+     1.292,
+     0.757
+    ],
+    "sigma_dist_terre_km": 7.058,
+    "dist_terre_med_km": 43988372.4
+   },
+   {
+    "date": "2029-04-12",
+    "jd": 2462238.5,
+    "sigma_axes_km": [
+     3.627,
+     1.159,
+     0.811
+    ],
+    "sigma_dist_terre_km": 1.305,
+    "dist_terre_med_km": 995788.5
+   },
+   {
+    "date": "2029-04-13 21:46 (rencontre)",
+    "jd": 2462240.407,
+    "sigma_axes_km": [
+     3.594,
+     1.38,
+     0.642
+    ],
+    "sigma_dist_terre_km": 3.449,
+    "dist_terre_med_km": 38027.7
+   },
+   {
+    "date": "2029-04-15",
+    "jd": 2462241.5,
+    "sigma_axes_km": [
+     23.131,
+     3.919,
+     1.093
+    ],
+    "sigma_dist_terre_km": 1.331,
+    "dist_terre_med_km": 579257.0
+   },
+   {
+    "date": "2030-01-01",
+    "jd": 2462502.5,
+    "sigma_axes_km": [
+     15195.912,
+     296.675,
+     4.19
+    ],
+    "sigma_dist_terre_km": 10002.355,
+    "dist_terre_med_km": 59336387.5
+   },
+   {
+    "date": "2033-01-01",
+    "jd": 2463598.5,
+    "sigma_axes_km": [
+     76801.273,
+     215.703,
+     24.978
+    ],
+    "sigma_dist_terre_km": 15203.414,
+    "dist_terre_med_km": 275354277.3
+   },
+   {
+    "date": "2036-04-13",
+    "jd": 2464797.5,
+    "sigma_axes_km": [
+     146959.763,
+     89.345,
+     76.4
+    ],
+    "sigma_dist_terre_km": 144935.066,
+    "dist_terre_med_km": 50372948.1
+   },
+   {
+    "date": "2040-01-01",
+    "jd": 2466154.5,
+    "sigma_axes_km": [
+     212467.77,
+     200.282,
+     171.32
+    ],
+    "sigma_dist_terre_km": 66588.32,
+    "dist_terre_med_km": 262793890.2
+   },
+   {
+    "date": "2045-01-01",
+    "jd": 2467981.5,
+    "sigma_axes_km": [
+     226813.191,
+     293.964,
+     199.989
+    ],
+    "sigma_dist_terre_km": 149559.504,
+    "dist_terre_med_km": 84822207.4
+   },
+   {
+    "date": "2050-01-01",
+    "jd": 2469807.5,
+    "sigma_axes_km": [
+     259211.301,
+     370.324,
+     172.308
+    ],
+    "sigma_dist_terre_km": 172378.989,
+    "dist_terre_med_km": 165018847.2
+   }
+  ]
+ },
+ "amplification_2028_2030": 3260.5,
+ "hypothese": "amplification ≥ 10 : tenue"
+}
