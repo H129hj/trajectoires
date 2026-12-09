@@ -62,11 +62,11 @@ Tout a été réalisé le 09/12/2026 par Hugo avec l'IA (`docs/mapping-ia-humain
 
 | Id | Tâche | Preuve |
 | --- | --- | --- |
-| F01 | Dépôt git, conventions de commit, attributs, dépendances épinglées | `f2f766e` |
-| F02 | Arborescence data / src / pipeline / results / registry / docs | `a420de9` |
-| F03 | Paquet installable, Makefile du pipeline | `8232ee1`, `7d4faec` |
-| F04 | CI (tests à chaque push), pre-commit, modèles de PR et d'issue, `CONTRIBUTING.md` | `b574dec`, `0fb5fce` |
-| F05 | Règle d'or du registre : jamais réécrit, additifs datés, empreintes testées | `daadb6c`, `16f509c`, `39ef730` |
+| F01 | Dépôt git, conventions de commit, attributs, dépendances épinglées | `e0b3a0b` |
+| F02 | Arborescence data / src / pipeline / results / registry / docs | `60f3c5b` |
+| F03 | Paquet installable, Makefile du pipeline | `785bf0f`, `f99275d` |
+| F04 | CI (tests à chaque push), pre-commit, modèles de PR et d'issue, `CONTRIBUTING.md` | `db1ea65`, `e8d0e75` |
+| F05 | Règle d'or du registre : jamais réécrit, additifs datés, empreintes testées | `f63db10`, `9b6ca2e`, `513bdb0` |
 | F06 | Tags annotés de chaque jalon (10 tags) | `git tag` |
 | F07 | Journal des décisions D-01 à D-18 | `docs/decisions.md` |
 | F08 | Gos des itérations 4 et 5 | D-14, D-18 |
@@ -75,38 +75,38 @@ Tout a été réalisé le 09/12/2026 par Hugo avec l'IA (`docs/mapping-ia-humain
 
 | Id | Tâche | Preuve |
 | --- | --- | --- |
-| F10 | Objectifs SMART et préenregistrement du 09/12 | `1197b3a` |
+| F10 | Objectifs SMART et préenregistrement du 09/12 | `f8dfe3f` |
 | F11 | Rôles, RACI, backlog, planning, risques | ce fichier |
 | F12 | Spec, deck d'oral, page visuelle | liens du README |
-| F13 | EDA complète (16 figures) | `435a0b3` |
-| F14 | Débats contradictoires D1 à D5 et verdicts | `c35a5ef` |
-| F15 | Fiche des données, règle d'aveugle | `b95f631` |
-| F16 | Découvertes et statuts, alignés sur l'audit | `8efb6e2`, `fef1acc` |
-| F17 | Correction de la fausse période cachée « 2021-2026 » | `8e1d4b0` |
-| F18 | Cartographie IA / humain | `08d3f82` |
-| F19 | Audit adversarial demandé, constats suivis | `df13e22`, `docs/audit/2026-12-09.md` |
+| F13 | EDA complète (16 figures) | `65793c7` |
+| F14 | Débats contradictoires D1 à D5 et verdicts | `f4e313f` |
+| F15 | Fiche des données, règle d'aveugle | `3f25bd3` |
+| F16 | Découvertes et statuts, alignés sur l'audit | `1033113`, `e3faee5` |
+| F17 | Correction de la fausse période cachée « 2021-2026 » | `08daa2d` |
+| F18 | Cartographie IA / humain | `dfb6e94` |
+| F19 | Audit adversarial demandé, constats suivis | `ae22c00`, `docs/audit/2026-12-09.md` |
 
 ### Mahmoud : programmeur
 
 | Id | Tâche | Preuve |
 | --- | --- | --- |
-| F20 | Moteur d'orbite de zéro (temps, stations, lumière, 12 corps, relativité) | `b25aa9f` |
-| F21 | Ajustement robuste d'Apophis | `1a6731f` |
-| F22 | Méthode corps neuf : attribuable, région admissible, grille | `7cf8b66` |
-| F23 | Grille adaptative (itération 4) et erreurs systématiques (itération 5) | `3873686`, `5198c3f` |
-| F24 | Tests : temps, rang, région admissible, blanchiment, régressions | `16f509c` |
-| F25 | Script de verdict versionné, gelé avant O1-bis | `9692093` |
+| F20 | Moteur d'orbite de zéro (temps, stations, lumière, 12 corps, relativité) | `84b90e0` |
+| F21 | Ajustement robuste d'Apophis | `c76e6e9` |
+| F22 | Méthode corps neuf : attribuable, région admissible, grille | `864dfca` |
+| F23 | Grille adaptative (itération 4) et erreurs systématiques (itération 5) | `5442975`, `1e2b2ee` |
+| F24 | Tests : temps, rang, région admissible, blanchiment, régressions | `9b6ca2e` |
+| F25 | Script de verdict versionné, gelé avant O1-bis | `a506482` |
 
 ### Dimitri : data scientist
 
 | Id | Tâche | Preuve |
 | --- | --- | --- |
-| F30 | Bancs réels et synthétiques, porte O3 (itérations 3 et 4) | `df1efc0`, `7e8d107`, `b81463b`, `9feb1b1` |
-| F31 | Test à l'aveugle O1 et son verdict | `f681c56`, `a2a7381` |
-| F32 | Yarkovsky : sceau 2029, comparaison au JPL, pondération, catalogues, validation croisée, fin d'arc | `a1faade`, `0148e82` à `9898f5a` |
-| F33 | Banc biaisé de l'itération 5 (T5a, T5b) | `2adf28f` |
-| F34 | Diagnostic des échecs à 24 h (erreur sur ρ̇) | `ada0c87` |
-| F35 | Structure mathématique mesurée, preuve E6 | `141aa52`, `36528b1` |
+| F30 | Bancs réels et synthétiques, porte O3 (itérations 3 et 4) | `8a8312b`, `e2e2273`, `0a2bbd2`, `60c1234` |
+| F31 | Test à l'aveugle O1 et son verdict | `b947a72`, `17d97d7` |
+| F32 | Yarkovsky : sceau 2029, comparaison au JPL, pondération, catalogues, validation croisée, fin d'arc | `92ed923`, `d1fb3a2` à `cfc1ebd` |
+| F33 | Banc biaisé de l'itération 5 (T5a, T5b) | `166d53f` |
+| F34 | Diagnostic des échecs à 24 h (erreur sur ρ̇) | `95ffef7` |
+| F35 | Structure mathématique mesurée, preuve E6 | `2357e00`, `94e2fba` |
 
 ## À faire, par rôle
 
