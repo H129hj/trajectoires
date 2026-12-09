@@ -27,14 +27,23 @@ for phase, mk in (('apprentissage', 'o'), ('test', 's')):
                            color=COUL[k], alpha=0.35 if phase == 'apprentissage' else 0.9,
                            edgecolors='none' if phase == 'apprentissage' else '#171717', linewidths=0.6)
 arc = np.logspace(math.log10(0.01), math.log10(35), 200)
+f2 = REGISTRY / 'loi_precision_v2_scellee_2026-12-09.json'
+C2 = json.load(open(f2))['coefficients'] if f2.exists() else None
 for k, (lo, h) in enumerate(H_REPR.items()):
     la, lh = np.log10(arc), math.log10(h)
-    ax.plot(arc, 10 ** (q[0] + q[1] * la + q[2] * lh + q[3] * la * lh), color=COUL[k], lw=2.2, label=NOMS[lo])
-for y, txt in ((3600, '1°'), (60, '1′'), (1, '1″')):
+    v1 = 10 ** (q[0] + q[1] * la + q[2] * lh + q[3] * la * lh)
+    if C2:
+        lin = C2['a'] + C2['b'] * la + C2['c'] * lh
+        v2 = np.minimum(np.sqrt(10 ** (2 * C2['log10_plancher']) + 10 ** (2 * lin)), 648000)
+        ax.plot(arc, v1, color=COUL[k], lw=1, ls='--', alpha=0.6)
+        ax.plot(arc, v2, color=COUL[k], lw=2.4, label=NOMS[lo])
+    else:
+        ax.plot(arc, v1, color=COUL[k], lw=2.2, label=NOMS[lo])
+for y, txt in ((648000, '180°'), (3600, '1°'), (60, '1′'), (1, '1″')):
     ax.axhline(y, color='#8f8f8f', lw=0.7, ls=':'); ax.text(0.011, y * 1.15, txt, color='#5c5c5c', fontsize=9)
 ax.set_xscale('log'); ax.set_yscale('log')
 ax.set_xlabel('durée réellement observée (jours)'); ax.set_ylabel('erreur de la position prédite (secondes d\'arc)')
-ax.set_title('Loi de précision : erreur réelle contre durée observée\nronds : 60 objets d\'apprentissage · carrés : 20 objets jamais vus · traits : loi scellée', fontsize=11)
+ax.set_title('Loi de précision : erreur réelle contre durée observée\nronds : 60 objets d\'apprentissage · carrés : 20 objets jamais vus\ntraits pleins : loi v2 (plancher de bruit 0,42″) · pointillés : loi v1', fontsize=11)
 ax.legend(title='horizon de prédiction', fontsize=9, title_fontsize=9, loc='upper right', frameon=False)
 ax.grid(True, which='major', color='#e6e6e6', lw=0.6)
 for s in ('top', 'right'):

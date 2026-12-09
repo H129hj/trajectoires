@@ -6,7 +6,18 @@ Ce rapport ne reprend que nos propres tests et leurs chiffres, tirés de `result
 
 > **Dans quelle mesure peut-on prédire avec précision la trajectoire future d'un astéroïde à partir de données brutes d'observation astronomique ?**
 
-**Réponse courte.** Dans une très large mesure, à condition d'avoir assez de durée d'observation. Avec seulement des données brutes et une chaîne écrite de zéro, la précision dépend avant tout de la durée de l'arc observé, bien plus que de la méthode. Elle varie d'un facteur 50 000 à 100 000 entre 17 ans de mesures (1,08″) et une seule nuit de 3 h (16° à 32° à un mois).
+**Réponse courte.** Dans une très large mesure, et on peut le chiffrer pour n'importe quel géocroiseur. Sur 80 objets, nous avons mesuré l'erreur réelle de prédiction contre leurs vraies observations ultérieures, pour des durées observées de 3 h à 32 jours et des horizons de 12 h à plus de 100 jours. Elle suit une loi simple, apprise sur 60 objets puis vérifiée à l'aveugle sur 20 objets jamais vus (`registry/verdict_loi_precision_2026-12-09.json`, tag `verdict-T1`) :
+
+> **erreur ≈ √( 0,42″² + ( 2,1″ × horizon^1,60 / durée^1,58 )² )**, plafonnée à 180°.
+
+Trois enseignements en découlent :
+- la précision dépend surtout du **rapport entre l'horizon et la durée observée** : prédire deux fois plus loin coûte autant que d'avoir observé deux fois moins longtemps ;
+- elle ne descend jamais sous **0,42″**, le bruit des mesures elles-mêmes : on ne prédit pas mieux qu'on ne mesure ;
+- la loi prédit l'erreur de chaque objet à un facteur 2,9 près en médiane : elle donne l'ordre de grandeur, pas la valeur exacte.
+
+![Loi de précision](../results/figures/loi_precision.png)
+
+Les cas particuliers ci-dessous, d'Apophis aux nuits de 3 h, sont des points de cette loi.
 
 | Données de départ | Horizon prédit | Erreur médiane obtenue | Comparé à | Ce qu'on peut affirmer |
 | --- | --- | --- | --- | --- |

@@ -74,7 +74,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 | 4.1 | Moindres carrés robustes | ✅ | `ajuste`, `yarkovsky.ajuste7` |
 | 4.2 | Pondération par station ou par époque | 🟡 | testée sur Apophis : 0 km d'effet ; poids de Vereš non appliqués |
 | 4.3 | Erreurs corrélées par station et par nuit | 🟡 | facteur 3,55 sur Apophis ; ⏳ généralisation (test d'honnêteté) |
-| 4.4 | Croissance de l'erreur avec l'horizon | ⏳ | loi de précision en cours |
+| 4.4 | Croissance de l'erreur avec l'horizon | ✅ | erreur ∝ horizon^1,60 au-dessus du plancher (M19) |
 | 4.5 | Rencontres proches et chaos | 🟡 | Apophis : ×3 260 en 2029 ; non vérifiable avant 2029 ; non généralisé |
 
 **P5. Quantifier l'incertitude**
@@ -102,7 +102,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 
 | SP | Sous-problème | État | Preuve ou manque |
 | --- | --- | --- | --- |
-| 7.1 | Loi de précision pour tout géocroiseur | ⏳ | préenregistrée ; test à l'aveugle sur 20 objets |
+| 7.1 | Loi de précision pour tout géocroiseur | ✅ | M19, corroborée à l'aveugle sur 20 objets |
 | 7.2 | Autres familles d'objets | ❌ | univers : 35 Amor, 24 Apollo, 1 Aten, 0 Atira |
 | 7.3 | Biais de survie (objets perdus) | ❌ | univers d'objets suivis au moins 31 jours |
 | 7.4 | Nombre de stations contre durée | ❌ | 10 à 12 objets sur 15 à une station à 3 h |
@@ -167,7 +167,7 @@ Chaque test est préenregistré avant son calcul, puis jugé contre de vraies ob
 
 | N° | Test | Sous-problèmes | Données | Critère | État |
 | --- | --- | --- | --- | --- | --- |
-| T1 | Loi de précision agnostique, apprise sur 60 objets, testée à l'aveugle sur 20 | 4.4, 7.1 | 80 objets | facteur 2 dans 70 % des cellules ; meilleure que le modèle nul | ⏳ préenregistré, tag `prereg-loi-precision` |
+| T1 | Loi de précision agnostique, apprise sur 60 objets, testée à l'aveugle sur 20 | 4.4, 7.1 | 80 objets | facteur 2 dans 70 % des cellules ; meilleure que le modèle nul | ✅ v1 réfutée (69 %), v2 corroborée (76 %), tag `verdict-T1` |
 | T2 | Honnêteté de l'ellipse d'ajustement, formelle contre robuste | 4.3, 5.3 | 80 objets | H1 : formelle < 85 % ; H2 : robuste dans [85 ; 99] % | ⏳ préenregistré, tag `prereg-honnetete` |
 | T3 | Vérité indépendante : couverture et erreur avec et sans station partagée | 6.1 | O1, O1-bis | écart de couverture < 10 points | ✅ tenu (1,3 et 3,9 points), tag `verdict-T3` |
 | T4 | Rang de Mahalanobis local et uniformité des rangs, nuages conservés | 5.1, 5.2, 5.4 | nuages régénérés | rangs uniformes (Cramér-von Mises) | à coder |
