@@ -60,8 +60,27 @@ THOR (Moeyens et al. 2021) et HelioLinC3D (`heliolinx`) pour la liaison. Stetzle
 
 - **Essai 0 (fait le 09/12) :** l'API ZTF et SkyBoT répondent sans compte. Il reste à mesurer la taille réelle d'une pose,
   à vérifier si les images de différence sont servies, et à écrire la règle de choix des champs.
-- **Essai 1 :** une nuit, un champ avec 3 à 5 objets connus de V < 19,5, de 4 à 8 poses. Volume **[E]** : de 0,3 à 1 Go,
-  beaucoup moins avec des découpes centrées sur les objets.
+- **Essai 1, fait le 09/12, sur un champ de développement** (`pipeline/35_essai_images.py`, `results/images_essai1.json`).
+  ZTF champ 520, CCD 11, quadrant 4, trois poses de décembre 2025 sur l'écliptique, une pose pesant 38 Mo **[M]**.
+  Ce qu'on a appris, dans l'ordre où on l'a appris :
+  1. Le détecteur par défaut de SEP ne descend qu'à G ≈ 19 : moins de 25 % des étoiles Gaia de G 19 à 20 sont trouvées,
+     et 3 astéroïdes sur 18 sont manqués. Le catalogue ZTF fait mieux, avec 71 % de complétude.
+  2. Le détecteur de manuel fait mieux que ZTF : 80 % de complétude, mesurée sur les étoiles Gaia de G 19 à 20.
+     Il convolue l'image par la PSF, la divise par le bruit filtré et garde les maxima locaux de la carte S/N.
+  3. Le seuil est fixé sans regarder les astéroïdes. On passe le détecteur sur l'image inversée, où toute détection est
+     du bruit. À 4,5 σ, on compte de 13 à 16 fausses détections par pose, environ 0,5 %.
+  4. La calibration se fait par régression des pixels vers le plan tangent, contre Gaia DR3 propagé à la date de la pose.
+     Le degré est choisi par validation croisée à 5 blocs. Sur des étoiles jamais vues, l'erreur médiane est de 0,033
+     à 0,055″, contre 0,07 à 0,12″ pour la calibration livrée par ZTF.
+  5. Résultat contre JPL Horizons : 18 objets sur 18 trouvés. Notre erreur médiane est de 0,040″, celle du catalogue
+     ZTF de 0,145″. Nos positions sont meilleures dans 78 % des paires (Wilcoxon p = 0,048).
+  6. Le décalage d'horloge estimé par les données vaut −11 s (IC −30 à +9 s), donc compatible avec zéro. Le milieu de
+     pose lu sur l'obturateur est le bon instant.
+  7. Défaut : l'incertitude annoncée est trop petite d'un facteur 1,56, comme pour les orbites (T2).
+- **Test, préenregistré** (`registry/prereg_test_images_2026-12-09.json`, tag `prereg-test-images`) : 8 quadrants-nuits
+  jamais vus, tirés par une règle à graine fixe sur l'écliptique, de décembre 2025 à février 2026. Quatre hypothèses :
+  justesse ≤ 0,08″, meilleur que ZTF, rappel ≥ 90 %, incertitude honnête une fois multipliée par 1,56.
+  La règle de lecture (`pipeline/37_verdict_images.py`) a été poussée avant les résultats.
 - **Essai 2 :** le même champ sur trois nuits, pour tester la liaison et nourrir notre chaîne d'orbite avec nos propres positions.
 
 ## Ce qu'on ne fera pas

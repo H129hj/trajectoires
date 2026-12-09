@@ -3,7 +3,7 @@ PY ?= .venv/bin/python
 P := pipeline
 BSP := data/external/de440s.bsp
 
-.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit horizon loi honnetete verite integrateur replication chaos labo agnostique tout
+.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit horizon loi honnetete verite integrateur replication chaos labo images agnostique tout
 
 help:
 	@grep -E '^[a-z0-9-]+:.*## ' Makefile | awk -F':.*## ' '{printf "  %-13s %s\n", $$1, $$2}'
@@ -112,6 +112,11 @@ chaos: $(BSP) ## croissance de l'erreur : puissance ou exponentielle (exploratoi
 
 labo: $(BSP) ## données du laboratoire visuel -> results/labo.json
 	$(PY) -u $(P)/34_labo_donnees.py > results/labo.log
+
+images: ## chaîne image ZTF : essai de développement, test préenregistré, verdict (≈ 700 Mo d'images)
+	$(PY) -u $(P)/35_essai_images.py
+	$(PY) -u $(P)/36_test_images.py > results/test_images.log
+	$(PY) $(P)/37_verdict_images.py
 
 agnostique: loi honnetete verite replication ## toute la partie agnostique (plusieurs heures)
 

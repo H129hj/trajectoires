@@ -52,6 +52,14 @@ Chaque ligne donne le rôle du script, ce qu'il produit, la cible `make` qui le 
 | `32_replication_loi.py` | réplication de la loi v2 sur 100 objets neufs | `results/loi_precision_replication.json` | `replication` | actif, scellé |
 | `33_croissance_chaos.py` | croissance de l'erreur : puissance ou exponentielle | `results/croissance_chaos.json` | `chaos` | exploratoire |
 
+## 4 bis. Chaîne image : nos propres positions sur des pixels ZTF
+
+| Script | Rôle | Sortie | make | Statut |
+|---|---|---|---|---|
+| `35_essai_images.py` | mise au point sur un champ de développement (détection, calibration Gaia, vérité Horizons) | `results/images_essai1.json` | `images` | exploratoire, scellé par le test |
+| `36_test_images.py` | test sur 8 quadrants-nuits jamais vus | `results/test_images.json` | `images` | actif, scellé |
+| `37_verdict_images.py` | règle de lecture du test, poussée avant les résultats | console | `images` | actif |
+
 ## 5. Mathématiques
 
 | Script | Rôle | make |
