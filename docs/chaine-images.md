@@ -88,3 +88,32 @@ THOR (Moeyens et al. 2021) et HelioLinC3D (`heliolinx`) pour la liaison. Stetzle
 Découvrir un géocroiseur inconnu pour de vrai. Il faudrait une cadence de plusieurs passages par nuit et un suivi rapide.
 Il faudrait aussi un code d'observatoire du MPC, et battre des relevés qui trient déjà tout en temps réel.
 Notre finalité est de **mesurer nous-mêmes, et de prouver la justesse de nos mesures** sur des objets connus.
+
+## Résultat du test (T12), scellé le 09/12
+
+`registry/verdict_test_images_2026-12-09.json`, tag `verdict-test-images`. Six quadrants-nuits sur huit, soit 14 poses.
+Les deux autres ont échoué au téléchargement (HTTP 408), avant tout calcul sur leurs pixels. La règle de lecture
+d'origine et sa version refactorisée rendent une sortie identique, octet pour octet.
+
+| Hypothèse | Seuil | Mesuré | Verdict |
+|---|---|---|---|
+| H1, justesse | ≤ 0,08″ | 0,087″ (IC 0,076 à 0,111) | réfutée, de peu |
+| H2, meilleur que ZTF | p < 0,05 | meilleur dans 81,7 % de 93 paires ; 0,087″ contre 0,176″ | **tenue**, p < 10⁻⁶ |
+| H3, rappel | ≥ 90 % | 82,2 % (97 sur 118) | réfutée |
+| H4, honnêteté | écart type dans [0,8 ; 1,25] | 2,87 | réfutée |
+
+**Diagnostic, exploratoire, fait après le verdict :**
+- **Les 21 objets manqués viennent tous d'un seul quadrant-nuit, le 10/02/2026.** Sa profondeur limite est de 16,7 à
+  18,1 mag au lieu d'environ 20,5 : il y avait des nuages ou la lune. Le catalogue ZTF en manque 19 sur 21. Notre règle
+  de tirage filtrait le seeing mais pas la profondeur : c'est **un défaut du protocole, pas de la chaîne**. Une fois
+  retirés les objets plus faibles que la profondeur de leur image, on trouve 94 objets sur 95 (98,9 %), et ZTF 91.
+- **H4 échoue à cause des queues, pas du cœur.** L'écart type robuste (MAD) des résidus normalisés vaut 0,67, mais
+  2 % dépassent 5 σ. La cause : quelques objets mêlés à une étoile ou très faibles, comme 2000 CA86, à 2,0 et 2,3″ sur
+  deux poses, où ZTF se trompe aussi sur l'une. Une incertitude honnête demande un modèle à queues épaisses (loi de
+  Student ou mélange) et un drapeau « source contaminée », pas un facteur d'inflation unique.
+- **Le transport du développement au test coûte un peu de justesse :** 0,040″ sur le champ de développement contre
+  0,087″ en test. Une partie vient d'objets plus rapides, jusqu'à 44″/h, qui laissent une traînée de 0,4″ en 30 s.
+
+**À corriger avant un second test :** la règle de tirage doit exiger une profondeur limite au moins 1 mag au-dessus des
+objets éligibles. Le modèle d'erreur doit avoir des queues épaisses. Le centroïde doit être adapté aux traînées.
+

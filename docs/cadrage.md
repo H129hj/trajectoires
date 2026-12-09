@@ -179,5 +179,5 @@ Chaque test est préenregistré avant son calcul, puis jugé contre de vraies ob
 | T9 | Grand tirage : ≈ 270 objets, Holm, uniformité | 6.3, 6.4, 7.2 | SBDB élargi | critères de T1 et T2 avec puissance de 80 % | à planifier |
 | T10 | Concurrent : Scout (JPL) sur les mêmes nuits | 6.5 | objets NEOCP en direct | erreur appariée contre Scout | données à collecter en direct |
 | T11 | Réplication de la loi v2 sur 100 objets neufs (juin-août 2025) | 6.2, 7.1 | SBDB été 2025 | critères de T1 | ✅ rendu, tag `verdict-replication` : **réfutée** (65,4 % des cellules), meilleure que le nul (C2 tenu), M22 |
-| T12 | Chaîne image : nos positions sur pixels ZTF, 8 quadrants-nuits jamais vus | 1.1, 1.3 | ZTF déc. 2025-fév. 2026 | justesse ≤ 0,08″, meilleur que ZTF, rappel ≥ 90 %, incertitude honnête | ⏳ préenregistré, tag `prereg-test-images`, calcul en cours |
+| T12 | Chaîne image : nos positions sur pixels ZTF, 8 quadrants-nuits jamais vus | 1.1, 1.3 | ZTF déc. 2025-fév. 2026 | justesse ≤ 0,08″, meilleur que ZTF, rappel ≥ 90 %, incertitude honnête | ✅ rendu, tag `verdict-test-images` : H2 tenue (0,087″ contre 0,176″ pour ZTF), H1, H3 et H4 réfutées, M24 |
 | T13 | Tournoi des algorithmes d'orbite, mêmes cas, tests appariés avec Holm | 3.x, 5.x | 15 objets d'apprentissage | gagnant et facteur décisif par ablation | ⏳ en cours |
