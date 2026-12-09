@@ -6,7 +6,7 @@ Ce rapport ne reprend que nos propres tests et leurs chiffres, tirés de `result
 
 > **Dans quelle mesure peut-on prédire avec précision la trajectoire future d'un astéroïde à partir de données brutes d'observation astronomique ?**
 
-**Réponse courte.** Dans une très large mesure, à condition d'avoir assez de durée d'observation. Avec seulement des données brutes et une chaîne écrite de zéro, la précision dépend avant tout de la durée de l'arc observé, bien plus que de la méthode. Elle varie d'un facteur supérieur à un million entre 17 ans de mesures et une seule nuit de 3 h.
+**Réponse courte.** Dans une très large mesure, à condition d'avoir assez de durée d'observation. Avec seulement des données brutes et une chaîne écrite de zéro, la précision dépend avant tout de la durée de l'arc observé, bien plus que de la méthode. Elle varie d'un facteur 50 000 à 100 000 entre 17 ans de mesures (1,08″) et une seule nuit de 3 h (16° à 32° à un mois).
 
 | Données de départ | Horizon prédit | Erreur médiane obtenue | Comparé à | Ce qu'on peut affirmer |
 | --- | --- | --- | --- | --- |
