@@ -47,7 +47,7 @@ docs/              rapport, pipeline, architecture, décisions, découvertes, au
 
 ## Pipeline et architecture
 
-- [docs/pipeline.md](docs/pipeline.md) : les 25 étapes, leurs entrées, sorties, cibles `make` et propriétaires.
+- [docs/pipeline.md](docs/pipeline.md) : toutes les étapes, leurs entrées, sorties, cibles `make` et propriétaires.
 - [docs/architecture.md](docs/architecture.md) : schémas C4 (contexte, conteneurs, composants), arborescence et protocole de scellement.
 
 ## Documents
