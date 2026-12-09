@@ -1,0 +1,127 @@
+{
+ "critere": "par strate : région à 95 % ≥ 85 % à J+1/2 et à J+30/60 ; région à 50 % dans [35 ; 65] % (registry/prereg_2026-12-09.json)",
+ "date_utc": "2026-12-09T11:37:40+00:00",
+ "exclusions": {
+  "2025 RS5 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 RY1 24h": "moins de 3 mesures",
+  "2025 RY1 3h": "moins de 3 mesures",
+  "2025 SO6 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 ST20 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 SY2 24h": "moins de 3 mesures",
+  "2025 SY2 3h": "moins de 3 mesures",
+  "2025 TR11 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 UQ3 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 UU3 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 VC5 24h": "moins de 3 mesures",
+  "2025 VC5 3h": "moins de 3 mesures",
+  "2025 VG1 24h": "moins de 3 mesures",
+  "2025 VG1 3h": "moins de 3 mesures",
+  "2025 VH1 3h": "moins de 3 mesures",
+  "2025 WT3 24h": "arc < 12 h (hors strate 24 h)"
+ },
+ "fichier_source": "results/aveugle_O1_resultats.json",
+ "lecture": "3 h corroboré ; 24 h réfuté (queues trop étroites sur données réelles alors que la porte synthétique tenait). Hypothèse : les régions de 24 h deviennent plus fines que les erreurs systématiques réelles (biais de station, catalogues), absentes du banc synthétique à bruit blanc.",
+ "note_exploratoire": "non prévu par le préenregistrement : l'unique objet de pré-découverte de la strate 24 h a 0 % de couverture à 95 % ; sans lui, 90,9 %. Ne change pas le verdict.",
+ "objectif": "O1 test à l'aveugle, 20 géocroiseurs, méthode grille_adaptative (itération 4)",
+ "sha256_source": "d17ca38fabc6a5d992d87b4a3e442cbf3dc2291463f1ae83a0b95764ba2d6c62",
+ "strates": {
+  "24h": {
+   "J+1/2": {
+    "c50": 0.5,
+    "c95": 0.75,
+    "ic50": [
+     0.125,
+     0.875
+    ],
+    "ic95": [
+     0.375,
+     1.0
+    ],
+    "n_cibles": 8,
+    "n_objets": 8
+   },
+   "J+30/60": {
+    "c50": 0.429,
+    "c95": 0.714,
+    "ic50": [
+     0.143,
+     0.857
+    ],
+    "ic95": [
+     0.429,
+     1.0
+    ],
+    "n_cibles": 7,
+    "n_objets": 7
+   },
+   "centre_meilleur_que_grand_cercle": 1.0,
+   "err_centre_med_arcmin": 0.64,
+   "err_grand_cercle_med_arcmin": 18.6,
+   "n_objets": 9,
+   "toutes": {
+    "c50": 0.56,
+    "c95": 0.8,
+    "ic50": [
+     0.174,
+     0.857
+    ],
+    "ic95": [
+     0.5,
+     1.0
+    ],
+    "n_cibles": 25,
+    "n_objets": 9
+   },
+   "verdict": "réfuté"
+  },
+  "3h": {
+   "J+1/2": {
+    "c50": 0.364,
+    "c95": 0.909,
+    "ic50": [
+     0.091,
+     0.636
+    ],
+    "ic95": [
+     0.727,
+     1.0
+    ],
+    "n_cibles": 11,
+    "n_objets": 11
+   },
+   "J+30/60": {
+    "c50": 0.077,
+    "c95": 1.0,
+    "ic50": [
+     0.0,
+     0.231
+    ],
+    "ic95": [
+     1.0,
+     1.0
+    ],
+    "n_cibles": 13,
+    "n_objets": 13
+   },
+   "centre_meilleur_que_grand_cercle": 0.244,
+   "err_centre_med_arcmin": 156.89,
+   "err_grand_cercle_med_arcmin": 34.93,
+   "n_objets": 15,
+   "toutes": {
+    "c50": 0.439,
+    "c95": 0.976,
+    "ic50": [
+     0.263,
+     0.596
+    ],
+    "ic95": [
+     0.925,
+     1.0
+    ],
+    "n_cibles": 41,
+    "n_objets": 15
+   },
+   "verdict": "corroboré prospectivement"
+  }
+ }
+}
