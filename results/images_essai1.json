@@ -1,0 +1,688 @@
+{
+ "champ": "ZTF 520 c11 q4",
+ "role": "développement (exploratoire)",
+ "poses": [
+  {
+   "pose": "20251219524051",
+   "filtre": "zg",
+   "jd_milieu_utc": 2461029.0242447,
+   "seeing": 2.061,
+   "calibration": {
+    "n_sources": 3144,
+    "n_etoiles": 957,
+    "n_faux_estime": 16,
+    "wcs_ztf": {
+     "rms": 0.1446,
+     "mediane": 0.1162
+    },
+    "validation_croisee": {
+     "1": {
+      "rms": 0.1579,
+      "mediane": 0.1029,
+      "rms_robuste": 0.1296
+     },
+     "2": {
+      "rms": 0.1072,
+      "mediane": 0.0507,
+      "rms_robuste": 0.0638
+     },
+     "3": {
+      "rms": 0.1058,
+      "mediane": 0.0494,
+      "rms_robuste": 0.0621
+     },
+     "4": {
+      "rms": 0.1059,
+      "mediane": 0.0498,
+      "rms_robuste": 0.0627
+     },
+     "5": {
+      "rms": 0.1059,
+      "mediane": 0.0497,
+      "rms_robuste": 0.0626
+     }
+    },
+    "degre": 3,
+    "etoiles_gardees": 903
+   },
+   "sigma_calibration_as": 0.0622,
+   "objets": [
+    {
+     "nom": "Hoshitori",
+     "V": 19.3,
+     "vitesse_as_h": [
+      5.669,
+      4.658
+     ],
+     "nous": {
+      "dra": -0.0574,
+      "dde": 0.1155,
+      "err": 0.129,
+      "second": 62.41,
+      "ambigu": false,
+      "snr": 19.5,
+      "sigma_as": 0.0766,
+      "z": [
+       -0.749,
+       1.507
+      ]
+     },
+     "ztf": {
+      "dra": 0.0508,
+      "dde": 0.1908,
+      "err": 0.1974,
+      "second": 20.91,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Cindygraber",
+     "V": 17.2,
+     "vitesse_as_h": [
+      -6.493,
+      -13.335
+     ],
+     "nous": {
+      "dra": 0.0079,
+      "dde": 0.032,
+      "err": 0.033,
+      "second": 20.81,
+      "ambigu": false,
+      "snr": 163.1,
+      "sigma_as": 0.0624,
+      "z": [
+       0.127,
+       0.513
+      ]
+     },
+     "ztf": {
+      "dra": 0.0655,
+      "dde": 0.1438,
+      "err": 0.158,
+      "second": 20.7,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "DeMuth",
+     "V": 19.0,
+     "vitesse_as_h": [
+      6.831,
+      -4.014
+     ],
+     "nous": {
+      "dra": 0.0675,
+      "dde": 0.026,
+      "err": 0.0724,
+      "second": 27.72,
+      "ambigu": false,
+      "snr": 36.0,
+      "sigma_as": 0.0668,
+      "z": [
+       1.011,
+       0.39
+      ]
+     },
+     "ztf": {
+      "dra": 0.2318,
+      "dde": 0.1004,
+      "err": 0.2527,
+      "second": 26.39,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Estrada",
+     "V": 19.4,
+     "vitesse_as_h": [
+      -0.808,
+      -0.753
+     ],
+     "nous": {
+      "dra": -0.142,
+      "dde": 0.0196,
+      "err": 0.1434,
+      "second": 34.67,
+      "ambigu": false,
+      "snr": 23.9,
+      "sigma_as": 0.0722,
+      "z": [
+       -1.967,
+       0.271
+      ]
+     },
+     "ztf": {
+      "dra": -0.059,
+      "dde": 0.084,
+      "err": 0.1026,
+      "second": 5.73,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Astaf'ev",
+     "V": 19.0,
+     "vitesse_as_h": [
+      3.881,
+      -2.783
+     ],
+     "nous": {
+      "dra": 0.0148,
+      "dde": -0.0223,
+      "err": 0.0268,
+      "second": 22.21,
+      "ambigu": false,
+      "snr": 35.1,
+      "sigma_as": 0.067,
+      "z": [
+       0.221,
+       -0.333
+      ]
+     },
+     "ztf": {
+      "dra": 0.1779,
+      "dde": 0.0559,
+      "err": 0.1865,
+      "second": 22.25,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "1991 AB",
+     "V": 17.9,
+     "vitesse_as_h": [
+      4.042,
+      9.125
+     ],
+     "nous": {
+      "dra": -0.0057,
+      "dde": -0.037,
+      "err": 0.0374,
+      "second": 25.86,
+      "ambigu": false,
+      "snr": 28.1,
+      "sigma_as": 0.0695,
+      "z": [
+       -0.083,
+       -0.532
+      ]
+     },
+     "ztf": {
+      "dra": 0.081,
+      "dde": 0.1328,
+      "err": 0.1555,
+      "second": 11.33,
+      "ambigu": false
+     }
+    }
+   ]
+  },
+  {
+   "pose": "20251221442778",
+   "filtre": "zg",
+   "jd_milieu_utc": 2461030.9429742,
+   "seeing": 2.288,
+   "calibration": {
+    "n_sources": 2402,
+    "n_etoiles": 958,
+    "n_faux_estime": 15,
+    "wcs_ztf": {
+     "rms": 0.1814,
+     "mediane": 0.1179
+    },
+    "validation_croisee": {
+     "1": {
+      "rms": 0.2006,
+      "mediane": 0.1133,
+      "rms_robuste": 0.1427
+     },
+     "2": {
+      "rms": 0.1578,
+      "mediane": 0.0578,
+      "rms_robuste": 0.0728
+     },
+     "3": {
+      "rms": 0.157,
+      "mediane": 0.0563,
+      "rms_robuste": 0.0709
+     },
+     "4": {
+      "rms": 0.157,
+      "mediane": 0.0553,
+      "rms_robuste": 0.0697
+     },
+     "5": {
+      "rms": 0.1573,
+      "mediane": 0.0559,
+      "rms_robuste": 0.0704
+     }
+    },
+    "degre": 4,
+    "etoiles_gardees": 872
+   },
+   "sigma_calibration_as": 0.0696,
+   "objets": [
+    {
+     "nom": "Astaf'ev",
+     "V": 18.8,
+     "vitesse_as_h": [
+      1.623,
+      -1.884
+     ],
+     "nous": {
+      "dra": -0.0762,
+      "dde": -0.0579,
+      "err": 0.0957,
+      "second": 9.49,
+      "ambigu": false,
+      "snr": 22.7,
+      "sigma_as": 0.0817,
+      "z": [
+       -0.932,
+       -0.708
+      ]
+     },
+     "ztf": {
+      "dra": -0.0135,
+      "dde": -0.0164,
+      "err": 0.0213,
+      "second": 9.52,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Estrada",
+     "V": 19.2,
+     "vitesse_as_h": [
+      -2.422,
+      -0.11
+     ],
+     "nous": {
+      "dra": -0.104,
+      "dde": -0.1477,
+      "err": 0.1807,
+      "second": 40.76,
+      "ambigu": false,
+      "snr": 19.5,
+      "sigma_as": 0.0856,
+      "z": [
+       -1.215,
+       -1.725
+      ]
+     },
+     "ztf": {
+      "dra": -0.0181,
+      "dde": 0.0247,
+      "err": 0.0306,
+      "second": 4.14,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Hoshitori",
+     "V": 19.1,
+     "vitesse_as_h": [
+      3.689,
+      5.62
+     ],
+     "nous": {
+      "dra": 0.0137,
+      "dde": -0.0099,
+      "err": 0.0169,
+      "second": 32.27,
+      "ambigu": false,
+      "snr": 13.8,
+      "sigma_as": 0.0989,
+      "z": [
+       0.139,
+       -0.1
+      ]
+     },
+     "ztf": {
+      "dra": 0.0832,
+      "dde": 0.1092,
+      "err": 0.1373,
+      "second": 32.25,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "1998 YQ15",
+     "V": 18.5,
+     "vitesse_as_h": [
+      14.738,
+      2.176
+     ],
+     "nous": {
+      "dra": -0.0157,
+      "dde": -0.0391,
+      "err": 0.0422,
+      "second": 22.14,
+      "ambigu": false,
+      "snr": 28.1,
+      "sigma_as": 0.0777,
+      "z": [
+       -0.202,
+       -0.503
+      ]
+     },
+     "ztf": {
+      "dra": 0.0264,
+      "dde": 0.0845,
+      "err": 0.0885,
+      "second": 33.96,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "DeMuth",
+     "V": 18.8,
+     "hors_cadre": true
+    },
+    {
+     "nom": "1991 AB",
+     "V": 17.8,
+     "vitesse_as_h": [
+      2.063,
+      10.143
+     ],
+     "nous": {
+      "dra": 0.0061,
+      "dde": -0.0287,
+      "err": 0.0293,
+      "second": 34.35,
+      "ambigu": false,
+      "snr": 36.5,
+      "sigma_as": 0.0746,
+      "z": [
+       0.081,
+       -0.385
+      ]
+     },
+     "ztf": {
+      "dra": 0.0375,
+      "dde": 0.1231,
+      "err": 0.1287,
+      "second": 34.74,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Cindygraber",
+     "V": 17.0,
+     "vitesse_as_h": [
+      -8.217,
+      -12.951
+     ],
+     "nous": {
+      "dra": 0.0055,
+      "dde": 0.0046,
+      "err": 0.0071,
+      "second": 55.9,
+      "ambigu": false,
+      "snr": 146.7,
+      "sigma_as": 0.0699,
+      "z": [
+       0.078,
+       0.065
+      ]
+     },
+     "ztf": {
+      "dra": 0.0338,
+      "dde": 0.1015,
+      "err": 0.107,
+      "second": 34.65,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Plutarchos",
+     "V": 18.3,
+     "hors_cadre": true
+    }
+   ]
+  },
+  {
+   "pose": "20251221505232",
+   "filtre": "zr",
+   "jd_milieu_utc": 2461031.0054665,
+   "seeing": 2.115,
+   "calibration": {
+    "n_sources": 5549,
+    "n_etoiles": 949,
+    "n_faux_estime": 13,
+    "wcs_ztf": {
+     "rms": 0.1267,
+     "mediane": 0.1171
+    },
+    "validation_croisee": {
+     "1": {
+      "rms": 0.1363,
+      "mediane": 0.0982,
+      "rms_robuste": 0.1237
+     },
+     "2": {
+      "rms": 0.0574,
+      "mediane": 0.0385,
+      "rms_robuste": 0.0485
+     },
+     "3": {
+      "rms": 0.0538,
+      "mediane": 0.0332,
+      "rms_robuste": 0.0418
+     },
+     "4": {
+      "rms": 0.0539,
+      "mediane": 0.0335,
+      "rms_robuste": 0.0421
+     },
+     "5": {
+      "rms": 0.0538,
+      "mediane": 0.033,
+      "rms_robuste": 0.0416
+     }
+    },
+    "degre": 5,
+    "etoiles_gardees": 939
+   },
+   "sigma_calibration_as": 0.0416,
+   "objets": [
+    {
+     "nom": "Astaf'ev",
+     "V": 18.8,
+     "vitesse_as_h": [
+      1.561,
+      -1.959
+     ],
+     "nous": {
+      "dra": -0.0374,
+      "dde": 0.0311,
+      "err": 0.0486,
+      "second": 11.66,
+      "ambigu": false,
+      "snr": 68.4,
+      "sigma_as": 0.0436,
+      "z": [
+       -0.859,
+       0.713
+      ]
+     },
+     "ztf": {
+      "dra": 0.0113,
+      "dde": 0.1091,
+      "err": 0.1096,
+      "second": 11.75,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Estrada",
+     "V": 19.2,
+     "vitesse_as_h": [
+      -2.465,
+      -0.154
+     ],
+     "nous": {
+      "dra": 0.1377,
+      "dde": -0.3351,
+      "err": 0.3623,
+      "second": 19.93,
+      "ambigu": false,
+      "snr": 57.0,
+      "sigma_as": 0.0444,
+      "z": [
+       3.098,
+       -7.541
+      ]
+     },
+     "ztf": {
+      "dra": 0.1279,
+      "dde": -0.0824,
+      "err": 0.1521,
+      "second": 19.93,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Hoshitori",
+     "V": 19.1,
+     "vitesse_as_h": [
+      3.634,
+      5.561
+     ],
+     "nous": {
+      "dra": -0.0897,
+      "dde": 0.0927,
+      "err": 0.129,
+      "second": 29.1,
+      "ambigu": false,
+      "snr": 25.9,
+      "sigma_as": 0.0541,
+      "z": [
+       -1.656,
+       1.713
+      ]
+     },
+     "ztf": {
+      "dra": 0.0131,
+      "dde": 0.182,
+      "err": 0.1825,
+      "second": 29.03,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "1998 YQ15",
+     "V": 18.5,
+     "vitesse_as_h": [
+      14.683,
+      2.092
+     ],
+     "nous": {
+      "dra": -0.0325,
+      "dde": 0.0114,
+      "err": 0.0345,
+      "second": 12.09,
+      "ambigu": false,
+      "snr": 76.5,
+      "sigma_as": 0.0432,
+      "z": [
+       -0.754,
+       0.265
+      ]
+     },
+     "ztf": {
+      "dra": -0.0209,
+      "dde": 0.1743,
+      "err": 0.1756,
+      "second": 12.17,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "DeMuth",
+     "V": 18.8,
+     "hors_cadre": true
+    },
+    {
+     "nom": "1991 AB",
+     "V": 17.8,
+     "vitesse_as_h": [
+      2.011,
+      10.087
+     ],
+     "nous": {
+      "dra": -0.0212,
+      "dde": 0.0292,
+      "err": 0.0361,
+      "second": 19.91,
+      "ambigu": false,
+      "snr": 51.6,
+      "sigma_as": 0.0451,
+      "z": [
+       -0.471,
+       0.649
+      ]
+     },
+     "ztf": {
+      "dra": 0.0251,
+      "dde": 0.1788,
+      "err": 0.1805,
+      "second": 20.22,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Cindygraber",
+     "V": 17.0,
+     "vitesse_as_h": [
+      -8.263,
+      -13.003
+     ],
+     "nous": {
+      "dra": -0.0035,
+      "dde": 0.0345,
+      "err": 0.0347,
+      "second": 37.78,
+      "ambigu": false,
+      "snr": 246.6,
+      "sigma_as": 0.0417,
+      "z": [
+       -0.085,
+       0.827
+      ]
+     },
+     "ztf": {
+      "dra": 0.0446,
+      "dde": 0.1145,
+      "err": 0.1228,
+      "second": 37.78,
+      "ambigu": false
+     }
+    },
+    {
+     "nom": "Plutarchos",
+     "V": 18.3,
+     "hors_cadre": true
+    }
+   ]
+  }
+ ],
+ "synthese": {
+  "objets_dans_le_cadre": 18,
+  "trouves_nous": 18,
+  "trouves_ztf": 18,
+  "paires": 18,
+  "err_mediane_nous": 0.0398,
+  "err_mediane_ztf": 0.1447,
+  "part_nous_meilleur": 0.778,
+  "wilcoxon_p": 0.04828,
+  "z_ecart_type": 1.564,
+  "z_part_sous_2": 0.944
+ },
+ "decalage_horloge_s": -10.89,
+ "decalage_ic95_s": [
+  -29.7,
+  9.2
+ ]
+}
