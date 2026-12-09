@@ -51,6 +51,7 @@ Chaque ligne donne le rôle du script, ce qu'il produit, la cible `make` qui le 
 | `29_verite_independante.py` | T3 : la vérité est-elle indépendante | `results/verite_independante.json` | `verite` | actif, verdict rendu |
 | `32_replication_loi.py` | réplication de la loi v2 sur 100 objets neufs | `results/loi_precision_replication.json` | `replication` | actif, scellé |
 | `33_croissance_chaos.py` | croissance de l'erreur : puissance ou exponentielle | `results/croissance_chaos.json` | `chaos` | exploratoire |
+| `40_tournoi_orbites.py` | tournoi : 8 candidats sur une nuit, 5 estimateurs d'incertitude sur plusieurs nuits, mêmes cas, ablation (`docs/tournoi.md`) | `results/tournoi_orbites*.json`, `results/tournoi_orbites_resume.md` | — | actif |
 
 ## 4 bis. Chaîne image : nos propres positions sur des pixels ZTF
 

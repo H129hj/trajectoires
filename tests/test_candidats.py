@@ -137,3 +137,13 @@ def test_taille_de_region_d_un_nuage_gaussien():
     r = K.rayon_region(K.vec(ra, de))
     attendu = math.sqrt(K.CHI2_95) * sig                    # disque de même aire que l'ellipse à 95 % : √5,99 · σ
     assert 0.8 * attendu < r < 1.3 * attendu
+
+
+def test_holm_et_bootstrap_objets():
+    aj = K.holm([0.01, 0.04, 0.03])
+    assert np.allclose(aj, [0.03, 0.06, 0.06])             # Holm : (m − rang) · p, rendu monotone
+    rng = np.random.default_rng(0)
+    obj = np.repeat(np.arange(20), 3)
+    v = np.repeat(rng.normal(5, 1, 20), 3)
+    est, bas, haut, n_obj, n = K.ic_bootstrap_objets(v, obj, np.mean, 400, rng)
+    assert bas < est < haut and n_obj == 20 and n == 60 and haut - bas < 1.2
