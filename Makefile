@@ -3,10 +3,10 @@ PY ?= .venv/bin/python
 P := pipeline
 BSP := data/external/de440s.bsp
 
-.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels tout
+.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit tout
 
 help:
-	@grep -E '^[a-z-]+:.*## ' Makefile | awk -F':.*## ' '{printf "  %-13s %s\n", $$1, $$2}'
+	@grep -E '^[a-z0-9-]+:.*## ' Makefile | awk -F':.*## ' '{printf "  %-13s %s\n", $$1, $$2}'
 
 install: ## venv + paquet installable + pytest
 	python3 -m venv --system-site-packages .venv
@@ -17,7 +17,7 @@ data: $(BSP) ## télécharge les éphémérides JPL DE440s (31 Mo)
 $(BSP):
 	curl -fL -o $@ https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp
 
-test: $(BSP) ## tous les tests (19 s)
+test: $(BSP) ## tous les tests (environ 40 s)
 	$(PY) -m pytest
 
 test-rapide: $(BSP) ## tests sans les régressions lentes
@@ -43,10 +43,11 @@ synthetique: $(BSP) ## bancs synthétiques MCMC puis grille (porte O3)
 calibration: ## couverture et intervalles bootstrap de chaque banc
 	$(PY) $(P)/08_calibrer.py results/banc3_resultats.json results/synth2_resultats.json results/synth_grille_resultats.json
 
-maths: $(BSP) ## Galois, géométrie, plan b
+maths: $(BSP) ## Galois, géométrie, plan b, dominance E6
 	$(PY) $(P)/09_galois.py > /dev/null
 	$(PY) $(P)/10_geometrie.py
 	$(PY) $(P)/11_plan_b.py
+	$(PY) $(P)/22_dominance_E6.py
 
 sceau: $(BSP) ## ajustement Yarkovsky ; ne réécrit jamais un sceau existant (rejeu dans results/)
 	$(PY) $(P)/12_yarkovsky_sceau.py > results/yarko.log
@@ -54,4 +55,35 @@ sceau: $(BSP) ## ajustement Yarkovsky ; ne réécrit jamais un sceau existant (r
 visuels: ## données de la page visuelle
 	$(PY) $(P)/13_visuels.py
 
-tout: test apophis maths sceau calibration visuels ## tout sauf les bancs longs
+porte4: $(BSP) ## porte O3 de l'itération 4 (grille adaptative, long)
+	$(PY) -u $(P)/14_banc_synthetique_grille4.py > results/synth_grille4.log
+
+yarkovsky: $(BSP) ## comparaison JPL, pondération, catalogues, validation croisée, fin d'arc
+	$(PY) -u $(P)/15_yarkovsky_comparaison.py > results/yarkovsky_comparaison.log
+	$(PY) -u $(P)/16_yarkovsky_pondere.py > results/yarkovsky_pondere.log
+	$(PY) -u $(P)/17_yarkovsky_debiaise.py > results/yarkovsky_debiaise.log
+	$(PY) -u $(P)/21_validation_croisee_apparitions.py > results/validation_croisee_apparitions.log
+	$(PY) -u $(P)/23_yarkovsky_fin_arc.py > results/yarkovsky_fin_arc.log
+
+aveugle: $(BSP) ## rejoue O1 (itération 4) ; le verdict scellé ne bouge pas
+	$(PY) -u $(P)/18_aveugle_O1.py > results/aveugle_O1.log
+
+biais: $(BSP) ## banc synthétique biaisé, itérations 4 puis 5 (T5a, T5b)
+	$(PY) -u $(P)/19_banc_synthetique_biais.py grille4 > results/synth_biais_grille4.log
+	$(PY) -u $(P)/19_banc_synthetique_biais.py grille5 > results/synth_biais_grille5.log
+
+aveugle-bis: $(BSP) ## rejoue O1-bis (itération 5) et l'analyse rétro sur O1
+	$(PY) -u $(P)/20_aveugle_O1bis.py > results/aveugle_O1bis.log
+	$(PY) -u $(P)/20_aveugle_O1bis.py retro > results/aveugle_O1_retro_iter5.log
+
+verdicts: ## verdicts O1 et O1-bis par la règle de lecture gelée (console)
+	$(PY) $(P)/24_verdicts.py results/aveugle_O1_resultats.json > /dev/null
+	$(PY) $(P)/24_verdicts.py results/aveugle_O1bis_resultats.json
+
+audit: $(BSP) ## recalculs de l'audit adversarial (σ groupés, O1 par fenêtre, angle mort du rang)
+	$(PY) $(P)/audit/yark_cluster.py > results/audit_yark_cluster.log
+	$(PY) $(P)/audit/yark2.py > results/audit_yark2029.log
+	$(PY) $(P)/audit/o1.py results/aveugle_O1_resultats.json > results/audit_o1.log
+	$(PY) $(P)/audit/rang.py > results/audit_rang.log
+
+tout: test apophis maths sceau calibration visuels yarkovsky verdicts ## tout sauf les bancs et les tests à l'aveugle (longs)

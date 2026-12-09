@@ -69,6 +69,7 @@ docs/              gestion de projet, décisions, cartographie IA/humain, EDA, d
 | Yarkovsky : validation croisée par apparition | `21_validation_croisee_apparitions.py` | `results/validation_croisee_apparitions.json` |
 | Dominance de la famille de Gauss (E6) | `22_dominance_E6.py` | `results/dominance_E6.json` |
 | Yarkovsky : fin d'arc cachée | `23_yarkovsky_fin_arc.py` | `results/yarkovsky_fin_arc.json` |
+| Verdict d'un test à l'aveugle (règle gelée) | `24_verdicts.py <résultats>` | console, puis `registry/verdict_*` |
 | Audit adversarial | `audit/*.py` | `results/audit_*.log` |
 
 Attention : `corps_neuf` active à l'import un adoucissement gravitationnel (`EPS`), utile seulement pour les nuages. Toute prédiction publiée passe par un script qui ne l'importe pas, ou qui vérifie `EPS == 0`. Voir le journal des décisions, D-05.
