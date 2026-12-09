@@ -4,6 +4,7 @@ Chaque décision de méthode est écrite ici avec son motif et ce qu'elle a chan
 
 | N° | Date | Décision | Motif mesuré | Effet |
 | --- | --- | --- | --- | --- |
+| D-14 | 09/12/2026 | Porte O3 réfutée : O1 n'est pas lancé comme résultat | Région à 50 % : 65,3 % des 98 cibles, hors de [40 ; 60] ; σ fixé à 0,8″ ou mal estimé alors que le vrai bruit vaut 0,5″ | Verdict scellé dans `registry/verdict_O3_2026-12-09.json` ; itération 4 (σ annoncé par station, convergence de la grille à 24 h) sur décision de l'équipe |
 | D-13 | 09/12/2026 | Dépôt restructuré (data/src/pipeline/results/registry), sceaux protégés contre la réécriture | Un rejeu de l'étape 12 aurait changé l'horodatage, donc l'empreinte du sceau | `12_yarkovsky_sceau.py` écrit `results/apophis_2029_rejeu.json` si le sceau existe |
 | D-12 | 09/12/2026 | Yarkovsky transverse A2/r² en 7e paramètre pour 2029 | Sans lui : 38 131,6 km, soit 120 km et 22 σ d'écart au JPL | 38 027,5 km ± 3,9 km ; A2 = −2,75·10⁻¹⁴ UA/j² |
 | D-11 | 09/12/2026 | Le critère O3 du registre (50 % dans [40 ; 60]) remplace la première rédaction ([45 ; 55], R-hat < 1,01) | Écrite pour le MCMC, que la grille remplace | Critère scellé dans `registry/prereg_2026-12-09.json` |

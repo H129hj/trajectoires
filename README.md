@@ -11,7 +11,7 @@ Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à 
 | Apophis, 13/04/2029 (Yarkovsky en 7e paramètre) | 38 027,5 km ± 3,9 km (JPL : 38 011,5) | scellé, tag `sceau-apophis-2029` |
 | Corps neuf 24 h, région à 95 % / 50 % | 92 % / 49 % | échantillon de réglage seulement |
 | Corps neuf 3 h, région à 95 % / 50 % | 91 % / 34 % | cœur trop étroit (réfuté à 50 %) |
-| Porte synthétique O3, test à l'aveugle O1 | à venir | préenregistrés, tag `prereg-2026-12-09` |
+| Porte synthétique O3 (32 cas, 98 cibles) | région à 50 % : 65,3 % ; à 95 % : 88,8 % | réfuté, tag `verdict-O3` ; O1 non lancé |
 
 ## Démarrer
 

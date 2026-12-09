@@ -4,12 +4,14 @@ Quatre personnes, quatre rôles, un livrable : démontrer qu'on prédit honnête
 
 ## Équipe et rôles
 
+Répartition proposée, à confirmer en équipe au point de lancement.
+
 | Rôle | Personne | Possède | Livre | Binôme de relecture |
 | --- | --- | --- | --- | --- |
-| Chef de projet | [Prénom 1] | périmètre, objectifs SMART, planning, risques, portes, oral | `docs/gestion-projet.md`, spec, deck | Analyste |
-| Architecte | [Prénom 2] | structure du dépôt, flux de données, interfaces entre modules, CI, journal des décisions | `src/trajectoires/chemins.py`, `Makefile`, `pyproject.toml`, `.github/`, `docs/decisions.md` | Programmeur |
-| Programmeur / data scientist | [Prénom 3] | moteur d'orbite, méthode corps neuf, bancs, calibration, EDA | `src/trajectoires/`, `pipeline/`, `tests/` | Architecte |
-| Analyste | [Prénom 4] | lecture critique, vérification des chiffres, interprétation, vulgarisation | `docs/eda.md` (lecture), contrôle des chiffres du deck et de la spec, `docs/debats/` | Chef de projet |
+| Chef de projet | Hugo | périmètre, objectifs SMART, planning, risques, portes, oral | `docs/gestion-projet.md`, spec, deck | Analyste |
+| Architecte | Mahmoud | structure du dépôt, flux de données, interfaces entre modules, CI, journal des décisions | `src/trajectoires/chemins.py`, `Makefile`, `pyproject.toml`, `.github/`, `docs/decisions.md` | Programmeur |
+| Programmeur / data scientist | Dimitri | moteur d'orbite, méthode corps neuf, bancs, calibration, EDA | `src/trajectoires/`, `pipeline/`, `tests/` | Architecte |
+| Analyste | Nohan | lecture critique, vérification des chiffres, interprétation, vulgarisation | `docs/eda.md` (lecture), contrôle des chiffres du deck et de la spec, `docs/debats/` | Chef de projet |
 
 Les rôles s'entraident :
 
@@ -58,10 +60,11 @@ Une ligne par tâche. Statuts : à faire, en cours, en revue, fait. Une tâche n
 | T03 | Sceau 2029 avec Yarkovsky | Programmeur | — | T01 | fait |
 | T04 | Restructuration du dépôt, paquet, Makefile, CI | Architecte | — | — | fait |
 | T05 | Tests unitaires et de régression | Architecte + Programmeur | — | T04 | fait |
-| T06 | Porte synthétique O3 (32 cas) | Programmeur | 1 h de calcul | T04 | en cours |
+| T06 | Porte synthétique O3 (32 cas) | Programmeur | 1 h de calcul | T04 | fait : réfutée (50 % à 65,3 %) |
 | T07 | Lecture critique de l'EDA, trois constats pour l'oral | Analyste | 45 min | EDA | à faire |
 | T08 | Vérifier chaque chiffre du deck contre `results/` et `registry/` | Analyste | 45 min | deck | à faire |
-| T09 | Empreinte de `corps_neuf.py` ajoutée au registre, lancement d'O1 | Chef de projet + Programmeur | 15 min + 1 h de calcul | T06 passé | à faire |
+| T09 | Empreinte de `corps_neuf.py` ajoutée au registre, lancement d'O1 | Chef de projet + Programmeur | 15 min + 1 h de calcul | T06 passé | bloquée : porte O3 réfutée |
+| T15 | Décider en équipe : itération 4 (σ annoncé par station, convergence à 24 h) ou arrêt et présentation du diagnostic | Toute l'équipe, le chef de projet tranche | 15 min | T06 | à faire |
 | T10 | Calibration O1, verdict « réfuté » ou « corroboré » | Programmeur, lu par l'Analyste | 30 min | T09 | à faire |
 | T11 | Relire le journal des décisions et la structure (relecture croisée) | Programmeur | 20 min | T04 | à faire |
 | T12 | Répartir l'oral : qui dit quelle partie | Chef de projet | 20 min | deck | à faire |
