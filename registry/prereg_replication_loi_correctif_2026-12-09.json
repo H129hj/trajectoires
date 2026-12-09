@@ -1,0 +1,9 @@
+{
+ "objet": "Correctif du lancement de la réplication de la loi v2",
+ "date_utc": "2026-12-09T14:09:17+00:00",
+ "motif": "le premier lancement a planté avant tout calcul : les processus parallèles ne pouvaient pas sérialiser une fonction d'un module chargé dynamiquement (PicklingError, module « loi26 » introuvable). Aucun des 100 objets n'a été téléchargé (data/raw contient toujours 80 fichiers obs_), aucun résultat produit.",
+ "changement": "une ligne : sys.modules['loi26'] = M avant l'exécution du module ; et lecture de ce correctif pour l'empreinte du script. Méthode, objets, loi et critères inchangés.",
+ "empreintes": {
+  "pipeline/32_replication_loi.py": "2fc870c77fb370cdd86a658f6e36227ac44ca789050c20c1adb70bd18f408312"
+ }
+}

@@ -30,6 +30,7 @@ SCEAUX = {
     "verdict_loi_precision_2026-12-09.json": "e85dec2740cf9da5b58237a6fbc161c2df39aef8305ad00be164c905d327d6d3",
     "additif_T1_2026-12-09.json": "e8557f787aa0807095ad235c870a119146a4085bf266676b88319d801ba65679",
     "prereg_replication_loi_2026-12-09.json": "c984ffa70fcdfb92eb93110c5a61db80621fcbd37535b4445d382fbe875a6b6f",
+    "prereg_replication_loi_correctif_2026-12-09.json": "45d9fcfaf61d5d39dd9b57e102ac26aa030accee00adb1ecc79b47718abea0d7",
     "additif_audit_2026-12-09.json": "c4a80b7485a6552b4b8cba9149b02fd756ca785323e1c0f69751a3705e69aece",
 }
 

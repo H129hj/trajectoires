@@ -8,11 +8,14 @@ import numpy as np
 from trajectoires.chemins import RACINE, RAW, RESULTS, REGISTRY
 
 P = json.load(open(REGISTRY / 'prereg_replication_loi_2026-12-09.json'))
+CORR = REGISTRY / 'prereg_replication_loi_correctif_2026-12-09.json'
+if CORR.exists():                       # correctif scellé : nouvelle empreinte de ce seul script
+    P['empreintes'].update(json.load(open(CORR))['empreintes'])
 for k, v in P['empreintes'].items():
     assert hashlib.sha256((RACINE / k).read_bytes()).hexdigest() == v, f'{k} a changé depuis le préenregistrement'
 sys.argv = [sys.argv[0], 'replication']
 spec = importlib.util.spec_from_file_location('loi26', RACINE / 'pipeline' / '26_loi_precision.py')
-M = importlib.util.module_from_spec(spec); spec.loader.exec_module(M)
+M = importlib.util.module_from_spec(spec); sys.modules['loi26'] = M; spec.loader.exec_module(M)
 spec = importlib.util.spec_from_file_location('v31', RACINE / 'pipeline' / '31_verdict_loi.py')
 
 if __name__ == '__main__':
