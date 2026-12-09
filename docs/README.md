@@ -2,6 +2,10 @@
 
 | Document | Contenu |
 | --- | --- |
+| [rapport.md](rapport.md) | nos résultats, comparés à une référence, questionnés et expliqués |
+| [pipeline.md](pipeline.md) | les étapes du calcul, entrées, sorties, cibles make, propriétaires |
+| [architecture.md](architecture.md) | schémas C4, arborescence, protocole de scellement |
+| [audit/2026-12-09.md](audit/2026-12-09.md) | audit adversarial extérieur et réponses |
 | [Spécification](https://claude.ai/artifact/LJPpvt8fmUp6AvjsMwNtbT) | définitions, périmètre, données, chaîne, méthode, protocole, objectifs O1 à O7, énoncés E1 à E6, risques, feuille de route |
 | [decouvertes.md](decouvertes.md) | découvertes astronomiques et de méthode, avec preuve et statut |
 | [preuves/E6.md](preuves/E6.md) | preuve que l'équation de Lagrange a pour groupe de Galois S₈ (relue, O7) |

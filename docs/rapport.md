@@ -1,0 +1,138 @@
+# Rapport : nos résultats, comparés et questionnés
+
+Ce rapport ne reprend que nos propres tests et leurs chiffres, tirés de `results/` et `registry/`. Chaque résultat est comparé à une référence, puis questionné : pourquoi ce chiffre, et que vaut-il ? La relecture par un audit extérieur est à part, dans [audit/2026-12-09.md](audit/2026-12-09.md). La chaîne de calcul est décrite dans [pipeline.md](pipeline.md).
+
+## 1. La question, et comment on juge
+
+On observe un astéroïde une seule nuit (3 h ou 24 h de mesures). Peut-on dire où il sera dans un jour, puis dans un mois, et annoncer une incertitude honnête ?
+
+On ne se juge jamais seul. Chaque chiffre est comparé à l'une de quatre références :
+- **la réalité** : les observations suivantes, cachées pendant le calcul ;
+- **le JPL** : l'orbite professionnelle, qui utilise aussi le radar ;
+- **un critère écrit d'avance** : préenregistré et scellé par SHA-256 dans `registry/` ;
+- **une méthode naïve** : le grand cercle, qui prolonge le mouvement observé en ligne droite sur le ciel.
+
+« Honnête » veut dire qu'une région annoncée à 95 % contient la vérité environ 95 fois sur 100. Le critère retenu est d'au moins 85 % ; pour le cœur à 50 %, il faut entre 35 et 65 %.
+
+## 2. Apophis : la chaîne prédit-elle des mesures qu'elle n'a pas vues ?
+
+| Test | Notre résultat | Comparé à | Lecture |
+| --- | --- | --- | --- |
+| Ajustement 2004-2020, prédiction de janv.-mai 2021 (3 511 mesures cachées) | 1,08″ d'erreur médiane | rms d'ajustement de 0,36″ ; Soleil seul (Kepler) : 659,75″ ; sans relativité : 3,20″ | chaque ingrédient physique a un gain mesuré ; la prédiction est 3 fois moins précise que l'ajustement |
+| Ajustement 2004-2007 seul, prédiction 2008-2021 | 4,2″ | même chaîne, 14 ans de moins | une erreur qui grandit avec l'horizon, comme attendu |
+
+**Pourquoi 1,08″ et pas 0,36″ ?** Trois raisons. Ce sont des hypothèses, cohérentes avec nos autres mesures :
+1. On extrapole de un à cinq mois au-delà des données : l'erreur d'état se propage.
+2. Cet ajustement n'a pas de terme Yarkovsky. Sur la fin d'arc, l'ajouter fait passer l'erreur de 0,437″ à 0,306″ (`results/yarkovsky_fin_arc.json`).
+3. Les erreurs des télescopes ne sont pas du bruit blanc. La station 217 est décalée de +1,39″ sur 122 mesures de 2021 (`docs/eda.md`).
+
+**Ce qu'on questionne.** Aucun seuil n'avait été écrit avant ce test : c'est une mesure, pas une validation. Ensuite, les mesures au sol d'Apophis s'arrêtent le 20/05/2021, donc on ne prédit rien après cette date.
+
+## 3. L'effet Yarkovsky d'Apophis
+
+| Mesure | Notre résultat | Comparé à | Lecture |
+| --- | --- | --- | --- |
+| A2, optique seule | −2,75·10⁻¹⁴ UA/j² | JPL : −2,902·10⁻¹⁴ (avec radar) | 5 % d'écart |
+| Incertitude, erreurs supposées indépendantes | 7,3·10⁻¹⁶ (signal à 38 σ) | — | ne tient pas : voir plus bas |
+| Incertitude, erreurs groupées par station et par nuit | 2,59·10⁻¹⁵ (signal à 10,6 σ) | écart au JPL : 0,6 σ | détection nette, compatible avec le JPL |
+| Effet sur 2029 | sans Yarkovsky : 38 131,6 km ; avec : 38 027,5 km | JPL : 38 011,5 km | sans ce terme, on serait à 120 km du JPL |
+
+**Pourquoi l'incertitude est-elle 3,55 fois plus grande ?** Les mesures d'un même télescope, une même nuit, partagent une erreur commune. Sur les résidus d'Apophis, cette erreur commune vaut environ 0,29″, autant que la dispersion à l'intérieur d'une nuit (0,27″). Avec des nuits de 7,5 mesures en moyenne, et jusqu'à 179, compter chaque mesure comme indépendante surestime fortement l'information.
+
+**Pourquoi 5 % d'écart au JPL ?** Le JPL ajoute le radar, le débiaisage des catalogues d'étoiles et une pondération par station ; nous n'avons rien de tout cela. Nos variantes de traitement déplacent la distance de 2029 d'au plus 6 km :
+- A2 du JPL imposé : −5,7 km ;
+- pondération par station : 0 km ;
+- catalogues recentrés : +5,3 km.
+
+Ces écarts restent sous l'incertitude.
+
+**Ce qu'on questionne.**
+- Le terme a été ajouté après avoir vu l'écart au JPL (D-12) : c'est un chemin de recherche choisi en voyant les données.
+- La validation croisée préenregistrée (cacher une apparition entière) est réfutée. Avec deux apparitions seulement, A2 n'est pas identifiable : +4,7, −16,7, puis −10,3·10⁻¹⁴.
+- Le test sur la fin d'arc va dans le bon sens, mais sa fenêtre coïncide avec une dérive vue par l'EDA, que tout terme en t² absorberait.
+
+Le statut reste donc « mesuré », avec un appui faible.
+
+## 4. Apophis le 13 avril 2029
+
+| Notre prédiction scellée | Incertitude | JPL | Écart |
+| --- | --- | --- | --- |
+| 38 027,5 km du centre de la Terre | 3,9 km en σ formel ; ≈ 20,7 km avec erreurs groupées | 38 011,5 km | 16 km, soit 0,8 σ robuste |
+
+**Lecture.** L'écart n'est pas significatif. Le passage à 3,5 rayons de capture et la vitesse v∞ = 5,841 km/s sont identiques au JPL (plan b d'Öpik). Le juge sera la mesure de 2029, pas le JPL : la prédiction est scellée (tag `sceau-apophis-2029`).
+
+## 5. Corps neuf, sur vérité connue (bancs synthétiques)
+
+| Version | Région à 50 % | Région à 95 % | Critère | Verdict |
+| --- | --- | --- | --- | --- |
+| Itération 3 | 65,3 % | 88,8 % | [40 ; 60] et [88 ; 99] | réfuté |
+| Itération 4 | 40,8 % | 93,9 % | idem | passé, d'une seule cible |
+| Itération 5, banc avec biais | 50,0 % | 95,9 % | idem | passé |
+
+**Pourquoi l'itération 3 échoue.** Elle estimait le bruit des mesures sur la grille grossière, loin du vrai minimum. Le χ² minimal y allait de 20 à 5·10¹¹, et le σ estimé jusqu'à 146 391″ pour un vrai bruit de 0,5″. Les régions devenaient trop larges : 65 % de vérités dans le « cœur à 50 % ». L'itération 4 estime σ sur la grille la plus fine et zoome jusqu'à 30 nœuds effectifs.
+
+**Ce qu'on questionne.** Ces bancs ne ressemblent pas au ciel réel :
+- vérités trop proches (0,04 UA contre 0,23 dans la réalité) ;
+- bruit blanc ;
+- même modèle de forces que la méthode.
+
+L'itération 5 simule exactement le biais qu'elle suppose. Ces portes vérifient la cohérence interne, pas la réalité.
+
+## 6. Corps neuf, à l'aveugle sur le vrai ciel
+
+Deux tirages de 20 géocroiseurs, jamais vus, avec critères scellés avant le calcul.
+
+| Strate | Fenêtre | O1, itération 4 | O1, itération 5 rejouée | O1-bis, itération 5 |
+| --- | --- | --- | --- | --- |
+| 24 h, région à 95 % | J+1/2 | 75 % | 75 % | **92,3 %** |
+| 24 h, région à 95 % | J+30/60 | 71,4 % | 71,4 % | **91,7 %** |
+| 24 h, région à 50 % | J+1/2 | 50 % | 50 % | 69,2 % |
+| 24 h, rayon médian à 95 % | J+1/2 | 0,3′ | 0,3′ | 0,7′ |
+| 3 h, région à 50 % | J+1/2 | 36,4 % | 45,5 % | 68,8 % |
+| 3 h, région à 50 % | J+30/60 | 7,7 % | 7,7 % | 15,4 % |
+| 3 h, rayon médian à 95 % | J+30/60 | 7 542′ | 7 503′ | 6 262′ |
+| Verdict | — | 24 h réfuté ; 3 h non corroboré | analyse secondaire | réfuté aux deux strates |
+
+Sources : `results/aveugle_O1_resultats.json`, `results/aveugle_O1_retro_iter5.json`, `results/aveugle_O1bis_resultats.json`, verdicts dans `registry/`.
+
+**Pourquoi O1 échoue à 24 h.** L'échec tient à 2 objets sur 9 (2025 UV et 2025 VH1). Pour eux, la distance est juste, mais la vitesse radiale ρ̇ est fausse d'environ 3 σ, dans la direction la moins contrainte par une nuit. Les régions font alors 0,3′ de rayon : assez fines pour que la moindre erreur de modèle les fasse rater.
+
+**Pourquoi O1-bis tient à 95 % : la méthode ou le tirage ?** Le tirage. Rejouée sur les objets d'O1, l'itération 5 donne exactement les mêmes 75 % et 71,4 % que l'itération 4. Sur ces objets, modéliser les biais de station ne change donc rien. Les objets d'O1-bis donnent des régions deux fois plus larges (0,7′ contre 0,3′) : ils sont plus faciles à couvrir. On ne peut pas créditer l'itération 5 de l'amélioration.
+
+**Pourquoi le cœur à 50 % est trop large à 24 h dans O1-bis (69 %).** Une piste : le terme systématique de l'itération 5 élargit les régions là où il n'y a peut-être pas de biais. Mais avec 13 cibles, l'intervalle va de 46 à 92 % et recoupe le critère : le signal est faible.
+
+**Pourquoi 3 h échoue de la même façon sur les deux tirages.** C'est le résultat le plus solide : 7,7 % puis 15,4 % au lieu de 50 % à un mois. Une nuit de 3 h, vue le plus souvent depuis une seule station (10 objets sur 15 dans O1, 12 sur 16 dans O1-bis), ne fixe pas la distance. Le nuage de positions possibles devient une banane longue de plusieurs dizaines de degrés en un mois. Son cœur, mesuré par notre score, est trop étroit, et la région à 95 % couvre plus de 100° de ciel : elle ne dit plus rien.
+
+**Ce qu'on questionne.**
+- **Puissance.** 7 à 16 cibles par fenêtre ; les intervalles font ± 20 à 30 points ; aucune correction pour les tests multiples.
+- **Notre score de couverture a un angle mort.** Sur un nuage allongé 100 fois plus long que large, il affiche 93 % pour une région en réalité 10 fois trop étroite dans le petit axe (`results/audit_rang.log`). Toutes ces couvertures sont donc des maxima.
+- **Sélection.** Notre univers ne contient que des objets qui ont été retrouvés après leur découverte. Les cas les plus difficiles en sont absents.
+- **Vérité imparfaite.** Pour 2025 VH1, l'arc de vérification lui-même s'ajuste mal (rms 3″).
+
+## 7. Notre prédiction contre la méthode naïve
+
+| Strate | Erreur médiane de notre centre | Erreur du grand cercle | Notre centre meilleur dans |
+| --- | --- | --- | --- |
+| 24 h (O1) | 0,64′ | 18,6′ | 100 % des cibles |
+| 24 h (O1-bis) | 0,8′ | 39,2′ | 97,7 % |
+| 3 h (O1) | 156,9′ | 34,9′ | 24 % |
+| 3 h (O1-bis) | 213,5′ | 47,1′ | 21,6 % |
+
+**Pourquoi la méthode naïve gagne à 3 h.** Le nuage de positions possibles est courbé. Son centre de gravité tombe à l'intérieur de la courbe, là où l'objet ne peut pas être, alors que le grand cercle suit la direction du mouvement observé. À 24 h, la courbure est mesurée et notre centre gagne presque toujours. Leçon : à 3 h, il faut publier la région, pas un point.
+
+## 8. Mathématiques
+
+L'équation de Lagrange, au cœur de la méthode de Gauss, a pour groupe de Galois S₈, y compris pour la famille de coefficients qui sort de la géométrie réelle (`docs/preuves/E6.md`, relue deux fois). Aucune formule par radicaux ne donne donc la distance à partir d'une nuit. On ne s'en sert pas pour affirmer « il faut des régions » : cette conclusion vient des tests à l'aveugle, pas de l'algèbre.
+
+## 9. Ce que ces résultats ne disent pas
+
+- Rien n'est « validé ». Il faudrait deux corroborations prospectives, une réplication et un tiers.
+- On n'évalue ni les comètes, ni la probabilité d'impact, ni l'apport du radar.
+- La seule prédiction vraiment hors d'atteinte de nos réglages est celle de 2029 ; elle sera jugée en 2029.
+
+## 10. Ce qui trancherait
+
+1. Un score de couverture qui voit l'allongement des nuages (Mahalanobis local), puis les tests rejoués : tâches T31 et T42.
+2. Un banc synthétique qui ressemble au ciel réel : distances, biais mesurés, valeurs aberrantes (T41).
+3. Au moins 100 objets à l'aveugle, avec une graine par cas (T32, T44).
+4. Un modèle qui traite la direction faible ρ̇ à 24 h, par exemple avec des queues épaisses (T45).
