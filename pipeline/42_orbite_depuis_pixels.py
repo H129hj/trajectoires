@@ -84,17 +84,19 @@ def ajuste_et_predit(obs_fit, cibles):
     return rms, out
 
 
-if __name__ == '__main__':
+def suivre(objet=None, V=None, sortie=None):
+    """Suit un objet sur toutes ses poses ZTF de la fenêtre, ajuste sur nos pixels et sur le MPC, rend le résultat."""
+    if objet:
+        CFG['objet'] = objet
     jds = np.arange(CFG['jd_debut'], CFG['jd_fin'], 1.0)
     eph = np.vstack([I.horizons(CFG['objet'], list(jds[i:i + 10])) for i in range(0, len(jds), 10)])   # paquets de 10 : Horizons refuse une liste longue
-    V = None
     poses = {}
     for jd, (ra, de) in zip(jds, eph):
         for p in I.poses(round(float(ra), 3), round(float(de), 3), float(jd) - 0.5, float(jd) + 0.5):
             if float(p['exptime']) == 30.0 and float(p['seeing']) < CFG['seeing_max']:
                 poses[p['filefracday']] = p
     sk = [o for o in I.skybot(float(jds[0]), float(eph[0][0]), float(eph[0][1]), 0.3) if o['num'] == CFG['objet']]
-    V = sk[0]['V'] if sk else 17.5
+    V = V if V is not None else (sk[0]['V'] if sk else 17.5)
     retenues = [p for p in sorted(poses.values(), key=lambda p: float(p['obsjd'])) if float(p['maglimit']) > V + CFG['marge_profondeur_mag']]
     print(len(poses), 'poses contenant l\'objet,', len(retenues), 'assez profondes (V =', V, ')', flush=True)
     mes = []
@@ -124,7 +126,7 @@ if __name__ == '__main__':
         rms_m, err_m = ajuste_et_predit(om, {'contre_horizons': en_obs(verite_apres)})
         res['base_mpc'] = dict(n=len(om), stations=sorted({o[4] for o in om}), rms_arcsec=round(rms_m, 4),
                                err_horizons=[round(float(e), 4) for e in err_m['contre_horizons']])
-    json.dump(res, open(RESULTS / 'orbite_pixels.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(res, open(sortie or RESULTS / 'orbite_pixels.json', 'w'), ensure_ascii=False, indent=1)
     e = [q['err_horizons'] for q in res['prediction']]
     print('ajustement sur nos pixels :', res['ajustement'])
     print('mesures contre Horizons, médiane ″ :', round(float(np.median([m['err_horizons'] for m in bons])), 4), 'sur', len(bons))
@@ -132,3 +134,8 @@ if __name__ == '__main__':
     if 'base_mpc' in res:
         em = res['base_mpc']['err_horizons']
         print('base MPC (', res['base_mpc']['n'], 'mesures,', len(res['base_mpc']['stations']), 'stations) : médiane', round(float(np.median(em)), 3), '″, max', round(float(np.max(em)), 3))
+    return res
+
+
+if __name__ == '__main__':
+    suivre()

@@ -1,0 +1,147 @@
+{
+ "date_utc": "2026-12-09T16:42:08+00:00",
+ "objet": "Réplication de M25 : orbite ajustée sur nos positions mesurées sur les pixels ZTF, contre la même chaîne nourrie des positions MPC",
+ "question": "Sur une fenêtre de 7 jours, nos propres positions donnent-elles une orbite qui prédit mieux les poses suivantes (jusqu'à environ 70 jours) que les positions publiées au MPC par les autres observatoires ?",
+ "origine": "M25 sur (7605) Cindygraber, exclu du tirage : 27″ contre 123″ à J+74, un seul objet, aucun degré de liberté",
+ "candidats": [
+  [
+   "1337",
+   "Gerarda",
+   15.8
+  ],
+  [
+   "1507",
+   "Vaasa",
+   17.5
+  ],
+  [
+   "2375",
+   "Radek",
+   15.5
+  ],
+  [
+   "3681",
+   "Boyan",
+   16.9
+  ],
+  [
+   "4118",
+   "Sveta",
+   16.5
+  ],
+  [
+   "4150",
+   "Starr",
+   16.7
+  ],
+  [
+   "4444",
+   "Escher",
+   17.9
+  ],
+  [
+   "5516",
+   "Jawilliamson",
+   16.1
+  ],
+  [
+   "7360",
+   "Moberg",
+   15.6
+  ],
+  [
+   "7764",
+   "1991 AB",
+   17.8
+  ],
+  [
+   "9213",
+   "1995 UX5",
+   17.4
+  ],
+  [
+   "9569",
+   "Quintenmatsijs",
+   17.8
+  ],
+  [
+   "14986",
+   "1997 UJ3",
+   17.5
+  ],
+  [
+   "15706",
+   "1988 CE2",
+   17.3
+  ],
+  [
+   "17430",
+   "1989 KF",
+   16.8
+  ],
+  [
+   "20345",
+   "Davidvito",
+   17.6
+  ],
+  [
+   "27649",
+   "3327 T-2",
+   17.1
+  ],
+  [
+   "35991",
+   "1999 NN11",
+   18.0
+  ],
+  [
+   "39254",
+   "2000 YF112",
+   18.0
+  ],
+  [
+   "40249",
+   "1998 XM11",
+   16.6
+  ],
+  [
+   "58793",
+   "1998 FJ84",
+   18.0
+  ],
+  [
+   "88333",
+   "2001 OV60",
+   18.0
+  ]
+ ],
+ "regle": {
+  "objets": 10,
+  "graine": 20261210,
+  "processus": 3,
+  "positions_min": 6,
+  "objets_min_verdict": 6,
+  "fenetre": "celle de configs/orbite_pixels.json : poses ZTF du 26/11/2025 au 08/02/2026, ajustement sur les 7 premiers jours, poses plus profondes que V + 1 mag"
+ },
+ "candidats_source": "astéroïdes numérotés de la ceinture principale, V ≤ 18 selon SkyBoT, présents dans nos champs ZTF déjà interrogés (métadonnées seules)",
+ "unite": "l'objet : erreur de prédiction médiane (contre JPL Horizons) sur toutes ses poses postérieures à la fenêtre d'ajustement",
+ "hypotheses": {
+  "H1": "apparié par objet, Wilcoxon unilatéral p < 0,05 en faveur de nos positions (au moins 6 objets retenus, sinon non concluant)",
+  "H2": "justesse de nos mesures : médiane par objet de l'erreur contre Horizons ≤ 0,08″"
+ },
+ "exclusions": "objet exclu si le suivi échoue, ou si moins de 6 positions à nous ou au MPC dans la fenêtre, ou aucune pose à prédire ; chaque exclusion est publiée",
+ "limites_connues": [
+  "objets de la ceinture principale, plus faciles que des géocroiseurs",
+  "une seule fenêtre de 7 jours par objet",
+  "la qualité MPC dépend des stations présentes dans la fenêtre",
+  "l'ajustement sur 6 à 8 positions laisse peu de degrés de liberté"
+ ],
+ "ordre": "écrit et poussé avant tout téléchargement des objets tirés",
+ "empreintes": {
+  "pipeline/42_orbite_depuis_pixels.py": "1233ea810ed68a8d34603b62abe51715cf8861221c536f8b7d52c332404e57e8",
+  "pipeline/43_replication_orbite_pixels.py": "cf0d9c369bbea04857d46e9574112802377c98daacfa9d77ee668a7940614415",
+  "configs/orbite_pixels.json": "155f63fe0f2c99dbe4dfc7db92393f65705edc41d171c176a8090f5e6be8a2cd",
+  "src/trajectoires/images.py": "4080d1eda5c22f3360b030655db2dbdab7ce4cab4a419b46e7cce3df0a27cfed",
+  "src/trajectoires/initial.py": "b7b8fbfb22622bd18805f85c16614f1e31e7421725f3a1fbbe9ac00234bbd4c5"
+ }
+}
