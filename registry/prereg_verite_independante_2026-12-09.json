@@ -1,0 +1,7 @@
+{
+ "objet": "T3 : indépendance de la vérité dans O1 et O1-bis",
+ "hypothese": "les cibles observées par une station déjà présente dans la nuit d'ajustement ont une couverture à 95 % plus haute (erreur partagée qui flatte la prédiction)",
+ "critere": "vérité jugée indépendante si l'écart de couverture à 95 % entre cibles « station partagée » et « station indépendante » est inférieur à 10 points dans chaque strate ; sinon les couvertures publiées doivent être recalculées sur les seules cibles indépendantes",
+ "note": "couvertures agrégées déjà connues ; la séparation par station n'a jamais été calculée avant ce fichier",
+ "empreinte_script": "3654c85959c8cc5a86c62ef0ec4c6dfada39b1f4092d9f8b286af06c33f388ea"
+}
