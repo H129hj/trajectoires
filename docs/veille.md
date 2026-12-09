@@ -25,7 +25,14 @@ Trois recherches indépendantes, en lecture seule, le 09/12/2026. Chaque affirma
 | Objet bien suivi | le bruit des mesures | plancher de 0,42″ (M19) |
 | Après une rencontre proche | le chaos, d'un coup | Apophis : incertitude × 3 260 en 2029 (M18) |
 
-L'idée reçue se trompe donc de cause : un astéroïde neuf est difficile à prédire parce qu'on l'a observé trop peu longtemps, pas parce que sa dynamique est chaotique. La comparaison avec la limite de prévisibilité de la météo (de l'ordre de deux semaines selon les travaux issus de Lorenz) reste à sourcer précisément avant l'oral.
+L'idée reçue se trompe donc de cause : un astéroïde neuf est difficile à prédire parce qu'on l'a observé trop peu longtemps, pas parce que sa dynamique est chaotique.
+
+Chiffres sourcés pour la comparaison :
+- **Météo** : limite intrinsèque d'environ deux semaines, limite pratique actuelle d'environ 10 jours ; réduire l'incertitude initiale d'un facteur 10 n'ajoute que 5 jours ([Zhang et al. 2019, J. Atmos. Sci. 76, 1077](https://par.nsf.gov/servlets/purl/10099073)) ; à petite échelle, une heure pour un cumulus (Lorenz 1969, résumé).
+- **Géocroiseurs** : temps de Lyapunov de 50 à 150 ans, dû surtout aux rencontres proches (Tancredi, Motta et Froeschlé 2000, A&A 356, 339, extrait) ; bien plus long que les arcs observés.
+- **Apophis 2029** : la rencontre amplifie fortement l'incertitude ([ESA](https://www.esa.int/Space_Safety/Planetary_Defence/apophis)) ; le radar a augmenté de 800 % le taux de croissance de l'incertitude à travers la rencontre ([Giorgini et al. 2008, Icarus 193](https://cneos.jpl.nasa.gov/doc/apophis/Apophis_published.pdf)). Aucun facteur global publié n'a été trouvé : notre « × 3 260 » est un résultat maison.
+
+Phrase d'oral : « Un astéroïde neuf se prédit mal parce qu'on l'a observé trop peu de temps. Son chaos ne compte qu'après des décennies ou à une rencontre proche, alors que la météo plafonne à environ deux semaines. »
 
 **Sources professionnelles**, lues en complément :
 
