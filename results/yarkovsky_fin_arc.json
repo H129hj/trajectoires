@@ -1,0 +1,16 @@
+{
+ "n_ajustement": 7808,
+ "n_cache": 354,
+ "7p": {
+  "A2": -2.717e-14,
+  "rms_ajustement": 0.3618,
+  "erreur_mediane": 0.306,
+  "erreur_p95": 1.244
+ },
+ "6p": {
+  "A2": 0.0,
+  "rms_ajustement": 0.3751,
+  "erreur_mediane": 0.437,
+  "erreur_p95": 1.287
+ }
+}

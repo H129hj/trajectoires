@@ -1,0 +1,24 @@
+{
+ "date_utc": "2026-12-09T12:04:31+00:00",
+ "fichier_source": "results/yarkovsky_fin_arc.json",
+ "objet": "Yarkovsky, prédiction de la fin d'arc (registry/prereg_yarkovsky_fin_arc_2026-12-09.json)",
+ "reserve": "test préenregistré mais pas aveugle au sens strict : ces mesures avaient servi à l'ajustement complet du matin (A2 ≈ −2,75e−14 était connu en écrivant l'intervalle). Il corrobore l'apport prédictif de A2 sur des données cachées à l'ajustement, pas la valeur de A2 indépendamment de nous.",
+ "resultats": {
+  "6p": {
+   "A2": 0.0,
+   "erreur_mediane": 0.437,
+   "erreur_p95": 1.287,
+   "rms_ajustement": 0.3751
+  },
+  "7p": {
+   "A2": -2.717e-14,
+   "erreur_mediane": 0.306,
+   "erreur_p95": 1.244,
+   "rms_ajustement": 0.3618
+  },
+  "n_ajustement": 7808,
+  "n_cache": 354
+ },
+ "sha256_source": "80a75e75ada3cad7280c23d74b855943cc81fc43aa0e130e88fdcb5e8c367f0a",
+ "verdict": "corroboré : 7 paramètres 0,306″ contre 6 paramètres 0,437″ d'erreur médiane sur 354 mesures cachées ; A2 = −2,717e−14 dans l'intervalle prédit"
+}

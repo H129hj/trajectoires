@@ -1,0 +1,35 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+  7p it0: rms=0.4263" gardées 7808/7808 A2=-2.672e-14
+  7p it1: rms=0.4140" gardées 7808/7808 A2=-2.652e-14
+  7p it2: rms=0.3620" gardées 7765/7808 A2=-2.718e-14
+  7p it3: rms=0.3618" gardées 7765/7808 A2=-2.717e-14
+  7p it4: rms=0.3618" gardées 7765/7808 A2=-2.717e-14
+  7p it5: rms=0.3618" gardées 7765/7808 A2=-2.717e-14
+  7p it6: rms=0.3618" gardées 7765/7808 A2=-2.717e-14
+  7p it7: rms=0.3618" gardées 7765/7808 A2=-2.717e-14
+  7p it8: rms=0.3618" gardées 7765/7808 A2=-2.717e-14
+  6p it0: rms=0.4263" gardées 7808/7808 A2=0.000e+00
+  6p it1: rms=0.4257" gardées 7808/7808 A2=0.000e+00
+  6p it2: rms=0.3752" gardées 7764/7808 A2=0.000e+00
+  6p it3: rms=0.3751" gardées 7764/7808 A2=0.000e+00
+  6p it4: rms=0.3751" gardées 7764/7808 A2=0.000e+00
+  6p it5: rms=0.3751" gardées 7764/7808 A2=0.000e+00
+  6p it6: rms=0.3751" gardées 7764/7808 A2=0.000e+00
+  6p it7: rms=0.3751" gardées 7764/7808 A2=0.000e+00
+  6p it8: rms=0.3751" gardées 7764/7808 A2=0.000e+00
+{
+ "n_ajustement": 7808,
+ "n_cache": 354,
+ "7p": {
+  "A2": -2.717e-14,
+  "rms_ajustement": 0.3618,
+  "erreur_mediane": 0.306,
+  "erreur_p95": 1.244
+ },
+ "6p": {
+  "A2": 0.0,
+  "rms_ajustement": 0.3751,
+  "erreur_mediane": 0.437,
+  "erreur_p95": 1.287
+ }
+}

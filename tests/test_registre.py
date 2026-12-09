@@ -17,6 +17,7 @@ SCEAUX = {
     "prereg_validation_croisee_2026-12-09.json": "3195db012e5e7822d7d46ea4e4921ab45b15284637ed4ecab58518539af47408",
     "verdict_validation_croisee_2026-12-09.json": "74e572b38fe2dacde6571358c4a01157f6deb85b5d9a1d58ac3712f0f1655c9f",
     "prereg_yarkovsky_fin_arc_2026-12-09.json": "0a2605c951dc43c014410ada206046e0b029c7d2e41185c53fba6c2366b67870",
+    "verdict_yarkovsky_fin_arc_2026-12-09.json": "8b9f0d2560f7b201a6a56d9646f8f7466a62803ed0ac815d7025832a8a2913a3",
     "verdict_O3_2026-12-09.json": "9337edacb3a3f96c66ce6e6ee71bdc053eaae37a09e2aa9f47a5d80d977a38ae",
 }
 
