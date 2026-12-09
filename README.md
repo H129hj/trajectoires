@@ -25,7 +25,7 @@ Statuts relus par un audit adversarial le 09/12/2026 ([docs/audit/2026-12-09.md]
 ```sh
 make install      # venv, dépendances épinglées, paquet en mode éditable
 make data         # éphémérides JPL DE440s (31 Mo)
-make test         # 24 tests, dont 2 régressions lentes
+make test         # 25 tests, dont 2 régressions lentes
 make help         # toutes les étapes du pipeline
 ```
 
