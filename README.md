@@ -42,17 +42,19 @@ data/raw/          mesures brutes (MPC, JPL), jamais retouchées      -> data/RE
 data/external/     éphémérides DE440s (hors dépôt, make data)
 data/interim/      nuages de points .npy (hors dépôt, régénérables)
 data/processed/    états ajustés d'Apophis
-src/trajectoires/  paquet : orbite (moteur), ajuste, corps_neuf, corps_neuf5, yarkovsky, chemins
-pipeline/          étapes numérotées 00 à 24 ; audit/ = scripts de l'audit adversarial
+src/trajectoires/  paquet : orbite (moteur), ajuste, corps_neuf, corps_neuf5, yarkovsky, initial, chemins
+pipeline/          étapes 00 à 34, rangées par étape dans pipeline/README.md ; audit/ = audit adversarial
 results/           sorties de chaque étape (logs, JSON, textes)
 registry/          préenregistrement et sceaux SHA-256 (jamais réécrits)
-tests/             unitaires, empreintes du registre, régressions
+tests/             unitaires, empreintes du registre, gel du code scellé, régressions
 docs/              rapport, pipeline, architecture, décisions, découvertes, audit, gestion de projet
 ```
 
 ## Pipeline et architecture
 
 - [docs/pipeline.md](docs/pipeline.md) : toutes les étapes, leurs entrées, sorties, cibles `make` et propriétaires.
+- [pipeline/README.md](pipeline/README.md) : la carte des scripts par étape (données, modèle, une nuit, partie agnostique, maths, visuels), avec leur sceau.
+- [docs/chaine-images.md](docs/chaine-images.md) : la suite, nos propres positions mesurées sur des images ZTF récentes, étape par étape et posées en problèmes de données.
 - [docs/architecture.md](docs/architecture.md) : schémas C4 (contexte, conteneurs, composants), arborescence et protocole de scellement.
 
 ## Documents

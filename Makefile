@@ -3,7 +3,7 @@ PY ?= .venv/bin/python
 P := pipeline
 BSP := data/external/de440s.bsp
 
-.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit tout
+.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit horizon loi honnetete verite integrateur replication chaos labo agnostique tout
 
 help:
 	@grep -E '^[a-z0-9-]+:.*## ' Makefile | awk -F':.*## ' '{printf "  %-13s %s\n", $$1, $$2}'
@@ -85,5 +85,34 @@ audit: $(BSP) ## recalculs de l'audit adversarial (σ groupés, O1 par fenêtre,
 	$(PY) $(P)/audit/yark2.py > results/audit_yark2029.log
 	$(PY) $(P)/audit/o1.py results/aveugle_O1_resultats.json > results/audit_o1.log
 	$(PY) $(P)/audit/rang.py > results/audit_rang.log
+
+horizon: $(BSP) ## horizon de prévisibilité d'Apophis (200 tirages robustes jusqu'en 2050)
+	$(PY) -u $(P)/25_horizon_apophis.py > results/horizon_apophis.log
+
+loi: $(BSP) ## loi de précision agnostique : apprentissage, test à l'aveugle, figure, verdict (long)
+	$(PY) -u $(P)/26_loi_precision.py apprentissage > results/loi_precision_apprentissage.log
+	$(PY) -u $(P)/26_loi_precision.py test > results/loi_precision_test.log
+	$(PY) $(P)/27_figure_loi.py
+	$(PY) $(P)/31_verdict_loi.py
+
+honnetete: $(BSP) ## T2 : l'ellipse annoncée couvre-t-elle les vraies observations futures ? (long)
+	$(PY) -u $(P)/28_honnetete_incertitude.py > results/honnetete_incertitude.log
+
+verite: $(BSP) ## T3 : la vérité est-elle indépendante de l'ajustement ?
+	$(PY) $(P)/29_verite_independante.py
+
+integrateur: $(BSP) ## convergence de l'intégrateur (rtol 1e-11 contre 1e-13)
+	$(PY) $(P)/30_convergence_integrateur.py
+
+replication: $(BSP) ## réplication de la loi v2 sur 100 objets neufs (long ; refuse un fichier non scellé)
+	$(PY) -u $(P)/32_replication_loi.py > results/loi_precision_replication.log
+
+chaos: $(BSP) ## croissance de l'erreur : puissance ou exponentielle (exploratoire)
+	$(PY) $(P)/33_croissance_chaos.py
+
+labo: $(BSP) ## données du laboratoire visuel -> results/labo.json
+	$(PY) -u $(P)/34_labo_donnees.py > results/labo.log
+
+agnostique: loi honnetete verite replication ## toute la partie agnostique (plusieurs heures)
 
 tout: test apophis maths sceau calibration visuels yarkovsky verdicts ## tout sauf les bancs et les tests à l'aveugle (longs)

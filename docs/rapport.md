@@ -40,6 +40,7 @@ Sources : `results/valide-sortie.txt`, `registry/apophis_2029_scelle.json`, `res
 
 **Ce que « avec précision » doit vouloir dire.** Une prédiction utile ne se juge pas seulement à son erreur, mais à l'honnêteté de l'incertitude qu'elle annonce. Sur ce point :
 - à 3 h, on sait que l'incertitude annoncée est fausse à un mois (la zone à 50 % ne contient la vérité que 7,7 % puis 15,4 % du temps, sur deux tirages) ;
+- après plusieurs nuits, l'ellipse d'erreur classique est trop petite sur tout géocroiseur : la vraie position tombe dedans 72 à 80 % du temps au lieu de 95 %. La correction « robuste » usuelle fait pire sur les arcs courts (46 à 66 %) et ne devient honnête qu'au-delà d'une vingtaine de blocs station × nuit (M21) ;
 - à 24 h, on ne peut pas encore conclure : avec 9 à 14 objets par test, même une méthode parfaite échouerait à nos critères dans 84 à 96 % des cas (M15). Il faut environ 100 objets exploitables par cas.
 
 **Conclusion.** À partir de données brutes, on prédit avec une grande précision la trajectoire d'un astéroïde bien observé : quelques secondes d'arc à quelques mois, une vingtaine de kilomètres huit ans à l'avance. Pour un astéroïde vu une seule nuit, la réponse dépend de la durée de cette nuit : 24 h suffisent pour le retrouver un mois plus tard, 3 h non. La frontière se situe entre les deux, et la démontrer proprement demande dix fois plus d'objets que nous n'en avons testés.

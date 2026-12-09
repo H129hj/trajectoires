@@ -74,7 +74,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 | --- | --- | --- | --- |
 | 4.1 | Moindres carrés robustes | ✅ | `ajuste`, `yarkovsky.ajuste7` |
 | 4.2 | Pondération par station ou par époque | 🟡 | testée sur Apophis : 0 km d'effet ; poids de Vereš non appliqués |
-| 4.3 | Erreurs corrélées par station et par nuit | 🟡 | facteur 3,55 sur Apophis ; ⏳ généralisation (test d'honnêteté) |
+| 4.3 | Erreurs corrélées par station et par nuit | 🟡 | facteur 3,55 sur Apophis ; généralisé (T2) : ellipse formelle trop petite partout, sandwich fiable seulement à ≥ 20 blocs ; ⏳ correction jackknife |
 | 4.4 | Croissance de l'erreur avec l'horizon | ✅ | erreur ∝ horizon^1,60 au-dessus du plancher (M19) |
 | 4.5 | Rencontres proches et chaos | 🟡 | Apophis : ×3 260 en 2029 ; non vérifiable avant 2029 ; non généralisé |
 
@@ -169,7 +169,7 @@ Chaque test est préenregistré avant son calcul, puis jugé contre de vraies ob
 | N° | Test | Sous-problèmes | Données | Critère | État |
 | --- | --- | --- | --- | --- | --- |
 | T1 | Loi de précision agnostique, apprise sur 60 objets, testée à l'aveugle sur 20 | 4.4, 7.1 | 80 objets | facteur 2 dans 70 % des cellules ; meilleure que le modèle nul | ✅ v1 réfutée (69 %), v2 corroborée (76 %), tag `verdict-T1` |
-| T2 | Honnêteté de l'ellipse d'ajustement, formelle contre robuste | 4.3, 5.3 | 80 objets | H1 : formelle < 85 % ; H2 : robuste dans [85 ; 99] % | ⏳ préenregistré, tag `prereg-honnetete` |
+| T2 | Honnêteté de l'ellipse d'ajustement, formelle contre robuste | 4.3, 5.3 | 80 objets | H1 : formelle < 85 % ; H2 : robuste dans [85 ; 99] % | ✅ rendu, tag `verdict-T2-honnetete` : H1 tenue (72-80 %), H2 réfutée (46-66 %), M21 |
 | T3 | Vérité indépendante : couverture et erreur avec et sans station partagée | 6.1 | O1, O1-bis | écart de couverture < 10 points | ✅ tenu (1,3 et 3,9 points), tag `verdict-T3` |
 | T4 | Rang de Mahalanobis local et uniformité des rangs, nuages conservés | 5.1, 5.2, 5.4 | nuages régénérés | rangs uniformes (Cramér-von Mises) | à coder |
 | T5 | Stations contre durée, plan factoriel | 7.4 | 60 objets | la durée prime si 2 stations sur 3 h < 1 station sur 24 h | à préenregistrer |
