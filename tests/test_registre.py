@@ -38,6 +38,7 @@ SCEAUX = {
     "verdict_test_images_2026-12-09.json": "ec091c17d668aead61674443f3166d60b8d232736dc6d7f69ddc50ce3d195ad6",
     "prereg_orbite_pixels_2026-12-09.json": "1a5c4afca898e2ad89a8ea117b45b2ccb8a13041b49d9ce3025adfbb3f845009",
     "verdict_orbite_pixels_2026-12-09.json": "d1e33e2fec8de40056be6e3871d3d1a64cc03e465755fb1be21f2570ef332ce0",
+    "additif_orbite_pixels_reprise_2026-12-09.json": "e2a3c988da20abbee222947dd054e654abc02518bd57bfe371562b7b0e0c26b7",
     "prereg_test_images_2026-12-09.json": "5f07081c65ecf0d117338cd6fa1ec694a035ab9726f859cf52c9d2835e605b91",
 }
 

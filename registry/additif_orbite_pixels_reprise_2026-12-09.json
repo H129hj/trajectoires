@@ -1,0 +1,37 @@
+{
+ "date_utc": "2026-12-09T17:27:52+00:00",
+ "objet": "Additif à prereg_orbite_pixels : nouvelle tentative pour les seuls objets exclus par une panne réseau",
+ "preregistrement": "registry/prereg_orbite_pixels_2026-12-09.json",
+ "verdict_inchange": "registry/verdict_orbite_pixels_2026-12-09.json reste le verdict de la réplication ; ce qui suit est une reprise déclarée comme telle",
+ "pourquoi": "5 exclusions sur 10 viennent de pannes réseau passagères (HTTP 503, SSL, délai, hôte injoignable) chez IRSA ou JPL Horizons. Elles ne disent rien de la méthode, et la règle d'origine ne les distinguait pas des échecs de méthode",
+ "objets_repris": [
+  "1989 KF",
+  "2001 OV60",
+  "Boyan",
+  "Vaasa",
+  "Starr"
+ ],
+ "objets_non_repris": "les 3 échecs de méthode (1999 NN11, Sveta, Davidvito) et 1995 UX5 (4 positions) gardent leur exclusion : ce sont des résultats",
+ "ce_qui_est_connu_avant": "aucun résultat de calcul des 5 objets repris : leur suivi s'est arrêté au téléchargement",
+ "regle": {
+  "motif_panne_reseau": "HTTP Error (5\\d\\d|408|429)|urlopen error|timed out|No route|SSL|Connection (reset|refused|aborted)|Remote end closed",
+  "attentes_s": [
+   60,
+   180,
+   600
+  ],
+  "processus": 2,
+  "lecture": "celle de pipeline/43, recopiée sans changement : H1 Wilcoxon unilatéral p < 0,05 sur au moins 6 objets retenus, sinon non concluante ; H2 médiane des erreurs de mesure ≤ 0,08″"
+ },
+ "ordre": "écrit et poussé avant la nouvelle tentative",
+ "empreintes": {
+  "pipeline/46_reprise_orbite_pixels.py": "59bd9d5d87b276ad574c03716e248973efdef478d162ff67a60ab1fb6cd7daea",
+  "pipeline/43_replication_orbite_pixels.py": "cf0d9c369bbea04857d46e9574112802377c98daacfa9d77ee668a7940614415",
+  "pipeline/42_orbite_depuis_pixels.py": "1233ea810ed68a8d34603b62abe51715cf8861221c536f8b7d52c332404e57e8",
+  "configs/orbite_pixels.json": "155f63fe0f2c99dbe4dfc7db92393f65705edc41d171c176a8090f5e6be8a2cd",
+  "src/trajectoires/images.py": "4080d1eda5c22f3360b030655db2dbdab7ce4cab4a419b46e7cce3df0a27cfed",
+  "src/trajectoires/initial.py": "b7b8fbfb22622bd18805f85c16614f1e31e7421725f3a1fbbe9ac00234bbd4c5",
+  "registry/verdict_orbite_pixels_2026-12-09.json": "d1e33e2fec8de40056be6e3871d3d1a64cc03e465755fb1be21f2570ef332ce0",
+  "results/orbite_pixels_replication.json": "022a7c28f320983657e45bf92cd113b7ec79449224f092b2e5ec77630b02c727"
+ }
+}
