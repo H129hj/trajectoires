@@ -1,0 +1,5 @@
+# Python 3.14 — versions utilisées pour tous les résultats de ce dépôt
+numpy==2.4.2
+scipy==1.17.1
+jplephem==2.24
+sympy==1.14.0

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+# éphémérides JPL (31 Mo, retéléchargeables : https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp)
+donnees/de440s.bsp
+# nuages de points (régénérés par banc3.py / teste_grille)
+banc3_nuages/
+grille_nuages/
+.DS_Store

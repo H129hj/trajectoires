@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bsp binary
+*.npy binary
+# sorties de calcul : diff lisible mais non fusionnables à la main
+*_resultats.json linguist-generated=true -merge
+*.log linguist-generated=true
