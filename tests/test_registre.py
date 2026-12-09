@@ -13,6 +13,7 @@ SCEAUX = {
     "lancement_O1_2026-12-09.json": "45efeff59741ea320655c3013031e92fcb77051f75f8cd695be5e4491983d3d7",
     "lancement_O1_correctif_2026-12-09.json": "157d31b0b42344b9dc8b7e49104fba331f254ff9f53a2940155092263303b412",
     "verdict_O1_2026-12-09.json": "f1c75fe8b6b1cde92eb7ce8373ddbb5544196cd88036e99fe3c90f108be254e7",
+    "prereg_iter5_2026-12-09.json": "b321c53bd83b620a60cecc73d228cca7ae0a1b9ff44e37b4510439a6e248d20c",
     "verdict_O3_2026-12-09.json": "9337edacb3a3f96c66ce6e6ee71bdc053eaae37a09e2aa9f47a5d80d977a38ae",
 }
 

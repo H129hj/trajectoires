@@ -4,6 +4,7 @@ Chaque décision de méthode est écrite ici avec son motif et ce qu'elle a chan
 
 | N° | Date | Décision | Motif mesuré | Effet |
 | --- | --- | --- | --- | --- |
+| D-18 | 09/12/2026 | Itération 5 : covariance σ²I + b²11ᵀ par bloc station-nuit, b = 0,206″ mesuré sur Apophis ; test du mécanisme (itération 4 sur banc biaisé), porte, nouveau tirage à l'aveugle | O1 : 24 h réfuté ; l'EDA montre des biais de station (31 stations sur 61 à plus de 5 erreurs types) | Préenregistré (`registry/prereg_iter5_2026-12-09.json`) ; go d'Hugo (T16) |
 | D-17 | 09/12/2026 | Verdict O1 scellé : 3 h corroboré prospectivement, 24 h réfuté. Pas d'itération 5 sans décision de l'équipe | Critères du préenregistrement appliqués tels quels ; l'observation exploratoire sur la pré-découverte n'entre pas dans le verdict | `registry/verdict_O1_2026-12-09.json` |
 | D-16 | 09/12/2026 | Porte O3 de l'itération 4 passée : lancement d'O1 | 50 % : 40,8 % [27,7 ; 54,4] ; 95 % : 93,9 % [86 ; 99] ; χ²/ddl médian 0,269 à 24 h ; rayon à 95 % à J+30 (24 h) de 137′ à 15,5′ | Verdict et lancement scellés (`registry/verdict_O3_iter4_*`, `registry/lancement_O1_*`) |
 | D-15 | 09/12/2026 | Itération 4 (`grille_adaptative`) : σ estimé sur la grille la plus fine, σ = max(0,5″, √(χ²/ddl)), zoom adaptatif jusqu'à une taille effective ≥ 30 | La v3 estimait σ sur la grille grossière : χ²min de 20 à 5·10¹¹ à 24 h (attendu ≈ ddl·0,25) ; sur 2 essais, χ²min retombe à 4,5 et 15,6 | Préenregistré (`registry/prereg_iter4_2026-12-09.json`) avant le banc complet ; go de l'équipe (Hugo) |

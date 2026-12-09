@@ -1,0 +1,61 @@
+{
+ "date_utc": "2026-12-09T11:44:41+00:00",
+ "empreintes": {
+  "pipeline/19_banc_synthetique_biais.py": "1492eea88b8ff41d8124f3944c4c2cae5d5aa41113d49b963f2d3ea418050e4e",
+  "pipeline/20_aveugle_O1bis.py": "88f5b8effb5f60d3df4d0ec5409fc48731af5843c702f2ffdb1a1a5b7aaed9ab",
+  "src/trajectoires/corps_neuf.py": "ffe88832cb0cf9c958868e111c28ffbc6e6349e82ad9c1db1d3a6774a53ef5f5",
+  "src/trajectoires/corps_neuf5.py": "b44429e133171fbb9df539014ea15491968883ad6fa9b6ed99b664b8c1db18a6",
+  "src/trajectoires/orbite.py": "7294318b5502b1ec4660c9846254d6dc218cbff6d2833d43a9768a65dee828bf"
+ },
+ "hypothese": "M9 : à 24 h, les régions deviennent plus fines que les erreurs systématiques réelles (décalage commun aux mesures d'une même station dans une même nuit).",
+ "modele": "covariance σ²·I + b²·11ᵀ par bloc (station, nuit), par coordonnée ; χ² généralisé par blanchiment exact (tests/test_blanchiment.py) ; σ = max(0,5″, √(χ²/ddl)) ; b = 0,206″",
+ "objet": "Itération 5 : erreurs systématiques par station et par nuit (décision D-18, go d'Hugo « continue la science et les validations »)",
+ "regle_b": "b = RMS des biais moyens par station d'Apophis (61 stations à au moins 30 mesures, toutes incluses, results/eda/eda_resume.json) = 0,206″ ; objet indépendant des bancs et des tirages",
+ "regle_tirage": "neo_recents.json privé des 20 objets du banc (graine 7) et des 20 d'O1 : 40 restants, 20 tirés avec la graine 20261210",
+ "tests": [
+  {
+   "id": "T5a mécanisme",
+   "prediction_si_M9_vraie": "strate 24 h : région à 95 % < 85 % ; strate 3 h : ≥ 85 %",
+   "quoi": "itération 4 (grille_adaptative) sur le banc synthétique biaisé (pipeline/19 grille4)",
+   "refute_M9_si": "strate 24 h ≥ 85 % à 95 %"
+  },
+  {
+   "critere": "région à 50 % dans [40 ; 60] %, à 95 % dans [88 ; 99] %, 32 cas",
+   "id": "T5b porte",
+   "quoi": "itération 5 (grille_systematique) sur le même banc biaisé (pipeline/19 grille5)"
+  },
+  {
+   "critere": "par strate : région à 95 % ≥ 85 % à J+1/2 et à J+30/60 ; région à 50 % dans [35 ; 65] % ; bootstrap sur les objets ; « réfuté » ou « corroboré »",
+   "id": "T5c aveugle O1-bis",
+   "quoi": "itération 5 sur le nouveau tirage ci-dessous (pipeline/20), lancé seulement si T5b passe"
+  },
+  {
+   "id": "T5d rétro",
+   "quoi": "itération 5 sur les 20 objets d'O1 (déjà vus)",
+   "statut": "analyse secondaire descriptive, jamais un verdict"
+  }
+ ],
+ "tirage_O1bis": [
+  "2025 RG5",
+  "2025 RL3",
+  "2025 RW4",
+  "2025 SC42",
+  "2025 SE3",
+  "2025 SE7",
+  "2025 SK2",
+  "2025 SM",
+  "2025 SS1",
+  "2025 TD12",
+  "2025 TT2",
+  "2025 TZ",
+  "2025 UA4",
+  "2025 UO43",
+  "2025 UW7",
+  "2025 UX6",
+  "2025 UZ4",
+  "2025 VF1",
+  "2025 VM1",
+  "2025 VQ1"
+ ],
+ "transparence": "aucune observation des 20 nouveaux objets n'a été téléchargée ; leurs éléments orbitaux (q, e, i, H) figurent dans l'EDA de population, sans aucune mesure de position"
+}
