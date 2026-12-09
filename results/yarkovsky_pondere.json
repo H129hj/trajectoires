@@ -1,0 +1,19 @@
+{
+ "passe1": {
+  "A2": -2.75e-14,
+  "rms": 0.3633
+ },
+ "passe2": {
+  "A2": -2.674e-14,
+  "sigma_A2": 7.16e-16,
+  "n_obs": 7868
+ },
+ "distance_2029_km": 38027.5,
+ "instant_TDB_JD": 2462240.407091,
+ "distance_JPL_km": 38011.5,
+ "distance_sceau_km": 38027.5,
+ "A2_JPL": -2.901766637153165e-14,
+ "sigma_station_median": 0.236,
+ "n_stations": 237,
+ "sigma_global": 0.236
+}

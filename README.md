@@ -53,6 +53,9 @@ docs/              gestion de projet, décisions, cartographie IA/humain, EDA, d
 | Galois, géométrie, plan b | `09`, `10`, `11` | `results/` |
 | Sceau Yarkovsky 2029 | `12_yarkovsky_sceau.py` | `registry/` (une seule fois), sinon `results/apophis_2029_rejeu.json` |
 | Données des visuels | `13_visuels.py` | `results/visuels_donnees.json` |
+| Porte O3 de l'itération 4 (grille adaptative) | `14_banc_synthetique_grille4.py` | `results/synth_grille4_resultats.json` |
+| Yarkovsky : A2 du JPL imposé | `15_yarkovsky_comparaison.py` | `results/yarkovsky_comparaison.json` |
+| Yarkovsky : pondération par station | `16_yarkovsky_pondere.py` | `results/yarkovsky_pondere.json` |
 
 Attention : `corps_neuf` active à l'import un adoucissement gravitationnel (`EPS`), utile seulement pour les nuages. Toute prédiction publiée passe par un script qui ne l'importe pas, ou qui vérifie `EPS == 0`. Voir le journal des décisions, D-05.
 

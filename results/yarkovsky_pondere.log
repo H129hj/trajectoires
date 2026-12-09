@@ -1,0 +1,33 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+it0: rms=0.4265" gardées 8162 A2=-2.702e-14 UA/j²
+it1: rms=0.4132" gardées 8162 A2=-2.683e-14 UA/j²
+it2: rms=0.3634" gardées 8119 A2=-2.751e-14 UA/j²
+it3: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it4: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it5: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it6: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it0: rms=0.4133" gardées 8162 A2=-2.602e-14 UA/j²
+it1: rms=0.4135" gardées 8162 A2=-2.604e-14 UA/j²
+it2: rms=0.3518" gardées 7867 A2=-2.657e-14 UA/j²
+it3: rms=0.3515" gardées 7867 A2=-2.665e-14 UA/j²
+it4: rms=0.3515" gardées 7868 A2=-2.674e-14 UA/j²
+it5: rms=0.3515" gardées 7868 A2=-2.674e-14 UA/j²
+{
+ "passe1": {
+  "A2": -2.75e-14,
+  "rms": 0.3633
+ },
+ "passe2": {
+  "A2": -2.674e-14,
+  "sigma_A2": 7.16e-16,
+  "n_obs": 7868
+ },
+ "distance_2029_km": 38027.5,
+ "instant_TDB_JD": 2462240.407091,
+ "distance_JPL_km": 38011.5,
+ "distance_sceau_km": 38027.5,
+ "A2_JPL": -2.901766637153165e-14,
+ "sigma_station_median": 0.236,
+ "n_stations": 237,
+ "sigma_global": 0.236
+}
