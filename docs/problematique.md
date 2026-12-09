@@ -4,7 +4,13 @@ Ce document pose la question du projet, la découpe en sous-questions réfutable
 
 ## 1. La problématique
 
-**Une seule nuit d'observations suffit-elle à annoncer où sera un astéroïde dans un mois, avec une région d'incertitude dont le taux de couverture affiché est réellement tenu ?**
+> **Dans quelle mesure peut-on prédire avec précision la trajectoire future d'un astéroïde à partir de données brutes d'observation astronomique ?**
+
+C'est la problématique de l'équipe. Notre réponse chiffrée est en tête du [rapport](rapport.md).
+
+Pour y répondre, on l'a rendue testable sous deux angles :
+- **un astéroïde très observé** (Apophis, 17 ans de mesures) : jusqu'où va la précision quand les données abondent ?
+- **un astéroïde vu une seule nuit** : la question la plus dure, reformulée ainsi : *une seule nuit d'observations suffit-elle à annoncer où sera l'astéroïde dans un mois, avec une zone d'incertitude dont le taux de couverture annoncé est réellement tenu ?*
 
 Pourquoi c'est difficile :
 - une nuit mesure bien la direction de l'objet, mal sa distance ρ et sa vitesse le long de la ligne de visée ρ̇ ;

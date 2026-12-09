@@ -1,4 +1,8 @@
-# Trajectoires : prédire un corps céleste vu une seule nuit
+# Trajectoires : prédire la trajectoire d'un astéroïde
+
+> **Problématique.** Dans quelle mesure peut-on prédire avec précision la trajectoire future d'un astéroïde à partir de données brutes d'observation astronomique ?
+>
+> **Réponse courte.** Très précisément pour un astéroïde bien observé (1″ à quelques mois, une vingtaine de kilomètres huit ans à l'avance pour Apophis). Pour un astéroïde vu une seule nuit, tout dépend de la durée de cette nuit : 24 h suffisent pour le retrouver un mois plus tard, 3 h non. Détail et chiffres : [docs/rapport.md](docs/rapport.md).
 
 Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à partir de l'astrométrie brute du Minor Planet Center.
 - Elle est étalonnée sur Apophis, puis appliquée à des géocroiseurs découverts en 2025.

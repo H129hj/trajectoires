@@ -2,9 +2,39 @@
 
 Ce rapport ne reprend que nos propres tests et leurs chiffres, tirés de `results/` et `registry/`. Chaque résultat est comparé à une référence, puis questionné : pourquoi ce chiffre, et que vaut-il ? La relecture par un audit extérieur est à part, dans [audit/2026-12-09.md](audit/2026-12-09.md). La chaîne de calcul est décrite dans [pipeline.md](pipeline.md).
 
-## 1. La question, et comment on juge
+## Réponse à la problématique
 
-On observe un astéroïde une seule nuit (3 h ou 24 h de mesures). Peut-on dire où il sera dans un jour, puis dans un mois, et annoncer une incertitude honnête ?
+> **Dans quelle mesure peut-on prédire avec précision la trajectoire future d'un astéroïde à partir de données brutes d'observation astronomique ?**
+
+**Réponse courte.** Dans une très large mesure, à condition d'avoir assez de durée d'observation. Avec seulement des données brutes et une chaîne écrite de zéro, la précision dépend avant tout de la durée de l'arc observé, bien plus que de la méthode. Elle varie d'un facteur supérieur à un million entre 17 ans de mesures et une seule nuit de 3 h.
+
+| Données de départ | Horizon prédit | Erreur médiane obtenue | Comparé à | Ce qu'on peut affirmer |
+| --- | --- | --- | --- | --- |
+| Apophis, 17 ans de mesures (2004-2020) | 1 à 5 mois | **1,08″** (0,0003°) | précision des mesures : 0,36″ | prédiction quasi au niveau du bruit des télescopes |
+| Apophis, 3 ans seulement (2004-2007) | 1 à 14 ans | **4,2″** | même chaîne, arc long : 1,08″ | l'erreur grandit quand l'arc raccourcit, mais reste minuscule |
+| Apophis, toutes les mesures | 8 ans (13/04/2029) | distance de **38 027,5 km, σ ≈ 20 km** (0,05 %) | JPL, avec radar : 38 011,5 km | compatible avec les professionnels ; jugé en 2029 |
+| Un astéroïde neuf, une nuit de 24 h | 1 à 2 jours | **3 à 11″** (0,05′ à 0,19′) | méthode naïve : 1,5′ à 1,7′ | très précis à court terme |
+| Une nuit de 24 h | 1 à 2 mois | **20′ à 43′** (0,3° à 0,7°) | méthode naïve : 11° à 17° | on retrouve l'objet dans un champ de télescope ; l'incertitude annoncée n'est pas encore prouvée honnête |
+| Une nuit de 3 h | 1 à 2 jours | **31′ à 34′** (environ 0,5°) | méthode naïve : 5′ | la méthode naïve fait mieux comme point |
+| Une nuit de 3 h | 1 à 2 mois | **16° à 32°** | méthode naïve : 13° à 20° | **impossible** : la zone possible couvre une centaine de degrés de ciel |
+
+Sources : `results/valide-sortie.txt`, `registry/apophis_2029_scelle.json`, `results/audit_yark2029.log`, `results/aveugle_O1_resultats.json`, `results/aveugle_O1bis_resultats.json` (médianes par fenêtre, deux tirages de 20 objets).
+
+**Ce qui limite la prédiction, du plus fort au plus faible.**
+1. **La durée d'observation.** Une nuit mesure bien la direction de l'objet, très mal sa distance et sa vitesse radiale. À 3 h, ces deux inconnues restent libres ; à 24 h, la courbure du mouvement commence à les fixer.
+2. **Les erreurs réelles des télescopes.** Les mesures d'une même station, une même nuit, se trompent ensemble. En tenir compte multiplie l'incertitude de Yarkovsky par 3,55 et celle de 2029 par 5.
+3. **Les petites forces.** Sur des années, la poussée de la chaleur du Soleil (Yarkovsky, un dix-milliardième de sa gravité) déplace Apophis d'une centaine de kilomètres en 2029 : on la mesure depuis les données brutes seules, à environ 10 σ.
+4. **Les mathématiques.** L'équation de Gauss n'a pas de formule exacte (groupe S₈) : on ne peut prédire qu'en calculant un nuage de solutions possibles, jamais une réponse unique à partir d'une nuit.
+
+**Ce que « avec précision » doit vouloir dire.** Une prédiction utile ne se juge pas seulement à son erreur, mais à l'honnêteté de l'incertitude qu'elle annonce. Sur ce point :
+- à 3 h, on sait que l'incertitude annoncée est fausse à un mois (la zone à 50 % ne contient la vérité que 7,7 % puis 15,4 % du temps, sur deux tirages) ;
+- à 24 h, on ne peut pas encore conclure : avec 9 à 14 objets par test, même une méthode parfaite échouerait à nos critères dans 84 à 96 % des cas (M15). Il faut environ 100 objets exploitables par cas.
+
+**Conclusion.** À partir de données brutes, on prédit avec une grande précision la trajectoire d'un astéroïde bien observé : quelques secondes d'arc à quelques mois, une vingtaine de kilomètres huit ans à l'avance. Pour un astéroïde vu une seule nuit, la réponse dépend de la durée de cette nuit : 24 h suffisent pour le retrouver un mois plus tard, 3 h non. La frontière se situe entre les deux, et la démontrer proprement demande dix fois plus d'objets que nous n'en avons testés.
+
+## 1. Notre angle, et comment on juge
+
+Pour répondre, on a pris deux cas extrêmes : Apophis, observé pendant 17 ans, et des astéroïdes neufs vus une seule nuit (3 h ou 24 h de mesures). Peut-on dire où ils seront dans un jour, puis dans un mois, et annoncer une incertitude honnête ?
 
 On ne se juge jamais seul. Chaque chiffre est comparé à l'une de quatre références :
 - **la réalité** : les observations suivantes, cachées pendant le calcul ;
