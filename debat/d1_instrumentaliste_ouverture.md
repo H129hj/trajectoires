@@ -1,0 +1,18 @@
+# D1, camp instrumentaliste, ouverture
+
+Thèse : on ne prédit qu'une distribution de probabilité sur des mesures futures ; « l'objet » et « sa trajectoire » sont des variables internes au modèle. Il y a quelque chose là-haut, mais ce que l'on teste, donc ce qu'on a le droit d'annoncer, porte sur les observables.
+
+Termes. Mesure : n-uplet (instant, station, α, δ, catalogue de référence, erreur déclarée) ; une direction relevée contre des étoiles par un instrument, pas une position du corps. Loi prédictive : distribution des mesures futures connaissant les passées et un modèle de l'instrument. Objet : hypothèse qu'un ensemble de détections provient d'une même source (liaison). Trajectoire : paramètre latent jamais observé directement. Calibration : part des vérités dans une région à x %, qui doit valoir x %.
+
+1. L'identité d'un corps neuf est une inférence, et elle peut être fausse : 2020 SO catalogué comme astéroïde, poussée de radiation trop forte (rapport surface/masse élevé), spectroscopie : étage Centaur de Surveyor 2 (1966). La « trajectoire de l'astéroïde » n'a jamais existé ; il y avait une liaison et un modèle, et l'écart mesures/modèle a fait tomber l'hypothèse. Pour un tracklet de 3 h, la liaison même est incertaine ; une région qui dépasse la moitié du ciel après J+3 dit « on ne sait pas encore s'il y a un individu au sens prédictif ».
+2. Une nuit ne détermine pas une trajectoire : 4 paramètres sur 6 ; le réaliste qui annonce « la trajectoire » annonce en partie son a priori. « On prédit la région où tombera la prochaine mesure » l'expose et le rend testable : 91 % à J+1, 76 % à J+30 sont des propriétés de la loi prédictive.
+3. La mesure contient l'instrument : biais régionaux des catalogues (débiaisage publié, Chesley, Baer et Monet, Icarus, 2010 ; Gaia les a fortement réduits). Une position contre un catalogue biaisé est une autre grandeur ; prédire des mesures intègre biais de catalogue et bruit de station, ce qui manque à notre Apophis.
+4. Vulcain : Le Verrier explique Uranus par Neptune, puis le périhélie de Mercure par Vulcain, « vue » plusieurs fois ; le résidu était réel, l'objet non ; la relativité générale l'a dissous (1915). Seule la loi prédictive survit au changement de cadre.
+
+Ce que ça change, en mieux. Validation : les 22σ d'Apophis sont mesurés contre le JPL, un autre modèle, pas contre le monde ; seul juge : mesures cachées et score propre (log-score) par station et catalogue. Biais de sélection : on peut COMPTER les objets perdus : une région à 95 % pointée par un relevé sans rien retrouver est un échec observé, si l'on connaît les champs pointés. Notions : la frontière individu/population se mesure par le gain d'information sur les mesures futures, pas sur l'état.
+
+Attaque attendue (miracle, OSIRIS-REx, 2008 TC3) : chacun de ces succès est une prédiction d'observables nouveaux confirmée ; l'instrumentalisme gagne en étendant l'ensemble des observables ; relier fragments et corps reste une inférence de liaison.
+
+Concessions : il existe une source physique ; Newton + relativité est parmi les lois les mieux éprouvées ; la trajectoire est un outil de calcul indispensable, gardée comme variable, refusée comme cible.
+
+Expérience : deux chaînes pré-enregistrées. A, réaliste, règle forces et a priori pour approcher l'état publié par le JPL ; B, instrumentaliste, optimise le log-score sur mesures cachées par station et catalogue. Jugées sur observations postérieures à la coupure. Pari : B l'emporte en calibration, et des résidus propres aux stations subsistent après le meilleur état de A. Me donnerait tort : un seul état à 6 paramètres + Yarkovsky ramène les résidus au bruit pour chaque station (χ² réduit ≈ 1).
