@@ -21,17 +21,17 @@ def resume(nom, e):
 
 e21 = json.load(open(PROCESSED / 'etat_2459215.json')); e08 = json.load(open(PROCESSED / 'etat_2454466.json')); eT = json.load(open(PROCESSED / 'etat_2462000.json'))
 cache = np.where(t_all >= 2459215.5)[0]
-say(f"[A] ajustement 2004-2020 ({e21['n']} obs, rms {e21['rms']:.3f}\") -> observations 2021-2026 jamais vues")
-ea = predit(e21, cache); resume("    prédiction 2021-2026", ea)
+say(f"[A] ajustement 2004-2020 ({e21['n']} obs, rms {e21['rms']:.3f}\") -> observations 2021 (janv.-mai) jamais vues")
+ea = predit(e21, cache); resume("    prédiction 2021 (janv.-mai)", ea)
 for an, j0, j1 in [(2021, 2459215.5, 2459580.5), (2022, 2459580.5, 2459945.5), (2023, 2459945.5, 2460310.5), (2024, 2460310.5, 2460676.5), (2025, 2460676.5, 2461041.5), (2026, 2461041.5, 2461406.5)]:
     m = (t_all[cache] >= j0) & (t_all[cache] < j1)
     if m.sum(): say(f"      {an}: n={m.sum()} médiane={np.median(ea[m]):.3f}\"")
 c8 = np.where(t_all >= 2454466.5)[0]
-say(f"[B] ajustement 2004-2007 seulement ({e08['n']} obs) -> 2008-2026 jamais vues")
-resume("    prédiction 2008-2026", predit(e08, c8))
-resume("    dont 2021-2026 (14 à 19 ans plus tard)", predit(e08, cache))
+say(f"[B] ajustement 2004-2007 seulement ({e08['n']} obs) -> 2008-2021 jamais vues")
+resume("    prédiction 2008-2021", predit(e08, c8))
+resume("    dont janv.-mai 2021 (14 ans après la fin de l'ajustement)", predit(e08, cache))
 
-say("[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021-2026)")
+say("[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021 (janv.-mai))")
 idx = np.where(t_all < 2459215.5)[0]
 for nom, corps, relat in [("    Soleil seul (Kepler)", [10], False), ("    Soleil + planètes + Lune, sans relativité", list(GM), False)]:
     orbite.CORPS = corps

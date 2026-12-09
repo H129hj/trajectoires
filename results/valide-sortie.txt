@@ -1,10 +1,10 @@
-[A] ajustement 2004-2020 (4640 obs, rms 0.335") -> observations 2021-2026 jamais vues
-    prédiction 2021-2026: n=3511  médiane=1.077"  rms=1.203"  95 %=1.950"  max=8.35"
+[A] ajustement 2004-2020 (4640 obs, rms 0.335") -> observations 2021 (janv.-mai) jamais vues
+    prédiction 2021 (janv.-mai): n=3511  médiane=1.077"  rms=1.203"  95 %=1.950"  max=8.35"
       2021: n=3511 médiane=1.077"
-[B] ajustement 2004-2007 seulement (1374 obs) -> 2008-2026 jamais vues
-    prédiction 2008-2026: n=6783  médiane=4.185"  rms=4.149"  95 %=6.013"  max=8.82"
-    dont 2021-2026 (14 à 19 ans plus tard): n=3511  médiane=5.094"  rms=4.738"  95 %=6.255"  max=8.82"
-[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021-2026)
+[B] ajustement 2004-2007 seulement (1374 obs) -> 2008-2021 jamais vues
+    prédiction 2008-2021: n=6783  médiane=4.185"  rms=4.149"  95 %=6.013"  max=8.82"
+    dont janv.-mai 2021 (14 ans après la fin de l'ajustement): n=3511  médiane=5.094"  rms=4.738"  95 %=6.255"  max=8.82"
+[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021 (janv.-mai))
     Soleil seul (Kepler): ajustement rms=212.27" ; prédiction médiane=659.75" max=2254.4"
     Soleil + planètes + Lune, sans relativité: ajustement rms=0.34" ; prédiction médiane=3.20" max=6.9"
 [D] approche terrestre d'avril 2029 (ajustement sur toutes les données, 8 118 obs)

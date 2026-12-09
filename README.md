@@ -7,7 +7,9 @@ Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à 
 
 | Résultat | Valeur | Statut |
 | --- | --- | --- |
-| Apophis, observations 2021-2026 cachées | 1,08″ médiane | corroboré |
+| Apophis, 3 511 observations de janv.-mai 2021 cachées (ajustement 2004-2020) | 1,08″ médiane | corroboré |
+| Apophis, ajustement 2004-2007 seul, prédiction 2008-2021 | 4,2″ médiane | corroboré |
+| Yarkovsky d'Apophis (A2, optique seule) | −2,75·10⁻¹⁴ ± 0,07·10⁻¹⁴ UA/j² (JPL : −2,90·10⁻¹⁴) | re-détecté à 38 σ, à 2 σ du JPL |
 | Apophis, 13/04/2029 (Yarkovsky en 7e paramètre) | 38 027,5 km ± 3,9 km (JPL : 38 011,5) | scellé, tag `sceau-apophis-2029` |
 | Corps neuf 24 h, région à 95 % / 50 % | 92 % / 49 % | échantillon de réglage seulement |
 | Corps neuf 3 h, région à 95 % / 50 % | 91 % / 34 % | cœur trop étroit (réfuté à 50 %) |

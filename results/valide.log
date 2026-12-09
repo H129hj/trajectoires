@@ -1,11 +1,11 @@
 observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
-[A] ajustement 2004-2020 (4640 obs, rms 0.335") -> observations 2021-2026 jamais vues
-    prédiction 2021-2026: n=3511  médiane=1.077"  rms=1.203"  95 %=1.950"  max=8.35"
+[A] ajustement 2004-2020 (4640 obs, rms 0.335") -> observations 2021 (janv.-mai) jamais vues
+    prédiction 2021 (janv.-mai): n=3511  médiane=1.077"  rms=1.203"  95 %=1.950"  max=8.35"
       2021: n=3511 médiane=1.077"
-[B] ajustement 2004-2007 seulement (1374 obs) -> 2008-2026 jamais vues
-    prédiction 2008-2026: n=6783  médiane=4.185"  rms=4.149"  95 %=6.013"  max=8.82"
-    dont 2021-2026 (14 à 19 ans plus tard): n=3511  médiane=5.094"  rms=4.738"  95 %=6.255"  max=8.82"
-[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021-2026)
+[B] ajustement 2004-2007 seulement (1374 obs) -> 2008-2021 jamais vues
+    prédiction 2008-2021: n=6783  médiane=4.185"  rms=4.149"  95 %=6.013"  max=8.82"
+    dont janv.-mai 2021 (14 ans après la fin de l'ajustement): n=3511  médiane=5.094"  rms=4.738"  95 %=6.255"  max=8.82"
+[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021 (janv.-mai))
   Soleil seul (Kepler) it0: rms=7986.395"  gardées 4651/4651  |dx|=98029.7 km
   Soleil seul (Kepler) it1: rms=297.264"  gardées 4651/4651  |dx|=43102.3 km
   Soleil seul (Kepler) it2: rms=227.433"  gardées 4565/4651  |dx|=36010.5 km
