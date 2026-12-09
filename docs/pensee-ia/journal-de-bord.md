@@ -94,7 +94,7 @@ tester chaque étape par au moins deux chemins.
 | Frontend du labo des orbites | une page HTML à partir d'un schéma de données | page de 7 sections | gardée ; deux défauts corrigés au rendu ; publiée |
 | Revue experte de la chaîne | complétude de la chaîne, vue par un expert | coupé par la fin de session, rien rendu | à relancer si besoin |
 | Conception de la chaîne image | sources d'images, état de l'art, plan, protocole, avec sources | rapport sourcé, chaque fait marqué « lu », « mesuré » ou « estimé » | `docs/chaine-images.md`. Ses estimations de volume ont été vérifiées par nous (38 Mo par pose) |
-| Architecture de configuration (copie isolée) | sortir les paramètres en dur vers `configs/`, sans toucher au scellé | en cours | à relire avant fusion |
+| Architecture de configuration (copie isolée) | sortir les paramètres en dur vers `configs/`, sans toucher au scellé | 13 configs, chargeur validé (`config.py`), 9 scripts migrés, `tests/test_configs.py` qui mord dans les trois sens (config, script scellé, préenregistrement) ; a relevé que la règle de choix des cibles était recopiée dans 4 scripts | fusionné après relecture : aucun octet scellé touché (diff vide), valeurs de 37 identiques au préenregistrement ; limites dites par l'agent : 6 scripts non rejoués, quelques contrôles faibles |
 | Tournoi des orbites (copie isolée) | 8 candidats pour une nuit, 5 incertitudes, mêmes cas | en cours | à relire avant fusion |
 | Frontend du labo des images | une page à partir des données du labo image | page de 5 sections ; l'agent a relevé une erreur dans `docs/tournoi-images.md` (degrés choisis par la validation croisée) | page publiée après vérification du rendu ; le document est corrigé |
 
