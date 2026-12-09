@@ -15,12 +15,15 @@ import numpy as np
 sys.argv = [sys.argv[0]]
 from trajectoires.orbite import residus, terre, AU
 from trajectoires import ajuste as A
+from trajectoires import config
 from trajectoires.chemins import PROCESSED, RESULTS
 from trajectoires import yarkovsky as Y
 
+CFG = config.charge('horizon_apophis')       # paramètres : configs/horizon_apophis.json
+
 obs, R = A.obs, A.R
-eT = json.load(open(PROCESSED / 'etat_2462000.json')); t0 = eT['t0']
-x, garde, rms = Y.ajuste7(t0, np.hstack([eT['x'], 0.0]), list(obs), R, iters=4)
+eT = json.load(open(PROCESSED / CFG['etat'])); t0 = eT['t0']
+x, garde, rms = Y.ajuste7(t0, np.hstack([eT['x'], 0.0]), list(obs), R, iters=CFG['iters_ajuste7'])
 
 # Covariance robuste (sandwich, blocs station-nuit)
 D = Y.D
@@ -39,16 +42,13 @@ for ix in blocs.values():
 V = JtJi @ M @ JtJi
 Vf = JtJi * math.sqrt((r0[g] ** 2).mean()) ** 2
 
-N = 200
-rng = np.random.default_rng(20261209)
+N = CFG['n_tirages']
+rng = np.random.default_rng(CFG['graine'])
 def tirages(C):
     return x + rng.multivariate_normal(np.zeros(7), C, size=N)
 
-DATES = {'2021-05-20 (dernière mesure au sol)': 2459355.5, '2028-01-01': 2461771.5, '2029-04-12': 2462238.5,
-         '2029-04-13 21:46 (rencontre)': 2462240.407, '2029-04-15': 2462241.5, '2030-01-01': 2462502.5,
-         '2033-01-01': 2463598.5, '2036-04-13': 2464797.5, '2040-01-01': 2466154.5, '2045-01-01': 2467981.5,
-         '2050-01-01': 2469807.5}
-out = {'n_tirages': N, 'graine': 20261209, 'rms_arcsec': rms, 'A2': x[6], 'sigma_A2_robuste': math.sqrt(V[6, 6]),
+DATES = CFG['dates']
+out = {'n_tirages': N, 'graine': CFG['graine'], 'rms_arcsec': rms, 'A2': x[6], 'sigma_A2_robuste': math.sqrt(V[6, 6]),
        'sigma_A2_formel': math.sqrt(Vf[6, 6]), 'covariances': {}}
 for nom, C in (('robuste', V), ('formelle', Vf)):
     X = tirages(C)
@@ -63,9 +63,11 @@ for nom, C in (('robuste', V), ('formelle', Vf)):
                            sigma_dist_terre_km=round(float(dterre.std()), 3), dist_terre_med_km=round(float(np.median(dterre)), 1)))
         print(nom, d, [round(float(v), 1) for v in val], round(float(dterre.std()), 1), flush=True)
     out['covariances'][nom] = lignes
-avant = out['covariances']['robuste'][1]['sigma_axes_km'][0]
-apres = out['covariances']['robuste'][5]['sigma_axes_km'][0]
+AMPL = CFG['amplification']
+robuste = {l['date']: l for l in out['covariances']['robuste']}
+avant = robuste[AMPL['avant']]['sigma_axes_km'][0]
+apres = robuste[AMPL['apres']]['sigma_axes_km'][0]
 out['amplification_2028_2030'] = round(apres / avant, 1)
-out['hypothese'] = 'amplification ≥ 10 : ' + ('tenue' if apres / avant >= 10 else 'réfutée')
+out['hypothese'] = f"amplification ≥ {AMPL['seuil']} : " + ('tenue' if apres / avant >= AMPL['seuil'] else 'réfutée')
 json.dump(out, open(RESULTS / 'horizon_apophis.json', 'w'), ensure_ascii=False, indent=1)
 print('amplification 2028 → 2030 :', out['amplification_2028_2030'], out['hypothese'])
