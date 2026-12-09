@@ -1,0 +1,14 @@
+{
+ "date_utc": "2026-12-09T11:46:32+00:00",
+ "depart": "état etat_2462000.json (A2 = 0) ; 7 itérations de Gauss-Newton, convergence vérifiée sur le rms",
+ "empreintes": {
+  "pipeline/21_validation_croisee_apparitions.py": "d74a24683f0519d877d420843961265baa104144737434d89e7b7a03bc22c2aa",
+  "src/trajectoires/orbite.py": "7294318b5502b1ec4660c9846254d6dc218cbff6d2833d43a9768a65dee828bf",
+  "src/trajectoires/yarkovsky.py": "13995d3cce9fe88bfe538913e0d7bca8a2597dd2e607adb8f41eea34d8441430"
+ },
+ "en_plus": "le A2 de chaque ajustement est rapporté ; s'ils sont cohérents entre eux (à 3 σ près), l'effet est stable",
+ "objet": "Validation croisée par apparition de la re-détection de Yarkovsky (A1)",
+ "prediction": "si l'effet Yarkovsky est physique : le modèle à 7 paramètres a une erreur médiane de prédiction plus faible que le modèle à 6 sur au moins 2 apparitions sur 3, dont C",
+ "protocole": "apparitions A = 2004-2008 (1 403 obs), B = 2011-2015 (3 060), C = 2019-2021 (3 699) ; pour chacune, ajustement sur les deux autres à 7 paramètres (A2 libre) et à 6 (A2 = 0), prédiction de l'apparition cachée",
+ "refute_si": "le modèle à 6 paramètres prédit aussi bien ou mieux sur 2 apparitions sur 3, ou sur C"
+}
