@@ -1,0 +1,13 @@
+# Contrôles légers avant chaque commit : `pre-commit install` une fois.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-json
+      - id: check-yaml
+      - id: check-added-large-files
+        args: [--maxkb=2000]
+      - id: end-of-file-fixer
+        exclude: ^(registry|results)/
+      - id: trailing-whitespace
+        exclude: ^(registry|results|data)/
