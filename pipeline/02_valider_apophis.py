@@ -2,9 +2,10 @@
 # (C) modèles appauvris pour mesurer ce que chaque ingrédient physique apporte,
 # (D) approche terrestre du 13/04/2029 comparée au JPL, (E) position comparée à JPL Horizons.
 import json, math, subprocess, numpy as np
-import orbite
-from orbite import *
-import ajuste as A
+from trajectoires import orbite
+from trajectoires.orbite import *
+from trajectoires import ajuste as A
+from trajectoires.chemins import *
 
 obs, R, t_all = A.obs, A.R, A.t_all
 out = []
@@ -18,7 +19,7 @@ def predit(etat, idx, relat=True):
 def resume(nom, e):
     say(f"{nom}: n={len(e)}  médiane={np.median(e):.3f}\"  rms={math.sqrt((e**2).mean()):.3f}\"  95 %={np.percentile(e,95):.3f}\"  max={e.max():.2f}\"")
 
-e21 = json.load(open('etat_2459215.json')); e08 = json.load(open('etat_2454466.json')); eT = json.load(open('etat_2462000.json'))
+e21 = json.load(open(PROCESSED / 'etat_2459215.json')); e08 = json.load(open(PROCESSED / 'etat_2454466.json')); eT = json.load(open(PROCESSED / 'etat_2462000.json'))
 cache = np.where(t_all >= 2459215.5)[0]
 say(f"[A] ajustement 2004-2020 ({e21['n']} obs, rms {e21['rms']:.3f}\") -> observations 2021-2026 jamais vues")
 ea = predit(e21, cache); resume("    prédiction 2021-2026", ea)
@@ -53,7 +54,7 @@ for _ in range(60):
 tca = (lo + hi) / 2; dca = dist(tca) * AU
 grad = np.array([(dist(tca, j + 1) - dist(tca)) * AU / d[j] for j in range(6)])
 sd = math.sqrt(grad @ cov @ grad)
-jpl = json.load(open('donnees/jpl_cad_2029.json'))['data'][0]
+jpl = json.load(open(RAW / 'jpl_cad_2029.json'))['data'][0]
 djpl = float(jpl[4]) * AU; tjpl = float(jpl[2])
 say(f"    nous : JD {tca:.5f} TDB, distance au centre de la Terre {dca:,.1f} km ± {sd:.1f} km (1σ, sans Yarkovsky)")
 say(f"    JPL  : JD {tjpl:.5f} TDB ({jpl[3]}), {djpl:,.1f} km (3σ {float(jpl[5])*AU:,.1f} - {float(jpl[6])*AU:,.1f})")
@@ -64,10 +65,10 @@ url = ("https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND='99942'&OB
        "&EPHEM_TYPE='VECTORS'&CENTER='500@0'&START_TIME='2026-01-01'&STOP_TIME='2026-01-02'&STEP_SIZE='1d'"
        "&REF_PLANE='FRAME'&OUT_UNITS='KM-S'&VEC_TABLE='1'&TIME_TYPE='TDB'&CSV_FORMAT='YES'")
 txt = json.loads(subprocess.run(['curl', '-s', '-g', url], capture_output=True, text=True).stdout)['result']
-open('donnees/horizons_2026.txt', 'w').write(txt)
+open(RAW / 'horizons_2026.txt', 'w').write(txt)
 ligne = txt.split('$$SOE')[1].strip().splitlines()[0].split(',')
 ph = np.array([float(v) for v in ligne[2:5]])
 f2 = integre(eT['t0'], [x], eT['t0'], 2461041.6)
 pn = f2(2461041.5)[0] * AU
 say(f"    écart de position : {np.linalg.norm(pn - ph):.1f} km (à {np.linalg.norm(pn - terre(2461041.5)*AU)/AU:.3f} UA de la Terre)")
-open('valide-sortie.txt', 'w').write('\n'.join(out) + '\n')
+open(RESULTS / 'valide-sortie.txt', 'w').write('\n'.join(out) + '\n')

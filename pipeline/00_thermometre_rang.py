@@ -1,5 +1,7 @@
 # Test du thermomètre : la vérité est tirée de la MÊME loi que le nuage. Le rang doit être uniforme sur [0, 1].
-import numpy as np, corps_neuf as c
+import numpy as np
+from trajectoires import corps_neuf as c
+from trajectoires.chemins import *
 rng = np.random.default_rng(3)
 def sphere(n, centre, sig, banane=0.0):
     # nuage gaussien (éventuellement courbé) autour d'une direction, échelle sig en radians

@@ -1,6 +1,7 @@
 # Calibration du banc : part des cas où la vérité tombe dans la région à p %, par situation et horizon.
 import json, math, numpy as np, sys
-R = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'banc_resultats.json'))
+from trajectoires.chemins import *
+R = json.load(open(sys.argv[1] if len(sys.argv) > 1 else RESULTS / 'banc_resultats.json'))
 def ic(k, n):   # intervalle de Wilson à 95 %
     if n == 0: return (0, 0)
     p = k / n; z = 1.96; d = 1 + z*z/n; c = (p + z*z/(2*n)) / d; h = z*math.sqrt(p*(1-p)/n + z*z/(4*n*n)) / d

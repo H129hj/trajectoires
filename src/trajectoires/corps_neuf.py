@@ -4,8 +4,9 @@
 # puis on propage le nuage et on prédit une RÉGION du ciel. La validation est un test de calibration :
 # la vérité doit tomber dans la région à 95 % environ 95 fois sur 100.
 import json, math, sys, time, subprocess, numpy as np
-from orbite import *
-import orbite
+from .orbite import *
+from . import orbite
+from .chemins import *
 orbite.EPS = 2e-5      # ~3 000 km : aucune orbite admissible ne traverse la Terre ou la Lune
 orbite.ATOL = 1e-12
 
@@ -13,7 +14,7 @@ rng = np.random.default_rng(2026)
 oc = lire_obscodes()
 
 def obs_objet(des):
-    f = f"donnees/obs_{des.replace(' ', '_')}.json"
+    f = RAW / f"obs_{des.replace(' ', '_')}.json"
     try: d = json.load(open(f))
     except FileNotFoundError:
         txt = subprocess.run(['curl', '-s', '-X', 'GET', 'https://data.minorplanetcenter.net/api/get-obs',
@@ -105,7 +106,7 @@ def teste(des, horizons=(1, 3, 7, 30)):
     return dict(des=des, n_nuit=len(nuit), arc_nuit_h=round((nuit[-1][1] - nuit[0][1]) * 24, 2), **info, cibles=res)
 
 if __name__ == '__main__':
-    liste = json.load(open('donnees/neo_recents.json'))['data']
+    liste = json.load(open(RAW / 'neo_recents.json'))['data']
     tirage = rng.choice(len(liste), size=int(sys.argv[1]) if len(sys.argv) > 1 else 20, replace=False)
     sortie = []
     for k in tirage:
@@ -113,7 +114,7 @@ if __name__ == '__main__':
         try: r = teste(des)
         except Exception as e: r = dict(des=des, erreur=str(e)[:200])
         if r: sortie.append(r); print(json.dumps(r, ensure_ascii=False), f"{time.time()-T:.0f} s", flush=True)
-        json.dump(sortie, open('corps_neuf_resultats.json', 'w'), ensure_ascii=False, indent=1)
+        json.dump(sortie, open(RESULTS / 'corps_neuf_resultats.json', 'w'), ensure_ascii=False, indent=1)
 
 # ================= Itération 2 : balayage -> moindres carrés -> MCMC =================
 def chi2_nuage(x, nuit, Rn, t0):
@@ -228,7 +229,7 @@ def grand_cercle(nuit, t):
     ang = w * (t - ts[0]); e2 = np.cross(ax, a)
     return math.cos(ang) * a + math.sin(ang) * e2
 
-def teste3(des, fenetre=1.0, horizons=(1, 3, 7, 30), dossier='banc3_nuages'):
+def teste3(des, fenetre=1.0, horizons=(1, 3, 7, 30), dossier=INTERIM / 'banc3_nuages'):
     global mcmc_pas
     os.makedirs(dossier, exist_ok=True)
     o, R = obs_objet(des)
@@ -373,7 +374,7 @@ def grille(nuit, Rn, n1=(36, 31), n2=(40, 40), iters=4, n_ech=1200):
     grille.dernier = dict(rho=rho, rdot=rdot, w=w, ok=ok, lr=lr2, rd=rd2)       # pour les visuels
     return t0, Xs, X[ib], info
 
-def teste_grille(des, fenetre=1.0, horizons=(1, 3, 7, 30), dossier='grille_nuages', vrai_obs=None):
+def teste_grille(des, fenetre=1.0, horizons=(1, 3, 7, 30), dossier=INTERIM / 'grille_nuages', vrai_obs=None):
     os.makedirs(dossier, exist_ok=True)
     o, R = obs_objet(des)
     t = np.array([x[1] for x in o])

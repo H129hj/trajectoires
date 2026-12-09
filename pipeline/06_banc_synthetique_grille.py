@@ -2,10 +2,12 @@
 # angles de la vraie première nuit d'un objet réel ; les observations sont simulées avec 0,5″ de bruit.
 # Si l'algorithme est juste, le rang de la vérité doit être uniforme. Sinon, c'est un défaut de l'algorithme,
 # pas du monde réel.
-import json, sys, time, math, numpy as np, corps_neuf as c
-from orbite import *
+import json, sys, time, math, numpy as np
+from trajectoires import corps_neuf as c
+from trajectoires.orbite import *
+from trajectoires.chemins import *
 rng = np.random.default_rng(11)
-liste = json.load(open('donnees/neo_recents.json'))['data']
+liste = json.load(open(RAW / 'neo_recents.json'))['data']
 tirage = np.random.default_rng(7).choice(len(liste), size=20, replace=False)
 out = []
 for fen in (1.0, 0.125):
@@ -42,4 +44,4 @@ for fen in (1.0, 0.125):
         except Exception as e:
             r = dict(des=des, fenetre_j=fen, erreur=str(e)[:160])
         out.append(r); print(json.dumps(r, ensure_ascii=False), f"{time.time()-T:.0f}s", flush=True)
-        json.dump(out, open('synth_grille_resultats.json', 'w'), ensure_ascii=False, indent=1)
+        json.dump(out, open(RESULTS / 'synth_grille_resultats.json', 'w'), ensure_ascii=False, indent=1)

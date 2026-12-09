@@ -1,13 +1,14 @@
 # Exporte les données des visuels de la page « Carte des trajectoires » depuis les vrais calculs.
 # Rien n'est dessiné à la main : chaque série sort d'un script du dossier ou d'un fichier de résultats.
-# Sortie : ~/reports/artifacts/carte-trajectoires/donnees.json
-import json, math, os, numpy as np
-import corps_neuf as c                      # pose EPS = 2e-5 : sans effet ici (pas d'intégration du Soleil proche)
-from orbite import *
-OUT = os.path.expanduser('~/Dev/artifacts-pages/carte-trajectoires/donnees.json')
+# Sortie : results/visuels_donnees.json, ou le chemin donné en argument (la page lit donnees.json).
+import json, math, os, sys, numpy as np
+from trajectoires import corps_neuf as c                      # pose EPS = 2e-5 : sans effet ici (pas d'intégration du Soleil proche)
+from trajectoires.orbite import *
+from trajectoires.chemins import *
+OUT = sys.argv[1] if len(sys.argv) > 1 else RESULTS / 'visuels_donnees.json'
 oc = lire_obscodes(); D = {}
 
-# 1) Octique de Lagrange d'Apophis (déc. 2004), mêmes trois observations et même formule que galois.py
+# 1) Octique de Lagrange d'Apophis (déc. 2004), mêmes trois observations et même formule que 09_galois.py
 def coeffs_lagrange(obs3, R3):
     mu = GM[10]; t = [o[1] for o in obs3]
     S = [soleil_pv(ti)[0] for ti in t]; Rh = [R3[i] - S[i] for i in range(3)]
@@ -19,7 +20,7 @@ def coeffs_lagrange(obs3, R3):
     B = (Dm[0, 1] * (t3**2 - tt**2) * t3 / tt + Dm[2, 1] * (tt**2 - t1**2) * t1 / tt) / (6 * D0)
     E = Rh[1] @ rho[1]
     return -(A**2 + 2 * A * E + Rh[1] @ Rh[1]), -2 * mu * B * (A + E), -mu**2 * B**2
-brut = json.load(open('donnees/apophis_obs.json'))[0]['OBS80'].splitlines()
+brut = json.load(open(RAW / 'apophis_obs.json'))[0]['OBS80'].splitlines()
 ob = sorted(lire_obs80(brut, oc), key=lambda o: o[1]); t = np.array([o[1] for o in ob])
 dec = [i for i in range(len(ob)) if 2453357.5 <= t[i] <= 2453375.5]; trio = [dec[0], dec[len(dec) // 2], dec[-1]]
 a, b, cc = coeffs_lagrange([ob[i] for i in trio], observateurs([ob[i] for i in trio], oc))
@@ -56,8 +57,8 @@ def plan_tangent(M):
     u = M[0]; e1 = np.cross([0, 0, 1], u); e1 /= np.linalg.norm(e1); e2 = np.cross(u, e1)
     P = M / (M @ u)[:, None]; return np.degrees(np.c_[P @ e1, P @ e2]) * 60
 D['ciel'] = []
-for fn in sorted(os.listdir('grille_nuages')):
-    M = np.load('grille_nuages/' + fn); xy = plan_tangent(M)
+for fn in sorted(os.listdir(INTERIM / 'grille_nuages')):
+    M = np.load(INTERIM / 'grille_nuages' / fn); xy = plan_tangent(M)
     _, _, fen, j = fn[:-4].split('_'); j = int(j)
     rg = np.random.default_rng(1); k = rg.choice(len(xy) - 2, size=min(500, len(xy) - 2), replace=False) + 2
     D['ciel'].append(dict(fenetre=float(fen), jours=round(float(tt[j] - tt[0]), 2), meilleur=xy[1].round(3).tolist(), pts=xy[k].round(3).tolist(),
@@ -66,6 +67,7 @@ D['ciel'].sort(key=lambda x: (x['fenetre'], x['jours']))
 
 # 4) Calibration : rangs de la vérité, par banc
 def rangs(fn, fen=None):
+    fn = RESULTS / fn
     if not os.path.exists(fn): return []
     return sorted(x['rang'] for r_ in json.load(open(fn)) if 'cibles' in r_ and (fen is None or r_['fenetre_j'] == fen) for x in r_['cibles'])
 D['calib'] = {k: dict(zip(['3h', '24h'], [rangs(f, 0.125), rangs(f, 1.0)])) for k, f in

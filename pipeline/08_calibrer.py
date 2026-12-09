@@ -1,6 +1,7 @@
 # Calibration de l'itération 3 : couverture avec intervalle par bootstrap sur les OBJETS (les horizons d'un
 # même objet sont corrélés), séparation régions informatives / non informatives, référence grand cercle.
 import json, sys, numpy as np
+from trajectoires.chemins import *
 rng = np.random.default_rng(0)
 def charge(f): return [r for r in json.load(open(f)) if 'cibles' in r]
 def couverture(rs, p, filtre=lambda x: True):

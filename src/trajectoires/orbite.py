@@ -6,12 +6,13 @@
 import json, math, sys, numpy as np
 from jplephem.spk import SPK
 from scipy.integrate import solve_ivp
+from .chemins import *
 
 AU = 149597870.7                      # km
 C = 299792.458 * 86400 / AU           # vitesse de la lumière, UA/jour
 RT = 6378.137 / AU                    # rayon terrestre, UA
 ARCS = 180 / math.pi * 3600
-K = SPK.open('donnees/de440s.bsp')
+K = SPK.open(str(EXTERNAL / 'de440s.bsp'))
 GMKM = {10: 132712440041.279419, 1: 22031.868551, 2: 324858.592000, 399: 398600.435507,
         301: 4902.800118, 4: 42828.375816, 5: 126712764.100000, 6: 37940584.841800,
         7: 5794556.400000, 8: 6836527.100580, 9: 975.500000}
@@ -68,7 +69,7 @@ def jd_cal(y, m, d):
     A = y // 100; B = 2 - A + A // 4
     return int(365.25 * (y + 4716)) + int(30.6001 * (m + 1)) + d + B - 1524.5
 
-def lire_obscodes(f='donnees/ObsCodes.html'):
+def lire_obscodes(f=str(RAW / 'ObsCodes.html')):
     oc = {}
     for l in open(f, encoding='utf-8', errors='ignore'):
         if len(l) < 30 or l[3] != ' ': continue

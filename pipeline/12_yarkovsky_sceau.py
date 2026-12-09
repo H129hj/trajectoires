@@ -2,9 +2,10 @@
 # Ajustement sur toutes les observations optiques, puis approche du 13/04/2029, scellée par SHA-256.
 import json, math, hashlib, datetime, numpy as np
 from scipy.integrate import solve_ivp
-import orbite
-from orbite import *
-import ajuste as A
+from trajectoires import orbite
+from trajectoires.orbite import *
+from trajectoires import ajuste as A
+from trajectoires.chemins import *
 assert orbite.EPS == 0.0
 obs, R, t_all = A.obs, A.R, A.t_all
 def rhs7(t, y):
@@ -24,7 +25,7 @@ def integre7(t0, Y0, tmin, tmax):
             lo, hi = sorted((s.t[0], s.t[-1]))
             if lo <= t <= hi: return s.sol(t).reshape(n, 7)[:, :3]
     f.sols = sols; f.n = n; return f
-eT = json.load(open('etat_2462000.json')); t0 = eT['t0']
+eT = json.load(open(PROCESSED / 'etat_2462000.json')); t0 = eT['t0']
 x = np.hstack([eT['x'], -2.9e-14 * 0])   # départ : A2 = 0 (aucune valeur publiée n'est utilisée)
 idx = np.arange(len(obs)); d = np.array([1e-7] * 3 + [1e-9] * 3 + [1e-15]); sigma = 1.0
 garde = np.ones(len(idx), bool)
@@ -59,5 +60,5 @@ pred = dict(objet='99942 Apophis', evenement='approche terrestre de 2029', date_
             n_obs=int(garde.sum()), rms_arcsec=round(rms, 4), modele='Soleil, 8 planètes, Lune, Pluton, relativité du Soleil, Yarkovsky transverse A2/r² ; optique seule, poids uniformes, sans débiaisage',
             juge='mesures de 2029 (astrométrie et radar), pas le JPL')
 txt = json.dumps(pred, ensure_ascii=False, indent=1, sort_keys=True)
-open('registre/apophis_2029_scelle.json', 'w').write(txt)
+open(REGISTRY / 'apophis_2029_scelle.json', 'w').write(txt)
 print(txt); print('SHA-256', hashlib.sha256(txt.encode()).hexdigest())

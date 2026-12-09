@@ -5,8 +5,9 @@
 #     (x, vx) ne peut pas descendre sous π·ν_min, ν_min = plus petite valeur propre symplectique de la covariance.
 # (4) Plan b d'Öpik pour Apophis 2029 : paramètre d'impact et rayon de capture avec focalisation gravitationnelle.
 import json, math, numpy as np
-import corps_neuf as c
-from orbite import *
+from trajectoires import corps_neuf as c
+from trajectoires.orbite import *
+from trajectoires.chemins import *
 out = []
 def say(s): print(s, flush=True); out.append(s)
 
@@ -22,7 +23,7 @@ for fen in (0.125, 1.0):
     say(f"[Sylvester] 2025 SW, {fen*24:.0f} h ({len(nuit)} obs) : valeurs singulières de Fisher^(1/2) = {np.array2string(s, precision=2)} ; rapport max/min = {s[0]/s[-1]:.1e}")
 
 # (2) Liouville sur Apophis : det Φ sur 30 jours et sur 5 ans
-eT = json.load(open('etat_2462000.json')); x0 = np.array(eT['x']); t0 = eT['t0']
+eT = json.load(open(PROCESSED / 'etat_2462000.json')); x0 = np.array(eT['x']); t0 = eT['t0']
 d = np.array([1e-7] * 3 + [1e-9] * 3)
 for T in (30, 1826):
     Y = np.vstack([x0] + [x0 + np.eye(6)[k] * d[k] for k in range(6)])
@@ -52,4 +53,4 @@ vrel = (f.etat(ts[k])[0, 3:] - (terre(ts[k] + 1e-4) - terre(ts[k] - 1e-4)) / 2e-
 vp = np.linalg.norm(vrel); vinf = math.sqrt(vp**2 - 2 * mu / rp)
 b = rp * math.sqrt(1 + 2 * mu / (rp * vinf**2)); bcap = Re * math.sqrt(1 + 2 * mu / (Re * vinf**2))
 say(f"[Plan b] Apophis 2029 : périgée {rp:,.0f} km, v∞ = {vinf:.2f} km/s (JPL : 5,84), b = {b:,.0f} km ; rayon de capture focalisé = {bcap:,.0f} km ; marge b/b_capture = {b/bcap:.2f}")
-open('geometrie-sortie.txt', 'w').write('\n'.join(out) + '\n')
+open(RESULTS / 'geometrie-sortie.txt', 'w').write('\n'.join(out) + '\n')

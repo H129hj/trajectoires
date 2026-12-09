@@ -1,9 +1,12 @@
+# environnement
 .venv/
 __pycache__/
 *.pyc
-# éphémérides JPL (31 Mo, retéléchargeables : https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp)
-donnees/de440s.bsp
-# nuages de points (régénérés par banc3.py / teste_grille)
-banc3_nuages/
-grille_nuages/
+*.egg-info/
+.pytest_cache/
 .DS_Store
+# données hors dépôt (README de chaque dossier : comment les recréer)
+data/external/*
+!data/external/README.md
+data/interim/*
+!data/interim/README.md

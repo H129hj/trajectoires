@@ -4,8 +4,9 @@
 # Critère suffisant pour S8 : irréductible + un 7-cycle (type 7+1) + une transposition (type 2+1+1+1+1+1+1).
 import json, math, sys, numpy as np, sympy as sp
 from collections import Counter
-import orbite
-from orbite import *
+from trajectoires import orbite
+from trajectoires.orbite import *
+from trajectoires.chemins import *
 oc = lire_obscodes()
 
 def coeffs_lagrange(obs3, R3):
@@ -45,13 +46,13 @@ def analyse(nom, a, b, c, pmax=4000):
 
 out = []
 # 1) Apophis, trois observations de décembre 2004 (la même nuit que l'orbite initiale de ajuste.py)
-brut = json.load(open('donnees/apophis_obs.json'))[0]['OBS80'].splitlines()
+brut = json.load(open(RAW / 'apophis_obs.json'))[0]['OBS80'].splitlines()
 ob = sorted(lire_obs80(brut, oc), key=lambda o: o[1]); t = np.array([o[1] for o in ob])
 dec = [i for i in range(len(ob)) if 2453357.5 <= t[i] <= 2453375.5]; trio = [dec[0], dec[len(dec) // 2], dec[-1]]
 out.append(analyse('Apophis déc. 2004', *coeffs_lagrange([ob[i] for i in trio], observateurs([ob[i] for i in trio], oc))))
 # 2) premières 24 h de géocroiseurs de 2025 (trois observations : première, milieu, dernière)
 for des in ['2025 SW', '2025 UF4', '2025 TO8', '2025 SV', '2025 RK1']:
-    f = f"donnees/obs_{des.replace(' ', '_')}.json"
+    f = RAW / f"obs_{des.replace(' ', '_')}.json"
     o = sorted(lire_obs80(json.load(open(f))[0]['OBS80'].splitlines(), oc), key=lambda x: x[1])
     tt = np.array([x[1] for x in o]); i1 = list(np.where(tt <= tt[0] + 1.0)[0])
     tr = [i1[0], i1[len(i1) // 2], i1[-1]]
@@ -62,4 +63,4 @@ for k in range(6):
     a, b, c = [float(sp.Rational(int(g.integers(-60, 60)), int(g.integers(1, 9)))) for _ in range(3)]
     if c == 0: c = 1.0
     out.append(analyse(f'hasard {k}', a, b, c, pmax=2500))
-json.dump(out, open('galois_resultats.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(out, open(RESULTS / 'galois_resultats.json', 'w'), ensure_ascii=False, indent=1)
