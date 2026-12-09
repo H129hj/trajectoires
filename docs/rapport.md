@@ -59,6 +59,8 @@ On ne se juge jamais seul. Chaque chiffre est comparé à l'une de quatre réfé
 
 « Honnête » veut dire qu'une région annoncée à 95 % contient la vérité environ 95 fois sur 100. Le critère retenu est d'au moins 85 % ; pour le cœur à 50 %, il faut entre 35 et 65 %.
 
+**Dans le temps, pas seulement en validation croisée.** Une validation croisée tire ses plis au hasard. Elle mesure si un modèle généralise à des points comme ceux qu'il a vus ; avec nos données groupées par objet, elle fuit. Tout test qui juge une prédiction se fait donc dans le temps : on apprend sur le passé et on juge sur le futur, ou à rebours pour la réplication de la loi. Le même tournoi rejoué sous cinq schémas (`docs/cross-contre-temps.md`, M27) montre la différence. Le gradient boosting gagne en croisée naïve (0,355 dex) et perd dans le temps (0,441). En extrapolation vers des arcs plus longs, il s'effondre (0,968). La loi v2 figée reste stable (0,379 à 0,464).
+
 ## 2. Apophis : la chaîne prédit-elle des mesures qu'elle n'a pas vues ?
 
 | Test | Notre résultat | Comparé à | Lecture |

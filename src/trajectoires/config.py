@@ -27,6 +27,10 @@ _CLASSES = [_PAIRE]
 _CRITERES = {"objets_min_par_cellule": int, "part_cellules_min": float}
 
 SCHEMAS = {
+    "cross_contre_temps": {
+        "source": str, "graine": int, "plis": int, "jd_debut_annee": float, "origines_quantiles": [float],
+        "pas_quantile": float, "duree_courte_max_j": float, "duree_longue_min_j": float,
+    },
     "tournoi_orbites": {
         "source": str, "objet": str, "prereg_objets": str, "objets": dict, "processus": int, "graine": str,
         "sigma_plancher_arcsec": float, "tache_A": dict, "tache_B": dict, "statistiques": dict,

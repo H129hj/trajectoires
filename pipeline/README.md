@@ -52,6 +52,7 @@ Chaque ligne donne le rôle du script, ce qu'il produit, la cible `make` qui le 
 | `32_replication_loi.py` | réplication de la loi v2 sur 100 objets neufs | `results/loi_precision_replication.json` | `replication` | actif, scellé |
 | `33_croissance_chaos.py` | croissance de l'erreur : puissance ou exponentielle | `results/croissance_chaos.json` | `chaos` | exploratoire |
 | `40_tournoi_orbites.py` | tournoi : 8 candidats sur une nuit, 5 estimateurs d'incertitude sur plusieurs nuits, mêmes cas, ablation (`docs/tournoi.md`) | `results/tournoi_orbites*.json`, `results/tournoi_orbites_resume.md` | — | actif |
+| `44_cross_contre_temps.py` | les modèles du tournoi des lois sous 5 schémas : croisée naïve, par objet, dans le temps, à rebours, extrapolation en durée (`docs/cross-contre-temps.md`) | `results/cross_contre_temps.json` | `validation` | exploratoire |
 
 ## 4 bis. Chaîne image : nos propres positions sur des pixels ZTF
 
@@ -60,6 +61,7 @@ Chaque ligne donne le rôle du script, ce qu'il produit, la cible `make` qui le 
 | `35_essai_images.py` | mise au point sur un champ de développement (détection, calibration Gaia, vérité Horizons) | `results/images_essai1.json` | `images` | exploratoire, scellé par le test |
 | `36_test_images.py` | test sur 8 quadrants-nuits jamais vus | `results/test_images.json` | `images` | actif, scellé |
 | `37_verdict_images.py` | règle de lecture du test, poussée avant les résultats | console | `images` | actif |
+| `45_calibration_dans_le_temps.py` | calibration apprise dans la pose contre transférée d'une autre nuit (distorsion gardée, affine réajustée) | `results/calibration_dans_le_temps.json` | `validation` | exploratoire |
 
 ## 5. Mathématiques
 

@@ -1,0 +1,254 @@
+[
+ {
+  "degre": 2,
+  "apprise_sur": "20251219524051",
+  "appliquee_a": "20251219524051",
+  "schema": "même pose (croisée)",
+  "mediane": 0.0503
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 10.4496
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0629
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose (temps)",
+  "mediane": 7.8111
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0396
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221442778",
+  "appliquee_a": "20251221442778",
+  "schema": "même pose (croisée)",
+  "mediane": 0.0576
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 10.4606
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0554
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose (temps)",
+  "mediane": 9.2838
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0391
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221505232",
+  "appliquee_a": "20251221505232",
+  "schema": "même pose (croisée)",
+  "mediane": 0.0383
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 7.8101
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0548
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 9.2771
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0646
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251219524051",
+  "appliquee_a": "20251219524051",
+  "schema": "témoin affine seul (croisée)",
+  "mediane": 0.1029
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221442778",
+  "appliquee_a": "20251221442778",
+  "schema": "témoin affine seul (croisée)",
+  "mediane": 0.1136
+ },
+ {
+  "degre": 2,
+  "apprise_sur": "20251221505232",
+  "appliquee_a": "20251221505232",
+  "schema": "témoin affine seul (croisée)",
+  "mediane": 0.099
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251219524051",
+  "appliquee_a": "20251219524051",
+  "schema": "même pose (croisée)",
+  "mediane": 0.0498
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 10.4494
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0607
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose (temps)",
+  "mediane": 7.8097
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251219524051 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0353
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221442778",
+  "appliquee_a": "20251221442778",
+  "schema": "même pose (croisée)",
+  "mediane": 0.0545
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 10.4581
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0542
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose (temps)",
+  "mediane": 9.2832
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221442778 zg",
+  "appliquee_a": "20251221505232 zr",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0348
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221505232",
+  "appliquee_a": "20251221505232",
+  "schema": "même pose (croisée)",
+  "mediane": 0.0333
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 7.8124
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251219524051 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0535
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose (temps)",
+  "mediane": 9.2802
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221505232 zr",
+  "appliquee_a": "20251221442778 zg",
+  "schema": "autre pose, distorsion gardée, affine réajustée",
+  "mediane": 0.0619
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251219524051",
+  "appliquee_a": "20251219524051",
+  "schema": "témoin affine seul (croisée)",
+  "mediane": 0.1024
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221442778",
+  "appliquee_a": "20251221442778",
+  "schema": "témoin affine seul (croisée)",
+  "mediane": 0.1127
+ },
+ {
+  "degre": 3,
+  "apprise_sur": "20251221505232",
+  "appliquee_a": "20251221505232",
+  "schema": "témoin affine seul (croisée)",
+  "mediane": 0.0989
+ }
+]

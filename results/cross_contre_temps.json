@@ -1,0 +1,228 @@
+{
+ "config": {
+  "source": "pipeline/44_cross_contre_temps.py (exploratoire, non scellé)",
+  "graine": 2026,
+  "plis": 10,
+  "jd_debut_annee": 2460676.5,
+  "origines_quantiles": [
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9
+  ],
+  "pas_quantile": 0.1,
+  "duree_courte_max_j": 2.0,
+  "duree_longue_min_j": 4.0
+ },
+ "cellules": 1839,
+ "objets": 179,
+ "decouverte_jd": {
+  "min": 2460827.9,
+  "max": 2460991.8
+ },
+ "schemas": {
+  "croisée naïve (cellules)": {
+   "cellules_evaluees": 1839,
+   "modeles": {
+    "modèle nul (médiane par horizon)": {
+     "ecart": 1.1945,
+     "facteur_2": 0.121,
+     "biais": -0.0081
+    },
+    "loi v2 figée (scellée)": {
+     "ecart": 0.4386,
+     "facteur_2": 0.358,
+     "biais": -0.007
+    },
+    "v2 réajustée": {
+     "ecart": 0.4567,
+     "facteur_2": 0.352,
+     "biais": 0.0361
+    },
+    "v2 + nombre de nuits": {
+     "ecart": 0.4269,
+     "facteur_2": 0.376,
+     "biais": 0.0189
+    },
+    "v2 + nuits + stations + mesures": {
+     "ecart": 0.4178,
+     "facteur_2": 0.376,
+     "biais": 0.0128
+    },
+    "régression linéaire complète": {
+     "ecart": 0.4529,
+     "facteur_2": 0.331,
+     "biais": 0.0457
+    },
+    "gradient boosting (5 variables)": {
+     "ecart": 0.3552,
+     "facteur_2": 0.44,
+     "biais": -0.0024
+    }
+   }
+  },
+  "croisée par objet": {
+   "cellules_evaluees": 1839,
+   "modeles": {
+    "modèle nul (médiane par horizon)": {
+     "ecart": 1.1938,
+     "facteur_2": 0.118,
+     "biais": 0.0003
+    },
+    "loi v2 figée (scellée)": {
+     "ecart": 0.4386,
+     "facteur_2": 0.358,
+     "biais": -0.007
+    },
+    "v2 réajustée": {
+     "ecart": 0.4575,
+     "facteur_2": 0.355,
+     "biais": 0.0345
+    },
+    "v2 + nombre de nuits": {
+     "ecart": 0.4287,
+     "facteur_2": 0.375,
+     "biais": 0.0179
+    },
+    "v2 + nuits + stations + mesures": {
+     "ecart": 0.4215,
+     "facteur_2": 0.372,
+     "biais": 0.0273
+    },
+    "régression linéaire complète": {
+     "ecart": 0.4623,
+     "facteur_2": 0.333,
+     "biais": 0.0508
+    },
+    "gradient boosting (5 variables)": {
+     "ecart": 0.4267,
+     "facteur_2": 0.375,
+     "biais": -0.0057
+    }
+   }
+  },
+  "machine à remonter le temps": {
+   "cellules_evaluees": 1526,
+   "modeles": {
+    "modèle nul (médiane par horizon)": {
+     "ecart": 1.2514,
+     "facteur_2": 0.113,
+     "biais": 0.1511
+    },
+    "loi v2 figée (scellée)": {
+     "ecart": 0.4359,
+     "facteur_2": 0.362,
+     "biais": 0.0025
+    },
+    "v2 réajustée": {
+     "ecart": 0.4514,
+     "facteur_2": 0.351,
+     "biais": 0.0495
+    },
+    "v2 + nombre de nuits": {
+     "ecart": 0.4471,
+     "facteur_2": 0.37,
+     "biais": 0.0092
+    },
+    "v2 + nuits + stations + mesures": {
+     "ecart": 0.4141,
+     "facteur_2": 0.372,
+     "biais": 0.0171
+    },
+    "régression linéaire complète": {
+     "ecart": 0.4671,
+     "facteur_2": 0.333,
+     "biais": 0.0819
+    },
+    "gradient boosting (5 variables)": {
+     "ecart": 0.4414,
+     "facteur_2": 0.36,
+     "biais": -0.0069
+    }
+   }
+  },
+  "temps à rebours": {
+   "cellules_evaluees": 1034,
+   "modeles": {
+    "modèle nul (médiane par horizon)": {
+     "ecart": 1.2164,
+     "facteur_2": 0.126,
+     "biais": -0.2197
+    },
+    "loi v2 figée (scellée)": {
+     "ecart": 0.4635,
+     "facteur_2": 0.34,
+     "biais": -0.0106
+    },
+    "v2 réajustée": {
+     "ecart": 0.4778,
+     "facteur_2": 0.327,
+     "biais": 0.0266
+    },
+    "v2 + nombre de nuits": {
+     "ecart": 0.4608,
+     "facteur_2": 0.349,
+     "biais": 0.0243
+    },
+    "v2 + nuits + stations + mesures": {
+     "ecart": 0.4604,
+     "facteur_2": 0.351,
+     "biais": 0.0227
+    },
+    "régression linéaire complète": {
+     "ecart": 0.4814,
+     "facteur_2": 0.309,
+     "biais": 0.0137
+    },
+    "gradient boosting (5 variables)": {
+     "ecart": 0.4372,
+     "facteur_2": 0.347,
+     "biais": -0.0244
+    }
+   }
+  },
+  "extrapolation en durée": {
+   "cellules_evaluees": 586,
+   "modeles": {
+    "modèle nul (médiane par horizon)": {
+     "ecart": 2.706,
+     "facteur_2": 0.012,
+     "biais": 2.706
+    },
+    "loi v2 figée (scellée)": {
+     "ecart": 0.3791,
+     "facteur_2": 0.399,
+     "biais": 0.0956
+    },
+    "v2 réajustée": {
+     "ecart": 0.5332,
+     "facteur_2": 0.294,
+     "biais": 0.4297
+    },
+    "v2 + nombre de nuits": {
+     "ecart": 0.43,
+     "facteur_2": 0.357,
+     "biais": 0.2791
+    },
+    "v2 + nuits + stations + mesures": {
+     "ecart": 0.4182,
+     "facteur_2": 0.352,
+     "biais": 0.2773
+    },
+    "régression linéaire complète": {
+     "ecart": 0.5574,
+     "facteur_2": 0.292,
+     "biais": 0.0691
+    },
+    "gradient boosting (5 variables)": {
+     "ecart": 0.9676,
+     "facteur_2": 0.137,
+     "biais": 0.9488
+    }
+   }
+  }
+ }
+}

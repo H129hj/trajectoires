@@ -110,6 +110,10 @@ replication: $(BSP) ## réplication de la loi v2 sur 100 objets neufs (long ; re
 chaos: $(BSP) ## croissance de l'erreur : puissance ou exponentielle (exploratoire)
 	$(PY) $(P)/33_croissance_chaos.py
 
+validation: $(BSP) ## validation croisée contre validation dans le temps : lois (44) et calibration (45), exploratoire
+	$(PY) -u $(P)/44_cross_contre_temps.py
+	$(PY) -u $(P)/45_calibration_dans_le_temps.py
+
 labo: $(BSP) ## données du laboratoire visuel -> results/labo.json
 	$(PY) -u $(P)/34_labo_donnees.py > results/labo.log
 

@@ -26,6 +26,7 @@ résultat est dans `docs/decouvertes.md` et dans `registry/`.
 | 15:45 | Hugo | — | « on n'a pas une vision primaire d'astronome mais de data scientist » | chaque étape devient un problème de données : détection = classification, calibration = régression, vérité terrain, base naïve, fuite |
 | 16:20 | Hugo | des méthodes comparées une itération à la fois | un **tournoi** : 5 à 10 algorithmes sur les mêmes cas, le gagnant et le pourquoi | pour le rapport, et pour choisir notre algorithme en connaissance de cause |
 | 16:22 | Hugo | paramètres écrits en dur dans les scripts | une vraie architecture de configuration, et un dossier `docs/pensee-ia/` avec la transcription exacte | « il faut une vraie archi » |
+| 19:40 | Hugo | des tests jugés surtout en validation croisée | « différencier largement le cross et la machine à remonter le temps, tester tous nos tests en cross puis en temps, et comparer » | une validation croisée répond « comme les points déjà vus » ; la question réelle est « demain, sur des objets neufs ». Bancs 44 et 45, `docs/cross-contre-temps.md` |
 
 ## 2. Les résultats qui ont changé ce qu'on croyait
 
@@ -41,6 +42,8 @@ résultat est dans `docs/decouvertes.md` et dans `registry/`.
 | Hors boucle « employé » (19:00) | Hugo : « sors du truc employé, bosse en liberté » | rôle passé en « direct » par le CEO | la session ne reçoit plus les relances du tableau d'actions |
 | Des pixels à l'orbite (18:00) | Hugo : « continu » ; l'IA choisit de boucler la problématique au sens strict | 1 objet : nos pixels prédisent à 27″ à J+74 contre 123″ avec les positions MPC | la question « à partir de données brutes » a maintenant un chemin complet, pixel → position → orbite → prédiction jugée contre JPL ; un seul objet, à répliquer |
 | Image, test sur champs jamais vus (17:30) | les quatre hypothèses tiennent | deux fois plus juste que ZTF (tenu), mais 0,087″ > 0,08″, rappel 82 % et incertitude trop petite | le rappel raté vient d'une nuit nuageuse que notre règle de tirage n'excluait pas : **défaut de protocole découvert par le test lui-même** ; le cœur de l'incertitude est honnête, les queues non |
+| Croisée contre temps (20:00) | le gradient boosting, meilleur en croisée naïve, resterait devant | il perd son avance dès qu'un objet entier est tenu à l'écart, et s'effondre en extrapolation de durée (0,968 dex) ; la v2 figée est stable (0,379 à 0,464) | une loi à forme physique extrapole, un modèle à forme libre interpole. Nouvelle règle de tournoi : gagner aussi dans le temps |
+| Calibration dans le temps (20:05) | une calibration ne se transfère pas | brute, 9,3″ (pointage) ; distorsion gardée et affine réajustée, 0,054″ contre 0,050″ | la distorsion est stable sur deux nuits et deux filtres : piste pour les poses pauvres en étoiles |
 | Image, développement (16:13) | notre chaîne fait aussi bien que ZTF | 0,040″ contre 0,145″, 18 objets sur 18 | les mouvements propres de Gaia et le filtre adapté font l'écart |
 
 ## 3. Les comparaisons d'algorithmes faites
