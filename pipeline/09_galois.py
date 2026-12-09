@@ -1,7 +1,8 @@
 # Groupe de Galois de l'équation de Lagrange (méthode de Gauss) : r⁸ + a r⁶ + b r³ + c = 0.
 # Coefficients calculés sur de VRAIES nuits d'observations, arrondis à 12 chiffres significatifs (polynôme rationnel).
-# Méthode : irréductibilité sur Q, puis types de factorisation modulo p (Frobenius, théorème de Dedekind-Chebotarev).
-# Critère suffisant pour S8 : irréductible + un 7-cycle (type 7+1) + une transposition (type 2+1+1+1+1+1+1).
+# Méthode : irréductibilité sur Q, puis types de factorisation modulo p (Frobenius, théorème de Dedekind).
+# Critère suffisant pour S8 : irréductible + 7-cycle (type 7+1, donne la primitivité) + 5-cycle par puissance (Jordan : A8)
+# + discriminant non carré. Les coefficients arrondis ne sont pas des points physiques : voir docs/preuves/E6.md.
 import json, math, sys, numpy as np, sympy as sp
 from collections import Counter
 from trajectoires import orbite

@@ -27,7 +27,7 @@ Ce qu'on a appris de neuf, en astronomie et en méthode. Chaque ligne porte sa p
 | M4 | Le rms d'un ajustement ne départage pas deux modèles à 2 σ l'un de l'autre | rms de 0,3633″ avec A2 = −2,75 et avec A2 = −2,90 (·10⁻¹⁴) | `results/yarkovsky_comparaison.json` | mesuré |
 | M5 | Un banc « corps neuf » bâti sur les premières nuits contient des nuits de pré-découverte | Pour 8 objets sur 20, la première mesure précède la découverte de 5 à 84 jours. La fenêtre 3 h n'a qu'une seule station dans 14 cas sur 20 | `docs/eda.md` §4 | mesuré |
 | M6 | Un préenregistrement scellé empêche de déplacer le critère après coup, et cela fonctionne sur notre propre méthode | Porte O3 réfutée le jour même : 65,3 % à 50 %, hors de [40 ; 60] | `registry/verdict_O3_2026-12-09.json` | corroboré |
-| M7 | L'équation de Gauss n'a pas de formule par radicaux. La prédiction doit donc raisonner en régions et choisir la racine avec plus de données | Groupe S₈ sur 12 cas sur 12 ; 3 racines positives pour Apophis en 2004 | `results/galois_resultats.json` | mesuré (preuve générale : O7) |
+| M7 | L'équation de Gauss n'a pas de formule par radicaux. La prédiction doit donc raisonner en régions et choisir la racine avec plus de données | Groupe S₈ sur 12 cas sur 12 ; 3 racines positives pour Apophis en 2004 | `docs/preuves/E6.md`, `results/dominance_E6.json` | **prouvé** (relu par un agent indépendant, O7) ; famille physique : prouvé, dominance vérifiée numériquement |
 
 ## Ce qui trancherait les questions ouvertes
 

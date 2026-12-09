@@ -1,0 +1,56 @@
+{
+ "apophis_dec_2004": {
+  "rang": 4,
+  "valeurs_singulieres": [
+   1.401,
+   1.028,
+   0.9703,
+   0.1946
+  ]
+ },
+ "hasard_0": {
+  "rang": 4,
+  "valeurs_singulieres": [
+   1.323,
+   1.006,
+   0.9721,
+   0.5402
+  ]
+ },
+ "hasard_1": {
+  "rang": 4,
+  "valeurs_singulieres": [
+   1.109,
+   1.021,
+   0.9818,
+   0.8743
+  ]
+ },
+ "hasard_2": {
+  "rang": 4,
+  "valeurs_singulieres": [
+   1.109,
+   1.0,
+   0.998,
+   0.8801
+  ]
+ },
+ "hasard_3": {
+  "rang": 4,
+  "valeurs_singulieres": [
+   1.071,
+   1.022,
+   0.9872,
+   0.9132
+  ]
+ },
+ "hasard_4": {
+  "rang": 4,
+  "valeurs_singulieres": [
+   1.047,
+   1.007,
+   0.9867,
+   0.9566
+  ]
+ }
+}
