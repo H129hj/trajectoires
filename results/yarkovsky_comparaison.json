@@ -1,0 +1,10 @@
+{
+ "A2_impose": -2.901766637153165e-14,
+ "source_A2": "JPL SBDB 99942, solution 2024-06-25",
+ "distance_2029_km": 38021.8,
+ "instant_TDB_JD": 2462240.407096,
+ "rms_arcsec": 0.3633,
+ "n_obs": 8119,
+ "distance_JPL_km": 38011.5,
+ "distance_sceau_km": 38027.5
+}

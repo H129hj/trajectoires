@@ -1,0 +1,18 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+it0: rms=1.0945" gardées 8162 A2=-2.902e-14 UA/j²
+it1: rms=0.4133" gardées 8162 A2=-2.902e-14 UA/j²
+it2: rms=0.3635" gardées 8119 A2=-2.902e-14 UA/j²
+it3: rms=0.3633" gardées 8119 A2=-2.902e-14 UA/j²
+it4: rms=0.3633" gardées 8119 A2=-2.902e-14 UA/j²
+it5: rms=0.3633" gardées 8119 A2=-2.902e-14 UA/j²
+it6: rms=0.3633" gardées 8119 A2=-2.902e-14 UA/j²
+{
+ "A2_impose": -2.901766637153165e-14,
+ "source_A2": "JPL SBDB 99942, solution 2024-06-25",
+ "distance_2029_km": 38021.8,
+ "instant_TDB_JD": 2462240.407096,
+ "rms_arcsec": 0.3633,
+ "n_obs": 8119,
+ "distance_JPL_km": 38011.5,
+ "distance_sceau_km": 38027.5
+}
