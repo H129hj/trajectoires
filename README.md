@@ -1,6 +1,9 @@
 # Trajectoires : prédire un corps céleste vu une seule nuit
 
-Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à partir de l'astrométrie brute du Minor Planet Center. Elle est étalonnée sur Apophis, puis appliquée à des géocroiseurs découverts en 2025. L'incertitude est calibrée et le protocole est préenregistré.
+Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à partir de l'astrométrie brute du Minor Planet Center.
+- Elle est étalonnée sur Apophis, puis appliquée à des géocroiseurs découverts en 2025.
+- L'incertitude est calibrée et le protocole est préenregistré.
+- Projet d'équipe à quatre rôles : chef de projet, architecte, programmeur / data scientist, analyste. Voir [docs/gestion-projet.md](docs/gestion-projet.md).
 
 | Résultat | Valeur | Statut |
 | --- | --- | --- |
@@ -10,52 +13,51 @@ Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à 
 | Corps neuf 3 h, région à 95 % / 50 % | 91 % / 34 % | cœur trop étroit (réfuté à 50 %) |
 | Porte synthétique O3, test à l'aveugle O1 | à venir | préenregistrés, tag `prereg-2026-12-09` |
 
-## Reproduire
+## Démarrer
 
 ```sh
-python3 -m venv --system-site-packages .venv
-.venv/bin/pip install -r requirements.txt
-curl -o donnees/de440s.bsp https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp
-.venv/bin/python valide.py        # Apophis A à E -> valide-sortie.txt
-.venv/bin/python yarko.py         # sceau 2029 -> registre/apophis_2029_scelle.json
-.venv/bin/python synth_grille.py  # porte synthétique O3
+make install      # venv, dépendances épinglées, paquet en mode éditable
+make data         # éphémérides JPL DE440s (31 Mo)
+make test         # 10 tests, environ 20 s
+make help         # toutes les étapes du pipeline
 ```
 
-Les observations sont en cache dans `donnees/` : tout se rejoue hors ligne, sauf le téléchargement des éphémérides.
+## Arborescence
 
-## Fichiers
+```
+data/raw/          mesures brutes (MPC, JPL), jamais retouchées      -> data/README.md (fiche des données)
+data/external/     éphémérides DE440s (hors dépôt, make data)
+data/interim/      nuages de points .npy (hors dépôt, régénérables)
+data/processed/    états ajustés d'Apophis
+src/trajectoires/  paquet : orbite (moteur), ajuste, corps_neuf, chemins
+pipeline/          étapes numérotées 00 à 13, lancées par le Makefile
+results/           sorties de chaque étape (logs, JSON, textes)
+registry/          préenregistrement et sceaux SHA-256 (jamais réécrits)
+tests/             unitaires et régressions (sorties rejouées à l'octet près)
+docs/              gestion de projet, décisions, cartographie IA/humain, EDA, débats
+```
 
-| Fichier | Rôle |
-| --- | --- |
-| `orbite.py` | moteur : temps, stations, forces de 12 corps + relativité, intégration, méthode de Gauss |
-| `ajuste.py` | ajustement robuste par arcs croissants (`etat_*.json`) |
-| `valide.py` | validation d'Apophis A à E |
-| `corps_neuf.py` | corps neuf : ranging, MCMC, grille en (log ρ, ρ̇), rang de la vérité, grand cercle |
-| `corps_neuf_it2.py` | copie gelée de l'itération 2, pour rejouer ses résultats |
-| `banc.py`, `banc3.py`, `calib.py`, `calib3.py`, `test_rang.py` | bancs réels, calibration, thermomètre du rang |
-| `synth.py`, `synth_grille.py` | bancs synthétiques (MCMC, grille) ; `synth_resultats_bug.json` garde la trace du bug corrigé |
-| `galois.py`, `geometrie.py`, `planb.py` | groupe de Galois S₈, Sylvester, Liouville, Williamson, Gromov, plan b |
-| `yarko.py` | ajustement à 7 paramètres et sceau 2029 |
-| `visuels.py` | données de la page visuelle |
-| `registre/` | préenregistrement et sceaux (empreintes SHA-256) |
-| `debat/` | débats contradictoires D1 à D4, ouvertures, réfutations, verdicts |
+## Pipeline
 
-Attention : `geometrie.py` importe `corps_neuf`, qui active l'adoucissement `EPS`. Son plan b est donc faux, et c'est `planb.py` (`EPS = 0`) qui fait foi.
+| Étape | Script | Sortie |
+| --- | --- | --- |
+| EDA | `00_eda.py` | `results/eda/` |
+| Thermomètre du rang | `00_thermometre_rang.py` | console |
+| Ajustement d'Apophis | `01_ajuster_apophis.py <coupure JD>` | `data/processed/etat_*.json` |
+| Validation d'Apophis A à E | `02_valider_apophis.py` | `results/valide-sortie.txt` |
+| Bancs réels (itérations 2 et 3) | `03`, `04` | `results/banc*_resultats.json` |
+| Bancs synthétiques (MCMC, grille) | `05`, `06` | `results/synth*_resultats.json` |
+| Calibration | `07`, `08` | console |
+| Galois, géométrie, plan b | `09`, `10`, `11` | `results/` |
+| Sceau Yarkovsky 2029 | `12_yarkovsky_sceau.py` | `registry/` (une seule fois), sinon `results/apophis_2029_rejeu.json` |
+| Données des visuels | `13_visuels.py` | `results/visuels_donnees.json` |
 
-## Règles du dépôt
-
-- **Un registre ne se réécrit jamais.** Un fichier de `registre/` est ajouté par un commit qui lui est propre, puis marqué par un tag annoté. Il n'est plus modifié ensuite : un changement de critère s'écrit dans un nouveau fichier daté.
-- **Un résultat se verse avec le code qui l'a produit**, dans le même commit, une fois le calcul terminé.
-- **Les sorties lourdes restent hors du dépôt** : `.venv/`, éphémérides, nuages `.npy`.
-- **Messages de commit au format conventionnel** (`feat`, `fix`, `test`, `data`, `docs`, `chore`), avec la portée entre parenthèses.
-- **Une branche par objectif** (`o1-aveugle`, `o5-search-console`), fusionnée dans `main` après sa porte.
-- **Aucune réécriture d'historique** sur une branche poussée, et jamais de commit antidaté.
+Attention : `corps_neuf` active à l'import un adoucissement gravitationnel (`EPS`), utile seulement pour les nuages. Toute prédiction publiée passe par un script qui ne l'importe pas, ou qui vérifie `EPS == 0`. Voir le journal des décisions, D-05.
 
 ## Documents
 
 - [Spécification](https://claude.ai/artifact/LJPpvt8fmUp6AvjsMwNtbT)
-- [Dossier Astéroïdes](https://claude.ai/artifact/R9296CLMwhfUMZGqZAakAK)
-- [Essences](https://claude.ai/artifact/Gz55JhDCiZoBZGQbhyKUvJ)
 - [Deck d'oral](https://claude.ai/artifact/JfecqqXq8wJazP4pwNMCjJ)
-
-Le budget est de 8 heures-agent jusqu'au 16/12/2026. Il n'y aura pas d'itération 4 sans nouveau go (débat D4).
+- [Dossier](https://claude.ai/artifact/R9296CLMwhfUMZGqZAakAK)
+- [docs/](docs/README.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md) : workflow git d'équipe

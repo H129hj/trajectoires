@@ -1,0 +1,11 @@
+# Documentation
+
+| Document | Contenu |
+| --- | --- |
+| [Spécification](https://claude.ai/artifact/LJPpvt8fmUp6AvjsMwNtbT) | définitions, périmètre, données, chaîne, méthode, protocole, objectifs O1 à O7, énoncés E1 à E6, risques, feuille de route |
+| [decisions.md](decisions.md) | journal des décisions de méthode, avec motif mesuré |
+| [mapping-ia-humain.md](mapping-ia-humain.md) | story map, carte des compétences, points d'appel à l'humain |
+| [debats/](debats/) | débats contradictoires D1 à D4 : ouvertures, réfutations, verdicts |
+| [../data/README.md](../data/README.md) | fiche des données : sources, dates, usages, règle d'aveugle |
+| [gestion-projet.md](gestion-projet.md) | rôles, RACI, périmètre, backlog, planning, rituels, définition du fini, risques |
+| [Deck d'oral](https://claude.ai/artifact/JfecqqXq8wJazP4pwNMCjJ) | support de présentation |
