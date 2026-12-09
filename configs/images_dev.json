@@ -1,0 +1,40 @@
+{
+  "source": "pipeline/35_essai_images.py (champ de développement ZTF 520 c11 q4, chaîne gelée par registry/prereg_test_images_2026-12-09.json) ; relue par 38 et 39",
+  "champ": {
+    "field": "520",
+    "ccdid": "11",
+    "qid": "4"
+  },
+  "centre": {
+    "ra": 149.92,
+    "dec": 12.29
+  },
+  "requete_poses": {
+    "ra": 150.0,
+    "dec": 12.6,
+    "jd_min": 2461029.0,
+    "jd_max": 2461031.1
+  },
+  "v_max": 19.5,
+  "k_blocs": 5,
+  "graine": 2026,
+  "detection": {
+    "seuil_sigma": 4.5,
+    "fraction_saturation": 0.8,
+    "echelle_pixel_arcsec": 1.012
+  },
+  "gaia": {
+    "rayon_deg": 0.75,
+    "g_max": 19.0
+  },
+  "appariement": {
+    "calibration_arcsec": 2.0,
+    "asteroide_arcsec": 4.0,
+    "isolement_arcsec": 6.0,
+    "ambigu_arcsec": 3.0
+  },
+  "skybot_rayon_deg": 0.62,
+  "degres_candidats": [1, 2, 3, 4, 5],
+  "bord_px": 20,
+  "bootstrap": 4000
+}

@@ -1,0 +1,54 @@
+{
+  "source": "pipeline/39_tournoi_images.py (tournoi sur le champ de développement seulement ; la chaîne retenue vient de images_dev)",
+  "graine": 7,
+  "detecteurs": [
+    {
+      "nom": "SEP noyau 3×3, 5σ (réglage par défaut)",
+      "moteur": "sep",
+      "seuil": 5.0,
+      "noyau": "defaut"
+    },
+    {
+      "nom": "SEP noyau 3×3, 3σ",
+      "moteur": "sep",
+      "seuil": 3.0,
+      "noyau": "defaut"
+    },
+    {
+      "nom": "SEP noyau PSF, 5σ",
+      "moteur": "sep",
+      "seuil": 5.0,
+      "noyau": "psf"
+    },
+    {
+      "nom": "filtre adapté, maxima, 4,5σ (retenu)",
+      "moteur": "filtre",
+      "seuil": 4.5,
+      "noyau": "adapte"
+    },
+    {
+      "nom": "filtre adapté, maxima, 3,5σ",
+      "moteur": "filtre",
+      "seuil": 3.5,
+      "noyau": "adapte"
+    }
+  ],
+  "completude": {
+    "magnitudes": [17, 18, 19, 20],
+    "rayon_px": 1.5,
+    "asteroide_px": 4.0,
+    "gaia_g_max": 21.0,
+    "marge_bord_px": 30
+  },
+  "centroides": {
+    "barycentre_demi_px": 2,
+    "gauss_demi_px": 4,
+    "rejet_px": 1.5,
+    "degre_calibration": 3
+  },
+  "calibration": {
+    "plis": 5,
+    "degres": [1, 2, 3, 4, 5],
+    "etoiles_brillantes_g_max": 16.5
+  }
+}

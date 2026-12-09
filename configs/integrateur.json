@@ -1,0 +1,16 @@
+{
+  "source": "pipeline/30_convergence_integrateur.py (SP 2.5 ; critère écrit avant le calcul dans son en-tête)",
+  "etat": "etat_2462000.json",
+  "dates": {
+    "2004-03-15": 2453079.5,
+    "2012-01-01": 2455927.5,
+    "2021-05-20": 2459355.5,
+    "2029-04-13": 2462240.4
+  },
+  "rtol_projet": 1e-11,
+  "rtol_strict": 1e-13,
+  "criteres": {
+    "ecart_km_max": 1,
+    "ecart_arcsec_max": 0.01
+  }
+}

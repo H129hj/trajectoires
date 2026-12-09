@@ -1,0 +1,29 @@
+{
+  "source": "registry/prereg_replication_loi_2026-12-09.json (objets, tirage, critères, processus) ; pipeline/32_replication_loi.py (univers, strate de suivi)",
+  "objets": [
+    "2025 LB", "2025 LQ", "2025 LS", "2025 LW", "2025 MA2", "2025 MD89", "2025 MJ", "2025 MK91", "2025 ML2",
+    "2025 ML90", "2025 ML93", "2025 MN89", "2025 MO89", "2025 MP91", "2025 MS1", "2025 MU90", "2025 MV88",
+    "2025 MX1", "2025 MX91", "2025 MZ89", "2025 NE", "2025 NS250", "2025 OC17", "2025 OC5", "2025 OE137", "2025 OE2",
+    "2025 OF11", "2025 OF2", "2025 OG10", "2025 OH11", "2025 OM", "2025 OP4", "2025 OQ4", "2025 OR15", "2025 OS1",
+    "2025 OS13", "2025 OT13", "2025 OT7", "2025 OU", "2025 OU9", "2025 OV13", "2025 OV2", "2025 OX529", "2025 OY1",
+    "2025 OY8", "2025 OZ12", "2025 PA", "2025 PB", "2025 PD", "2025 PH", "2025 PH3", "2025 PJ113", "2025 PJ3",
+    "2025 PK3", "2025 PM", "2025 PM1", "2025 PO", "2025 PO1", "2025 PR1", "2025 PV16", "2025 PY", "2025 QA10",
+    "2025 QA3", "2025 QA6", "2025 QB", "2025 QB1", "2025 QC11", "2025 QD", "2025 QD12", "2025 QD8", "2025 QE12",
+    "2025 QE16", "2025 QF", "2025 QG", "2025 QG11", "2025 QG2", "2025 QG39", "2025 QH4", "2025 QJ7", "2025 QK3",
+    "2025 QL1", "2025 QL15", "2025 QL17", "2025 QL9", "2025 QM1", "2025 QM9", "2025 QO7", "2025 QP", "2025 QR12",
+    "2025 QR13", "2025 QS13", "2025 QT4", "2025 QX11", "2025 QX2", "2025 QX6", "2025 QX9", "2025 QY9", "2025 QZ13",
+    "2025 RB", "2025 RG12"
+  ],
+  "processus": 8,
+  "criteres": {
+    "objets_min_par_cellule": 5,
+    "part_cellules_min": 0.7
+  },
+  "univers": "neo_ete2025.json",
+  "tirage": {
+    "graine": 20261210,
+    "n": 100
+  },
+  "n_suivis_moins_31j": 75,
+  "seuil_strate_jours": 31
+}

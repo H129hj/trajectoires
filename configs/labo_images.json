@@ -1,0 +1,21 @@
+{
+  "source": "pipeline/38_labo_images.py (la chaîne vient de images_dev ; ici seulement ce que la page montre)",
+  "demi_vignette_px": 20,
+  "percentiles_vignette": [5.0, 99.5],
+  "gamma_vignette": 0.5,
+  "gaia_g_max_completude": 21.0,
+  "magnitudes": {
+    "min": 14.0,
+    "max": 21.01,
+    "pas": 0.5
+  },
+  "rayon_completude_px": 1.5,
+  "marge_bord_px": 30,
+  "seuils_detection": [3.5, 4.0, 4.5, 5.0, 5.5, 6.0],
+  "residus_calibration": {
+    "cases": 8,
+    "largeur_px": 384,
+    "hauteur_px": 385,
+    "n_min": 5
+  }
+}

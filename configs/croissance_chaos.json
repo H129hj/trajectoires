@@ -1,0 +1,8 @@
+{
+  "source": "pipeline/33_croissance_chaos.py (exploratoire) ; plancher_bruit_arcsec = 0,42″, arrondi du plancher de la loi v2 (registry/loi_precision_v2_scellee_2026-12-09.json)",
+  "phases": ["apprentissage", "test"],
+  "methode": "moindres carres",
+  "plancher_bruit_arcsec": 0.42,
+  "facteur_plancher": 2,
+  "classes_min": 3
+}

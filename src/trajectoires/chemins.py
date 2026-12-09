@@ -13,3 +13,4 @@ INTERIM = RACINE / "data" / "interim"      # nuages de points .npy (hors dépôt
 PROCESSED = RACINE / "data" / "processed"  # états ajustés (etat_*.json)
 RESULTS = RACINE / "results"               # sorties de chaque étape du pipeline
 REGISTRY = RACINE / "registry"             # préenregistrement et sceaux : jamais réécrits
+CONFIGS = RACINE / "configs"               # paramètres de chaque expérience (un JSON par expérience, voir config.py)
