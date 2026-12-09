@@ -9,7 +9,8 @@ Ce qu'on a appris de neuf, en astronomie et en méthode. Chaque ligne porte sa p
 | A1 | L'effet Yarkovsky d'Apophis se re-détecte depuis l'astrométrie optique brute seule, sans radar, sans débiaisage, sans aucune orbite publiée en entrée | A2 = −2,75·10⁻¹⁴ ± 0,073·10⁻¹⁴ UA/j², soit un signal à 38 σ ; JPL : −2,902·10⁻¹⁴ ± 0,019·10⁻¹⁴ ; écart de 5 %, 2,0 σ combinés ; même loi A2/r² des deux côtés | `registry/apophis_2029_scelle.json`, `data/raw/jpl_sbdb_apophis_2026-12-09.json` | corroboré |
 | A2 | Sur les 16 km d'écart au JPL en 2029, Yarkovsky en explique 5,7 | A2 du JPL imposé : 38 021,8 km, au lieu de 38 027,5 | `results/yarkovsky_comparaison.json` | mesuré |
 | A3 | La pondération par station n'explique pas les 10,3 km restants | σ par station et séries dé-pondérées : distance inchangée (38 027,5 km), A2 = −2,674·10⁻¹⁴ | `results/yarkovsky_pondere.json` | réfuté |
-| A4 | Deux causes restent candidates pour l'écart : le décalage de catalogue et le radar | Mesures Gaia décalées de 0,16″ en AD à époque égale (2021). Le JPL utilise le radar, pas nous | `docs/eda.md` §3, `data/raw/apophis_ades_2026-12-09.json` | ouvert |
+| A4 | Aligner les catalogues entre eux (recentrage circulaire sur nos résidus, station 217 écartée) ne referme pas l'écart, il l'éloigne | 38 032,8 km (+5,3 km), A2 inchangé (−2,753·10⁻¹⁴), rms 0,363″ → 0,340″ | `results/yarkovsky_debiaise.json` | réfuté pour l'alignement interne ; restent le débiaisage absolu (Eggl et al. 2020) et le radar |
+| A7 | Notre incertitude scellée pour 2029 est optimiste : un choix raisonnable de traitement des catalogues déplace la distance de 5,3 km, plus que σ = 3,9 km | Incertitude réaliste ≈ √(3,9² + 5,3²) ≈ 6,6 km ; écart au JPL : 2,4 σ au lieu de 4 σ | `results/yarkovsky_debiaise.json`, `registry/apophis_2029_scelle.json` | mesuré ; le sceau reste tel quel, jugé en 2029 |
 | A5 | Une station biaisée traverse le rejet robuste | Station 217 : +1,39″ en AD sur 122 mesures de 2021, soit 177 erreurs types | `docs/eda.md` §3 | mesuré |
 | A6 | En 2029, Apophis passe à 3,5 rayons de capture de la Terre | b = 48 424 km, rayon de capture focalisé 13 773 km, v∞ = 5,841 km/s (identique au JPL) | `results/planb-sortie.txt` | corroboré |
 
@@ -29,7 +30,7 @@ Ce qu'on a appris de neuf, en astronomie et en méthode. Chaque ligne porte sa p
 
 | Question | Expérience | Critère | Coût estimé |
 | --- | --- | --- | --- |
-| A4 : le catalogue explique-t-il l'écart de 2029 ? | Débiaiser les catalogues (tables d'Eggl et al. 2020, à télécharger), puis réajuster | Distance 2029 rapprochée d'au moins 5 km du JPL | 2 h-agent |
+| A4 : le débiaisage absolu explique-t-il l'écart de 2029 ? | Débiaiser les catalogues vers Gaia (tables d'Eggl et al. 2020, à télécharger), puis réajuster | Distance 2029 rapprochée d'au moins 5 km du JPL | 2 h-agent |
 | A4 : le radar explique-t-il l'écart ? | Modéliser les délais radar des lignes ADES (temps aller-retour, correction relativiste) | Même critère | 4 h-agent ou plus |
 | M3 : la grille adaptative est-elle honnête ? | Porte O3 rejouée (`pipeline/14`) | 50 % dans [40 ; 60] %, 95 % dans [88 ; 99] % | en cours |
 | M5 : la pré-découverte biaise-t-elle le banc ? | Strate « nuit de découverte » contre « pré-découverte » dans O1 | Écart de couverture à 95 % de plus de 10 points | inclus dans O1 |
