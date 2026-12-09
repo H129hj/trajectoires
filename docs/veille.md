@@ -4,7 +4,18 @@ Trois recherches indépendantes, en lecture seule, le 09/12/2026. Chaque affirma
 
 ## 1. Ce qu'en disent les observateurs
 
-**Limite.** Reddit, Astronomy Stack Exchange et Cloudy Nights étaient inaccessibles à nos outils (blocage ou erreur 403). Ce qui suit vient de sources professionnelles ou semi-professionnelles : MPC, ESA, auteur de Find_Orb, articles arXiv. On ne peut donc pas dire « ce que pense le public ».
+**Reddit**, lu en accès public sans compte. Astronomy Stack Exchange et Cloudy Nights sont restés inaccessibles (erreur 403).
+
+| Fil | Ce qui est dit | Lecture face à nos résultats |
+| --- | --- | --- |
+| [r/Astronomy, 22/09/2024](https://www.reddit.com/r/Astronomy/comments/1fmx3gy/2024_pt5_and_3_body_problem/) | « Toutes les orbites deviennent imprévisibles après un certain temps… cela dépend du nombre d'observations et du temps écoulé entre elles. Un objet observé quelques heures : après quelques années, on ne sait plus où il est sur son orbite » | c'est notre loi en mots : l'erreur dépend du rapport horizon / durée observée |
+| [r/askastronomy, 02/09/2024](https://www.reddit.com/r/askastronomy/comments/1f6t71i/how_do_you_figure_out_an_objects_orbit_from_a/) | « Plus la durée d'observation est longue, plus l'erreur diminue » ; la distance vient de l'ajustement de l'orbite | confirmé, et chiffré par notre exposant −1,6 |
+| [r/OutOfTheLoop, 17/02/2025](https://www.reddit.com/r/OutOfTheLoop/comments/1ir80j9/whats_up_with_this_asteroid_that_might_hit_the/) (837 votes), [r/askastronomy, 03/02/2025](https://www.reddit.com/r/askastronomy/comments/1igihjz/why_did_2024_yr4s_impact_probability_drop/) | le public ne comprend pas qu'une probabilité d'impact (2024 YR4) monte puis s'effondre, et y voit une erreur de calcul | la bonne explication (la zone d'incertitude se resserre, puis exclut la Terre) est exactement la question de l'honnêteté de l'incertitude (T2) |
+| [r/spaceporn, 21/02/2025](https://www.reddit.com/r/spaceporn/comments/1iunh94/2024_yr4_probability_of_earth_impact_crashing_to/) | « C'est exactement ce que les experts avaient annoncé : la zone visée se rétrécit » | bonne intuition du public averti |
+| [r/todayilearned, 11/03/2026](https://www.reddit.com/r/todayilearned/comments/1rr20ip/til_that_an_asteroid_named_hermes_was_lost_for_66/) | Hermès, perdu 66 ans : trajectoire trop chaotique pour relier 1937 et 2003 | rejoint M18 : les rencontres proches détruisent la prévisibilité |
+| [r/askastronomy, 09/12/2019](https://www.reddit.com/r/askastronomy/comments/e87l4z/orbit_determination_with_find_orb/) | à un amateur sous Find_Orb : des résidus moyens trop grands signalent un mauvais référencement ou un mauvais temps ; ils devraient être environ dix fois plus petits | rejoint notre plancher de bruit (0,42″) : on ne prédit pas mieux qu'on ne mesure |
+
+**Sources professionnelles**, lues en complément :
 
 | Idée qui circule | Source | Lecture |
 | --- | --- | --- |
