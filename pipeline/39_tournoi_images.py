@@ -141,7 +141,8 @@ def pose(p):
     xs, ys = c_fenetre(dd, x0.copy(), y0.copy(), fw)
     # C. calibrations, centroïde retenu
     C = {}
-    xw_, yw_ = I.plan_tangent(ra_w[ie], de_w[ie], E.RA0, E.DE0); rw = np.hypot(xw_ - xi, yw_ - eta) / I.AS
+    ra_f, de_f = w.all_pix2world(xs[ie], ys[ie], 1)        # la base est jugée sur les MÊMES centroïdes fenêtrés que nous
+    xw_, yw_ = I.plan_tangent(ra_f, de_f, E.RA0, E.DE0); rw = np.hypot(xw_ - xi, yw_ - eta) / I.AS
     ra_v, de_v = w.all_pix2world(xs[ia], ys[ia], 1)
     C['WCS livré par ZTF (base)'] = dict(etoiles_mediane=round(float(np.median(rw)), 4),
         asteroides=[round(math.hypot((a - rt) * math.cos(math.radians(dt)), b - dt) * 3600, 4) for a, b, (_, rt, dt) in zip(ra_v, de_v, verites)])

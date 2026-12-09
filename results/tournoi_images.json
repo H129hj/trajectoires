@@ -16,7 +16,7 @@
     "SEP noyau 3×3, 5σ (réglage par défaut)": {
      "detections": 1013,
      "faux_image_inversee": 3,
-     "secondes": 1.52,
+     "secondes": 0.88,
      "completude": {
       "G 17-18": 0.923,
       "G 18-19": 0.442,
@@ -28,7 +28,7 @@
     "SEP noyau 3×3, 3σ": {
      "detections": 1377,
      "faux_image_inversee": 3,
-     "secondes": 1.18,
+     "secondes": 0.85,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.679,
@@ -40,7 +40,7 @@
     "SEP noyau PSF, 5σ": {
      "detections": 975,
      "faux_image_inversee": 3,
-     "secondes": 1.04,
+     "secondes": 0.93,
      "completude": {
       "G 17-18": 0.915,
       "G 18-19": 0.406,
@@ -52,7 +52,7 @@
     "filtre adapté, maxima, 4,5σ (retenu)": {
      "detections": 3339,
      "faux_image_inversee": 16,
-     "secondes": 2.98,
+     "secondes": 3.03,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.955,
@@ -64,7 +64,7 @@
     "filtre adapté, maxima, 3,5σ": {
      "detections": 5542,
      "faux_image_inversee": 755,
-     "secondes": 3.81,
+     "secondes": 3.4,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.958,
@@ -137,7 +137,7 @@
    },
    "calibration": {
     "WCS livré par ZTF (base)": {
-     "etoiles_mediane": 0.4128,
+     "etoiles_mediane": 0.1162,
      "asteroides": [
       0.1467,
       0.131,
@@ -250,7 +250,7 @@
     "SEP noyau 3×3, 5σ (réglage par défaut)": {
      "detections": 803,
      "faux_image_inversee": 8,
-     "secondes": 0.87,
+     "secondes": 1.16,
      "completude": {
       "G 17-18": 0.806,
       "G 18-19": 0.223,
@@ -262,7 +262,7 @@
     "SEP noyau 3×3, 3σ": {
      "detections": 1076,
      "faux_image_inversee": 8,
-     "secondes": 1.11,
+     "secondes": 1.38,
      "completude": {
       "G 17-18": 0.954,
       "G 18-19": 0.464,
@@ -274,7 +274,7 @@
     "SEP noyau PSF, 5σ": {
      "detections": 764,
      "faux_image_inversee": 6,
-     "secondes": 0.91,
+     "secondes": 1.29,
      "completude": {
       "G 17-18": 0.776,
       "G 18-19": 0.181,
@@ -286,7 +286,7 @@
     "filtre adapté, maxima, 4,5σ (retenu)": {
      "detections": 2499,
      "faux_image_inversee": 15,
-     "secondes": 2.51,
+     "secondes": 2.99,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.919,
@@ -298,7 +298,7 @@
     "filtre adapté, maxima, 3,5σ": {
      "detections": 4106,
      "faux_image_inversee": 616,
-     "secondes": 2.59,
+     "secondes": 2.91,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.949,
@@ -371,7 +371,7 @@
    },
    "calibration": {
     "WCS livré par ZTF (base)": {
-     "etoiles_mediane": 0.4182,
+     "etoiles_mediane": 0.1177,
      "asteroides": [
       0.0236,
       0.14,
@@ -484,7 +484,7 @@
     "SEP noyau 3×3, 5σ (réglage par défaut)": {
      "detections": 1624,
      "faux_image_inversee": 7,
-     "secondes": 0.87,
+     "secondes": 1.24,
      "completude": {
       "G 17-18": 0.983,
       "G 18-19": 0.948,
@@ -496,7 +496,7 @@
     "SEP noyau 3×3, 3σ": {
      "detections": 2320,
      "faux_image_inversee": 7,
-     "secondes": 0.87,
+     "secondes": 1.01,
      "completude": {
       "G 17-18": 0.983,
       "G 18-19": 0.961,
@@ -508,7 +508,7 @@
     "SEP noyau PSF, 5σ": {
      "detections": 1548,
      "faux_image_inversee": 6,
-     "secondes": 0.86,
+     "secondes": 0.99,
      "completude": {
       "G 17-18": 0.983,
       "G 18-19": 0.939,
@@ -520,7 +520,7 @@
     "filtre adapté, maxima, 4,5σ (retenu)": {
      "detections": 5704,
      "faux_image_inversee": 13,
-     "secondes": 2.66,
+     "secondes": 3.36,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.964,
@@ -532,7 +532,7 @@
     "filtre adapté, maxima, 3,5σ": {
      "detections": 8297,
      "faux_image_inversee": 504,
-     "secondes": 2.93,
+     "secondes": 3.08,
      "completude": {
       "G 17-18": 0.979,
       "G 18-19": 0.964,
@@ -605,7 +605,7 @@
    },
    "calibration": {
     "WCS livré par ZTF (base)": {
-     "etoiles_mediane": 0.3882,
+     "etoiles_mediane": 0.1172,
      "asteroides": [
       0.0978,
       0.252,
