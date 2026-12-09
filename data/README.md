@@ -16,6 +16,7 @@
 | `neo_recents.json` | [JPL SBDB Query](https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html) | 09/12/2026 | géocroiseurs récents : q, e, i, H, arc, nombre d'obs | tirage des bancs |
 | `ObsCodes.html` | [MPC ObsCodes](https://minorplanetcenter.net/iau/lists/ObsCodes.html) | 09/12/2026 | longitude et constantes de parallaxe de chaque station | position des observateurs |
 | `jpl_cad_2029.json` | [JPL CAD API](https://ssd-api.jpl.nasa.gov/doc/cad.html) | 09/12/2026 | approche d'Apophis du 13/04/2029 selon le JPL | comparaison seulement |
+| `jpl_sbdb_apophis_2026-12-09.json` | [JPL SBDB API](https://ssd-api.jpl.nasa.gov/doc/sbdb.html) | 09/12/2026 | solution orbitale JPL d'Apophis (2024-06-25), dont A1 et A2 de Yarkovsky | comparaison seulement (étape 15) |
 | `horizons_2026.txt` | [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) | 09/12/2026 | position d'Apophis le 01/01/2026 | comparaison seulement |
 
 Règle d'aveugle : les 20 objets tirés pour O1 (`registry/prereg_2026-12-09.json`) n'ont aucune observation dans `raw/` avant le lancement d'O1. L'EDA les exclut aussi de `neo_recents.json`.
