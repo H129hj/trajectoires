@@ -54,7 +54,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 | 2.2 | Relativité du Soleil | ✅ | sans elle : 3,20″ |
 | 2.3 | Yarkovsky | 🟡 | mesuré sur Apophis seul, ≈ 10 σ ; validation croisée réfutée |
 | 2.4 | Masses des gros astéroïdes perturbateurs | ❌ | non modélisées ; effet non chiffré |
-| 2.5 | Précision de l'intégrateur | 🟡 | tolérances fixées, pas de test de convergence publié |
+| 2.5 | Précision de l'intégrateur | 🟡 | testée : 1,7 km de biais sur 2029 à rtol 1e-11 (M16) ; passer à 1e-13 |
 | 2.6 | Temps de lumière, aberration | ✅ | chaîne (`orbite.residus`) |
 
 **P3. Déterminer une orbite à partir d'une nuit**
@@ -90,7 +90,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 
 | SP | Sous-problème | État | Preuve ou manque |
 | --- | --- | --- | --- |
-| 6.1 | Vérité indépendante de l'ajustement | 🟡 | 28 % des cibles avec station partagée ; non séparé |
+| 6.1 | Vérité indépendante de l'ajustement | ✅ | T3 : écart de couverture à 95 % < 4 points (M17) ; effet sur le cœur à 50 % à confirmer |
 | 6.2 | Préenregistrement et aveugle | ✅ | `registry/`, tags |
 | 6.3 | Puissance | ❌ | une méthode parfaite échouerait 84 à 96 % du temps (M15) |
 | 6.4 | Multiplicité des critères | ❌ | aucune correction |
@@ -169,7 +169,7 @@ Chaque test est préenregistré avant son calcul, puis jugé contre de vraies ob
 | --- | --- | --- | --- | --- | --- |
 | T1 | Loi de précision agnostique, apprise sur 60 objets, testée à l'aveugle sur 20 | 4.4, 7.1 | 80 objets | facteur 2 dans 70 % des cellules ; meilleure que le modèle nul | ⏳ préenregistré, tag `prereg-loi-precision` |
 | T2 | Honnêteté de l'ellipse d'ajustement, formelle contre robuste | 4.3, 5.3 | 80 objets | H1 : formelle < 85 % ; H2 : robuste dans [85 ; 99] % | ⏳ préenregistré, tag `prereg-honnetete` |
-| T3 | Vérité indépendante : couverture et erreur avec et sans station partagée | 6.1 | O1, O1-bis, T1 | écart de couverture < 10 points | à préenregistrer |
+| T3 | Vérité indépendante : couverture et erreur avec et sans station partagée | 6.1 | O1, O1-bis | écart de couverture < 10 points | ✅ tenu (1,3 et 3,9 points), tag `verdict-T3` |
 | T4 | Rang de Mahalanobis local et uniformité des rangs, nuages conservés | 5.1, 5.2, 5.4 | nuages régénérés | rangs uniformes (Cramér-von Mises) | à coder |
 | T5 | Stations contre durée, plan factoriel | 7.4 | 60 objets | la durée prime si 2 stations sur 3 h < 1 station sur 24 h | à préenregistrer |
 | T6 | Utilité : part retrouvée dans un champ de 1°, 3°, 7°, sur 80 objets et 7 durées | 7.5 | T1 | seuil d'usage, comparé à la méthode naïve | dérivé de T1 |

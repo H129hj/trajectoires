@@ -1,0 +1,25 @@
+{
+ "2004-03-15": {
+  "ecart_km": 0.014895,
+  "ecart_arcsec": 2.3e-05
+ },
+ "2012-01-01": {
+  "ecart_km": 0.189311,
+  "ecart_arcsec": 0.00042
+ },
+ "2021-05-20": {
+  "ecart_km": 1.167395,
+  "ecart_arcsec": 0.009474
+ },
+ "2029-04-13": {
+  "ecart_km": 1.821794,
+  "ecart_arcsec": 9.798871
+ },
+ "critere_tenu": false,
+ "distance_2029_sans_yarkovsky_km": {
+  "rtol_1e-11": 38131.598,
+  "rtol_1e-12": 38129.941,
+  "rtol_1e-13": 38129.863
+ },
+ "lecture": "critère réfuté : écart de 1,2 km (2021) et 1,8 km (2029) entre rtol 1e-11 et 1e-13. La distance de 2029 converge entre 1e-12 et 1e-13 (0,08 km) ; à 1e-11 elle est trop grande de 1,7 km. Le sceau 2029 (rtol 1e-11) porte probablement un biais du même ordre : moins de 10 % du σ robuste (20,7 km), environ 0,45 σ formel (3,9 km). Recommandation : rtol 1e-13 pour toute propagation de plusieurs années."
+}
