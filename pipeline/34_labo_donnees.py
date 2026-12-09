@@ -26,7 +26,7 @@ def nettoyage(des):
     lignes = json.load(open(RAW / f"obs_{des.replace(' ', '_')}.json"))[0]['OBS80'].splitlines()
     o, _ = c.obs_objet(des); t0 = min(x[1] for x in o)
     motifs = {'s': 'satellite', 'S': 'satellite', 'v': 'mobile', 'V': 'mobile', 'x': 'supprimee', 'X': 'supprimee', 'r': 'radar', 'R': 'radar'}
-    rejets, sortie = {}, []
+    rejets, sortie = dict(satellite=0, mobile=0, supprimee=0), []   # un zéro mesuré reste un zéro
     for l in lignes:
         if len(l) < 80:
             continue
