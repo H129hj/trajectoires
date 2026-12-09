@@ -40,7 +40,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 | --- | --- | --- | --- |
 | 1.1 | Conversion des temps UTC → TT, secondes intercalaires | ✅ | `tests/test_temps.py` |
 | 1.2 | Position des stations ; écarter satellites et stations mobiles | ✅ | `orbite.lire_obs80`, `ObsCodes.html` |
-| 1.3 | Doublons et quasi-doublons | 🟡 | 2 sur Apophis, 24 exacts sur les 60 objets ; non retirés |
+| 1.3 | Doublons et quasi-doublons | 🟡 | 2 doublons exacts (même station, < 1 s, < 0,5″) sur 12 919 mesures ; 1 229 paires sous le seuil de quasi-doublon du MPC (même station, < 60 s, < 5″) : surtout des poses successives, fortement corrélées, comptées comme indépendantes par l'ajustement |
 | 1.4 | Mesures aberrantes | 🟡 | rejet robuste relatif (D-02) ; la station 217 (+1,39″) passe |
 | 1.5 | Incertitude propre à chaque mesure | ❌ | σ = 0,5″ partout ; pas d'ADES pour les corps neufs |
 | 1.6 | Biais des catalogues d'étoiles | ❌ | colonne 72 ignorée ; débiaisage d'Eggl non appliqué |
