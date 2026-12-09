@@ -117,3 +117,29 @@ d'origine et sa version refactorisée rendent une sortie identique, octet pour o
 **À corriger avant un second test :** la règle de tirage doit exiger une profondeur limite au moins 1 mag au-dessus des
 objets éligibles. Le modèle d'erreur doit avoir des queues épaisses. Le centroïde doit être adapté aux traînées.
 
+## Des pixels à l'orbite : premier essai, un objet (exploratoire)
+
+`pipeline/42_orbite_depuis_pixels.py`, `configs/orbite_pixels.json`, `results/orbite_pixels.json`.
+
+On suit (7605) Cindygraber, un astéroïde de la ceinture principale (V ≈ 17), sur **toutes** les poses ZTF qui le
+contiennent du 26/11/2025 au 08/02/2026. Il y en a 30, dont 28 assez profondes, soit plus d'une magnitude au-delà de V.
+Chaque position est mesurée **par nous** sur une découpe de 15′ de la pose : filtre adapté, calibration Gaia de degré
+choisi par validation croisée. Puis on ajuste l'orbite avec notre chaîne, sur nos positions des 6 premiers jours
+seulement, et on prédit toutes les poses suivantes.
+
+| | Nos pixels | Positions du MPC, même fenêtre, même chaîne |
+|---|---|---|
+| Mesures sur 6 jours | 6 (une station, ZTF) | 23 (5 stations) |
+| Justesse des mesures contre JPL | 0,032″ en médiane (26 poses) | — |
+| Erreur de prédiction médiane jusqu'à J+74 | **27″** | **123″** |
+| Pire erreur | 82″ | 385″ |
+
+- **Croissance de l'erreur :** 0,2″ à J+9, 1,1″ à J+16, 3,7″ à J+25, 25″ à J+49. C'est une croissance en puissance de
+  l'horizon, comme M20.
+- **Comparaison à la loi v2 :** pour L = 6 j et H ≈ 74 j, la loi annonce environ 120″. Les positions du MPC tombent dessus.
+  Nos positions font environ 4,6 fois mieux, ce qui est cohérent avec une erreur de prédiction proportionnelle au bruit
+  des mesures.
+- **Ce que ça ne prouve pas :** un seul objet. 6 mesures pour 6 paramètres, donc aucun degré de liberté : le rms de
+  l'ajustement (0,013″) ne veut rien dire, et la différence peut tenir à la chance. Il faut le refaire sur une dizaine
+  d'objets, avec préenregistrement : comparaison appariée « nos pixels contre MPC » et bootstrap sur les objets.
+

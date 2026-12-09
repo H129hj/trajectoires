@@ -1,0 +1,22 @@
+{
+ "source": "pipeline/42_orbite_depuis_pixels.py (exploratoire, non scellé)",
+ "objet": "7605",
+ "nom": "Cindygraber",
+ "jd_debut": 2461005.5,
+ "jd_fin": 2461080.5,
+ "duree_ajustement_j": 7.0,
+ "decoupe_arcsec": 900,
+ "rayon_gaia_deg": 0.17,
+ "g_max_gaia": 19.0,
+ "seuil_detection": 4.5,
+ "rayon_appariement_arcsec": 4.0,
+ "seeing_max": 3.0,
+ "marge_profondeur_mag": 1.0,
+ "degres_calibration": [
+  1,
+  2
+ ],
+ "plis": 5,
+ "graine": 2026,
+ "base_mpc": true
+}

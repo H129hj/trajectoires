@@ -27,6 +27,12 @@ _CLASSES = [_PAIRE]
 _CRITERES = {"objets_min_par_cellule": int, "part_cellules_min": float}
 
 SCHEMAS = {
+    "orbite_pixels": {
+        "source": str, "objet": str, "nom": str, "jd_debut": float, "jd_fin": float, "duree_ajustement_j": float,
+        "decoupe_arcsec": int, "rayon_gaia_deg": float, "g_max_gaia": float, "seuil_detection": float,
+        "rayon_appariement_arcsec": float, "seeing_max": float, "marge_profondeur_mag": float, "degres_calibration": [int],
+        "plis": int, "graine": int, "base_mpc": bool,
+    },
     "tournoi_lois": {
         "source": str, "plis": int, "graine": int, "bootstrap": int, "phases": [str],
         "nuit_ecart_j": float, "gbm": {"max_iter": int, "learning_rate": float, "max_leaf_nodes": int, "min_samples_leaf": int},
