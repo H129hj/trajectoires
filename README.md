@@ -17,6 +17,7 @@ Statuts relus par un audit adversarial le 09/12/2026 ([docs/audit/2026-12-09.md]
 | Porte synthétique O3, itération 4 | région à 50 % : 40,8 % ; à 95 % : 93,9 % | passée de justesse (une cible), banc non représentatif, tag `verdict-O3-iter4` |
 | O1 à l'aveugle, strate 3 h (15 objets) | à 95 % : 90,9 % (J+1/2), 100 % (J+30/60, régions presque tout le ciel) ; à 50 % : 36,4 % (J+1/2), 7,7 % (J+30/60) | **non corroboré** : cœur trop étroit à long terme, 95 % non informatif |
 | O1 à l'aveugle, strate 24 h (9 objets) | à 95 % : 75 % (J+1/2), 71,4 % (J+30/60) | **réfuté** selon la règle, sur 2 objets en échec |
+| O1-bis à l'aveugle, itération 5 (20 nouveaux objets) | 24 h : à 95 % 92,3 % et 91,7 %, à 50 % 69,2 % (J+1/2) ; 3 h : à 50 % 68,8 % puis 15,4 % | **réfuté** aux deux strates ; à 24 h, l'échec passe de trop sûr à trop prudent, tag `verdict-O1bis` |
 | Itération 5, banc biaisé (T5a, T5b) | 24 h à 95 % : 82,4 % avec l'itération 4 | mécanisme tenu, porte passée ; auto-cohérence, ne teste pas le réel |
 | Angle mort du thermomètre | rang isotrope, nuage 100:1, vérité 10 fois plus dispersée dans le petit axe : 93 % affiché à 95 % | mesuré : toutes nos couvertures peuvent être optimistes |
 

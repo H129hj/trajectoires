@@ -116,11 +116,11 @@ Priorités : P1 avant l'oral, P2 avant le 16/12, P3 si le temps le permet.
 
 | Id | Tâche | Prio | Estimation | Dépend de | Statut |
 | --- | --- | --- | --- | --- | --- |
-| T20 | Décider des lignes de co-auteur IA dans l'historique (règle Ynov) avant tout push | P1 | 10 min | — | à faire |
-| T21 | Créer le dépôt GitHub (privé ou organisation du cours), pousser `main` et les tags | P1 | 15 min | T20 | à faire |
-| T22 | Protéger `main` : PR obligatoire, une relecture, CI verte | P1 | 10 min | T21 | à faire |
+| T20 | Décider des lignes de co-auteur IA dans l'historique (règle Ynov) avant tout push | P1 | 10 min | — | fait |
+| T21 | Créer le dépôt GitHub (privé ou organisation du cours), pousser `main` et les tags | P1 | 15 min | T20 | fait |
+| T22 | Protéger `main` : PR obligatoire, une relecture, CI verte | P1 | 10 min | T21 | bloqué : GitHub l'exige en Pro ou sur un dépôt public |
 | T23 | Inviter Nohan, Mahmoud et Dimitri ; une issue par tâche de ce backlog, assignée à son propriétaire | P1 | 20 min | T21 | à faire |
-| T24 | Horodatage externe des sceaux (tags poussés, ou OpenTimestamps) | P1 | 15 min | T21 | à faire |
+| T24 | Horodatage externe des sceaux (tags poussés, ou OpenTimestamps) | P1 | 15 min | T21 | fait en partie : tags sur GitHub depuis le 09/12 vers 13 h ; cela date les sceaux futurs avant leurs calculs, pas ceux d'avant ce premier push |
 | T14 | Licence et visibilité du dépôt | P1 | 10 min | T21 | à faire |
 | T27 | Interface commune des scores de couverture (rang isotrope, rang de Mahalanobis), sans toucher aux fichiers gelés | P2 | 30 min | — | à faire |
 | T28 | Téléchargement MPC sûr (ne jamais mettre en cache une réponse vide), dans un module neuf, `corps_neuf.py` étant gelé | P2 | 20 min | — | à faire |
@@ -155,7 +155,7 @@ Priorités : P1 avant l'oral, P2 avant le 16/12, P3 si le temps le permet.
 
 | Id | Tâche | Prio | Estimation | Dépend de | Statut |
 | --- | --- | --- | --- | --- | --- |
-| T40 | Verdict d'O1-bis par `pipeline/24_verdicts.py`, scellé et tagué | P1 | 20 min | calcul en cours | en cours |
+| T40 | Verdict d'O1-bis par `pipeline/24_verdicts.py`, scellé et tagué | P1 | 20 min | — | fait : réfuté aux deux strates, 95 % tenu à 24 h (tag `verdict-O1bis`) |
 | T41 | Banc synthétique représentatif : distances réelles, b mesuré (0,30″), valeurs aberrantes | P2 | 1 h | T32 | à faire |
 | T42 | Rejouer O3, O1 et O1-bis avec le nouveau rang | P2 | 1 h de calcul | T31, T34 | à faire |
 | T43 | σ robuste (erreurs groupées) intégré au pipeline Yarkovsky, plus seulement dans l'audit | P2 | 30 min | — | à faire |
@@ -190,7 +190,7 @@ Priorités : P1 avant l'oral, P2 avant le 16/12, P3 si le temps le permet.
 | Question du jury sur les statuts corrigés | forte | moyen | Nohan | T48 : présenter l'audit comme une force (on l'a demandé, on a corrigé) |
 | Chiffre faux dans le deck | faible | fort | Nohan | T08, contrôle ligne à ligne |
 | Antériorité des sceaux contestée | moyenne | fort | Hugo | T24, horodatage externe |
-| Traces IA dans l'historique (règle Ynov) | moyenne | fort | Hugo | T20 avant tout push |
+| Traces IA dans l'historique (règle Ynov) | faible | fort | Hugo | historique réécrit avant le premier push (T20), identité de cours |
 | Calcul trop long | moyenne | moyen | Hugo | lancer en arrière-plan ; une graine par cas pour rejouer par morceaux |
 | Conflits git à quatre | faible | faible | Hugo | une branche par tâche, PR petites, rebase avant fusion |
 | Oral trop long | moyenne | moyen | Nohan | T13, répétition chronométrée |
