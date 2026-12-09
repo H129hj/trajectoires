@@ -1,0 +1,59 @@
+{
+ "date_utc": "2026-12-09T17:27:08+00:00",
+ "objet": "Verdict de la réplication préenregistrée de M25 : orbite ajustée sur nos positions ZTF contre la même chaîne nourrie des positions MPC",
+ "preregistrement": "registry/prereg_orbite_pixels_2026-12-09.json",
+ "regle_de_lecture": "pipeline/43_replication_orbite_pixels.py, scellé par le préenregistrement (empreintes vérifiées au lancement)",
+ "sha256_resultats": "022a7c28f320983657e45bf92cd113b7ec79449224f092b2e5ec77630b02c727",
+ "sha256_objets": {
+  "results/orbite_pixels/9213.json": "b7c4a31e1b997839d6c1def64a85f7bb5c81e42decbdd61e32c9bf894cde0928",
+  "results/orbite_pixels/9569.json": "6b0d795760529c2430d5da54814b38c52742ed9745cc9a3527e56e72080fbeb8"
+ },
+ "tires": [
+  "1999 NN11",
+  "1995 UX5",
+  "1989 KF",
+  "2001 OV60",
+  "Quintenmatsijs",
+  "Davidvito",
+  "Sveta",
+  "Boyan",
+  "Vaasa",
+  "Starr"
+ ],
+ "exclusions": {
+  "panne_reseau": {
+   "1989 KF": "HTTP 503",
+   "2001 OV60": "SSL, fin de flux inattendue",
+   "Boyan": "SSL, fin de flux inattendue",
+   "Vaasa": "délai de lecture dépassé",
+   "Starr": "hôte injoignable"
+  },
+  "echec_de_methode": {
+   "1999 NN11": "valeurs infinies ou NaN dans l'ajustement",
+   "Sveta": "valeurs infinies ou NaN dans l'ajustement",
+   "Davidvito": "aucune racine de Gauss ne converge"
+  },
+  "trop_peu_de_positions": {
+   "1995 UX5": "4 positions à nous (6 exigées), 35 au MPC"
+  }
+ },
+ "retenu": {
+  "Quintenmatsijs": {
+   "V": 17.8,
+   "positions_nous": 6,
+   "positions_mpc": 26,
+   "stations_mpc": 6,
+   "poses_predites": 31,
+   "horizon_max_j": 70.88,
+   "erreur_prediction_mediane_nous": 117.14,
+   "erreur_prediction_mediane_mpc": 230.32,
+   "erreur_mesure_mediane_nous": 0.0483
+  }
+ },
+ "H1": "NON CONCLUANTE : 1 objet retenu sur 10, il en fallait 6 (sur cet objet, nos positions prédisent 2 fois mieux : 117″ contre 230″)",
+ "H2": "TENUE, sur un seul objet : erreur médiane de nos mesures 0,048″ ≤ 0,08″",
+ "verdict": "la réplication ne tranche pas. Sur les 2 objets suivis jusqu'au bout (Cindygraber hors tirage, Quintenmatsijs), nos positions prédisent mieux que celles du MPC, mais 2 objets ne font pas une preuve",
+ "defaut_de_protocole": "5 exclusions sur 10 sont des pannes réseau passagères (IRSA ou Horizons), qui ne disent rien de la méthode. La règle d'exclusion « le suivi échoue » ne distinguait pas panne réseau et échec de méthode, et ne prévoyait aucune nouvelle tentative. C'est le second défaut de protocole trouvé par un test lui-même, après la nuit nuageuse de T12",
+ "resultat_en_soi": "3 échecs de méthode sur 9 objets tentés jusqu'au calcul (2 ajustements numériquement instables, 1 Gauss sans racine) : sur une fenêtre de 7 jours et 6 à 8 positions, la chaîne n'est pas robuste",
+ "suite": "additif préenregistré, poussé avant tout nouveau calcul : nouvelle tentative pour les 5 seules pannes réseau, même tirage, mêmes scripts scellés ; le présent verdict ne change pas"
+}

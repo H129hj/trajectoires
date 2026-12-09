@@ -59,9 +59,11 @@ absolu médian en dex entre l'erreur prédite et l'erreur vraie (plus bas = mieu
    (erreur ∝ bruit × horizon^p / durée^q). Une loi à forme physique extrapole, un modèle à forme libre interpole.
 3. **La réajuster sur ces données la dégrade** (0,533 contre 0,379 en extrapolation). Les coefficients scellés,
    appris sur d'autres objets, valent mieux que ceux réappris sur des arcs courts seulement.
-4. **L'écart croisée → temps mesure la fuite.** Le modèle nul ne peut pas fuir, et il varie de 1,194 à 1,251 :
-   c'est la dérive pure du temps. Le gradient boosting varie de 0,355 à 0,441, soit **+0,086 dex de fuite**. La v2
-   figée varie de 0,439 à 0,436, une fuite nulle par construction.
+4. **L'écart croisée → temps mesure la fuite.** La référence est la loi v2 figée : elle n'a rien appris de ces
+   données et ne peut donc pas fuir. Elle passe de 0,439 à 0,436, ce qui montre que les cellules jugées dans le temps
+   ne sont pas plus dures. Le gradient boosting passe de 0,355 à 0,441 : **+0,086 dex**, perdus parce qu'il avait
+   appris les objets. Le modèle nul (+0,057) n'est pas une bonne référence : il est réajusté sur un sous-ensemble où
+   le mélange d'horizons diffère.
 5. **Notre vraie réplication (T11) s'est faite à rebours.** La loi v2 avait été apprise sur des objets de
    septembre à novembre 2025, et répliquée sur des objets de juin à août. Le schéma « à rebours » la reproduit :
    0,464 contre 0,439, une petite dégradation, cohérente avec le verdict « réfutée de peu » (65,4 % des cellules

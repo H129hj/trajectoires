@@ -1,0 +1,128 @@
+{
+ "tires": [
+  [
+   "35991",
+   "1999 NN11",
+   18.0
+  ],
+  [
+   "9213",
+   "1995 UX5",
+   17.4
+  ],
+  [
+   "17430",
+   "1989 KF",
+   16.8
+  ],
+  [
+   "88333",
+   "2001 OV60",
+   18.0
+  ],
+  [
+   "9569",
+   "Quintenmatsijs",
+   17.8
+  ],
+  [
+   "20345",
+   "Davidvito",
+   17.6
+  ],
+  [
+   "4118",
+   "Sveta",
+   16.5
+  ],
+  [
+   "3681",
+   "Boyan",
+   16.9
+  ],
+  [
+   "1507",
+   "Vaasa",
+   17.5
+  ],
+  [
+   "4150",
+   "Starr",
+   16.7
+  ]
+ ],
+ "objets": [
+  {
+   "num": "35991",
+   "nom": "1999 NN11",
+   "exclu": "échec du suivi : Array must not contain infs or NaNs"
+  },
+  {
+   "num": "9213",
+   "nom": "1995 UX5",
+   "exclu": "4 positions à nous, 35 au MPC, 9 poses à prédire"
+  },
+  {
+   "num": "17430",
+   "nom": "1989 KF",
+   "exclu": "échec du suivi : HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "num": "88333",
+   "nom": "2001 OV60",
+   "exclu": "échec du suivi : <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  },
+  {
+   "num": "9569",
+   "nom": "Quintenmatsijs",
+   "V": 17.8,
+   "n_nous": 6,
+   "n_mpc": 26,
+   "stations_mpc": 6,
+   "poses_predites": 31,
+   "horizon_max_j": 70.88,
+   "err_pred_nous": 117.1379,
+   "err_pred_mpc": 230.3186,
+   "err_mesure_nous": 0.0483,
+   "mesures": 37
+  },
+  {
+   "num": "20345",
+   "nom": "Davidvito",
+   "exclu": "échec du suivi : aucune racine de Gauss ne converge"
+  },
+  {
+   "num": "4118",
+   "nom": "Sveta",
+   "exclu": "échec du suivi : Array must not contain infs or NaNs"
+  },
+  {
+   "num": "3681",
+   "nom": "Boyan",
+   "exclu": "échec du suivi : <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  },
+  {
+   "num": "1507",
+   "nom": "Vaasa",
+   "exclu": "échec du suivi : The read operation timed out"
+  },
+  {
+   "num": "4150",
+   "nom": "Starr",
+   "exclu": "échec du suivi : <urlopen error [Errno 65] No route to host>"
+  }
+ ],
+ "objets_retenus": 1,
+ "wilcoxon_p_unilateral": NaN,
+ "rapport_median_nous_sur_mpc": 0.5085907086965621,
+ "ic95_log10_rapport": [
+  -0.29363157809399293,
+  -0.29363157809399293
+ ],
+ "part_objets_nous_meilleurs": 1.0,
+ "err_mesure_mediane_nous": 0.0483,
+ "hypotheses": {
+  "H1": "non concluante (trop peu d'objets)",
+  "H2": "tenue"
+ }
+}

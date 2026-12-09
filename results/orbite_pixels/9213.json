@@ -1,0 +1,459 @@
+{
+ "config": {
+  "source": "pipeline/42_orbite_depuis_pixels.py (exploratoire, non scellé)",
+  "objet": "9213",
+  "nom": "Cindygraber",
+  "jd_debut": 2461005.5,
+  "jd_fin": 2461080.5,
+  "duree_ajustement_j": 7.0,
+  "decoupe_arcsec": 900,
+  "rayon_gaia_deg": 0.17,
+  "g_max_gaia": 19.0,
+  "seuil_detection": 4.5,
+  "rayon_appariement_arcsec": 4.0,
+  "seeing_max": 3.0,
+  "marge_profondeur_mag": 1.0,
+  "degres_calibration": [
+   1,
+   2
+  ],
+  "plis": 5,
+  "graine": 2026,
+  "base_mpc": true
+ },
+ "V": 17.4,
+ "poses_trouvees": 38,
+ "poses_retenues": 37,
+ "mesures": [
+  {
+   "pose": "20251126402616",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251126453935",
+   "filtre": "zr",
+   "jd": 2461005.9542252547,
+   "trouve": true,
+   "ra": 116.2516044398573,
+   "dec": 25.121128691177493,
+   "err_horizons": 0.0691,
+   "ambigu": false,
+   "snr": 162.3,
+   "degre": 2,
+   "sigma_calibration": 0.0437,
+   "etoiles": 176,
+   "verite": [
+    116.251597195,
+    25.121110661
+   ]
+  },
+  {
+   "pose": "20251128348032",
+   "filtre": "zr",
+   "jd": 2461007.848221707,
+   "trouve": true,
+   "ra": 116.20627504495997,
+   "dec": 25.081394006374946,
+   "err_horizons": 0.1797,
+   "ambigu": false,
+   "snr": 98.0,
+   "degre": 2,
+   "sigma_calibration": 0.1184,
+   "etoiles": 214,
+   "verite": [
+    116.206302563,
+    25.081350755
+   ]
+  },
+  {
+   "pose": "20251128407940",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251130416632",
+   "filtre": "zr",
+   "jd": 2461009.916832066,
+   "trouve": true,
+   "ra": 116.11677536562634,
+   "dec": 25.041052900989367,
+   "err_horizons": 0.0856,
+   "ambigu": false,
+   "snr": 175.5,
+   "degre": 1,
+   "sigma_calibration": 0.0741,
+   "etoiles": 242,
+   "verite": [
+    116.116758127,
+    25.041034967
+   ]
+  },
+  {
+   "pose": "20251130480093",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251202318808",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251202390556",
+   "filtre": "zr",
+   "jd": 2461011.890749473,
+   "trouve": true,
+   "ra": 115.99471175658978,
+   "dec": 25.004987217353246,
+   "err_horizons": 0.0216,
+   "ambigu": false,
+   "snr": 122.5,
+   "degre": 2,
+   "sigma_calibration": 0.0368,
+   "etoiles": 237,
+   "verite": [
+    115.994717718,
+    25.004984599
+   ]
+  },
+  {
+   "pose": "20251211382257",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251211461597",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251213398009",
+   "filtre": "zg",
+   "jd": 2461022.8981998265,
+   "trouve": true,
+   "ra": 114.65225087156901,
+   "dec": 24.8388132280718,
+   "err_horizons": 0.0828,
+   "ambigu": false,
+   "snr": 93.3,
+   "degre": 2,
+   "sigma_calibration": 0.0723,
+   "etoiles": 247,
+   "verite": [
+    114.652270301,
+    24.838798469
+   ]
+  },
+  {
+   "pose": "20251213456713",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251216359398",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251216398229",
+   "filtre": "zg",
+   "jd": 2461025.898540058,
+   "trouve": true,
+   "ra": 114.10063017407217,
+   "dec": 24.799135854887307,
+   "err_horizons": 0.0127,
+   "ambigu": false,
+   "snr": 96.2,
+   "degre": 2,
+   "sigma_calibration": 0.091,
+   "etoiles": 293,
+   "verite": [
+    114.100627174,
+    24.799138113
+   ]
+  },
+  {
+   "pose": "20251220287326",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251222374398",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251222378414",
+   "filtre": "zr",
+   "jd": 2461031.878619884,
+   "trouve": true,
+   "ra": 112.79421760288918,
+   "dec": 24.717783299615355,
+   "err_horizons": 0.0589,
+   "ambigu": false,
+   "snr": 242.3,
+   "degre": 2,
+   "sigma_calibration": 0.0519,
+   "etoiles": 265,
+   "verite": [
+    112.794223906,
+    24.717767978
+   ]
+  },
+  {
+   "pose": "20251229370035",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251229377894",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260117338449",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260119283646",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260119317824",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260121237500",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260121291690",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260126216458",
+   "filtre": "zr",
+   "jd": 2461066.716741939,
+   "trouve": true,
+   "ra": 103.41191551234516,
+   "dec": 23.729221782514426,
+   "err_horizons": 0.1831,
+   "ambigu": false,
+   "snr": 36.8,
+   "degre": 2,
+   "sigma_calibration": 0.0458,
+   "etoiles": 649,
+   "verite": [
+    103.411885637,
+    23.729178907
+   ]
+  },
+  {
+   "pose": "20260129403056",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260201234502",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260201365532",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260201366481",
+   "filtre": "zg",
+   "jd": 2461072.86666831,
+   "trouve": true,
+   "ra": 102.22718801483803,
+   "dec": 23.452696155435703,
+   "err_horizons": 0.0825,
+   "ambigu": false,
+   "snr": 11.5,
+   "degre": 2,
+   "sigma_calibration": 0.0915,
+   "etoiles": 550,
+   "verite": [
+    102.227196097,
+    23.452674485
+   ]
+  },
+  {
+   "pose": "20260203163137",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260203275579",
+   "filtre": "zr",
+   "jd": 2461074.7757685417,
+   "trouve": true,
+   "ra": 101.92395286917447,
+   "dec": 23.363947588880222,
+   "err_horizons": 0.0434,
+   "ambigu": false,
+   "snr": 98.0,
+   "degre": 1,
+   "sigma_calibration": 0.0601,
+   "etoiles": 651,
+   "verite": [
+    101.923964373,
+    23.363953387
+   ]
+  },
+  {
+   "pose": "20260205143900",
+   "filtre": "zr",
+   "jd": 2461076.6440883335,
+   "trouve": true,
+   "ra": 101.65829633638833,
+   "dec": 23.275959469774044,
+   "err_horizons": 0.0405,
+   "ambigu": false,
+   "snr": 76.5,
+   "degre": 2,
+   "sigma_calibration": 0.037,
+   "etoiles": 379,
+   "verite": [
+    101.658308318,
+    23.275961825
+   ]
+  },
+  {
+   "pose": "20260205189942",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260208159757",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20260208160729",
+   "filtre": "zr",
+   "jd": 2461079.6609348897,
+   "trouve": true,
+   "ra": 101.2926503383336,
+   "dec": 23.13264539912323,
+   "err_horizons": 0.0967,
+   "ambigu": false,
+   "snr": 125.8,
+   "degre": 1,
+   "sigma_calibration": 0.0693,
+   "etoiles": 778,
+   "verite": [
+    101.292632646,
+    23.132666784
+   ]
+  },
+  {
+   "pose": "20260208211644",
+   "filtre": "zg",
+   "jd": 2461079.711835301,
+   "trouve": true,
+   "ra": 101.28666510959944,
+   "dec": 23.13026884560439,
+   "err_horizons": 0.0383,
+   "ambigu": false,
+   "snr": 74.2,
+   "degre": 2,
+   "sigma_calibration": 0.0294,
+   "etoiles": 776,
+   "verite": [
+    101.286667381,
+    23.130279264
+   ]
+  },
+  {
+   "pose": "20260208212593",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  }
+ ],
+ "ajustement": {
+  "source": "nos pixels",
+  "n": 4,
+  "arc_j": 5.937,
+  "rms_arcsec": 0.0344
+ },
+ "prediction": [
+  {
+   "jours": 16.94,
+   "err_horizons": 6.0676,
+   "err_nos_mesures": 6.0285
+  },
+  {
+   "jours": 19.94,
+   "err_horizons": 10.9966,
+   "err_nos_mesures": 11.0035
+  },
+  {
+   "jours": 25.92,
+   "err_horizons": 27.6484,
+   "err_nos_mesures": 27.6404
+  },
+  {
+   "jours": 60.76,
+   "err_horizons": 334.4646,
+   "err_nos_mesures": 334.5891
+  },
+  {
+   "jours": 66.91,
+   "err_horizons": 403.5436,
+   "err_nos_mesures": 403.5323
+  },
+  {
+   "jours": 68.82,
+   "err_horizons": 423.7641,
+   "err_nos_mesures": 423.7228
+  },
+  {
+   "jours": 70.69,
+   "err_horizons": 442.7918,
+   "err_nos_mesures": 442.7513
+  },
+  {
+   "jours": 73.71,
+   "err_horizons": 471.785,
+   "err_nos_mesures": 471.8265
+  },
+  {
+   "jours": 73.76,
+   "err_horizons": 472.2687,
+   "err_nos_mesures": 472.2537
+  }
+ ],
+ "base_mpc": {
+  "n": 35,
+  "stations": [
+   "327",
+   "F51",
+   "F52",
+   "O18",
+   "R17",
+   "T05"
+  ],
+  "rms_arcsec": 0.167,
+  "err_horizons": [
+   11.3543,
+   19.3901,
+   45.0488,
+   465.0151,
+   554.4368,
+   580.2873,
+   604.4611,
+   640.9907,
+   641.5991
+  ]
+ }
+}

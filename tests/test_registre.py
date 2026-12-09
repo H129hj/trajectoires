@@ -37,6 +37,7 @@ SCEAUX = {
     "verdict_replication_loi_2026-12-09.json": "b372c8fa1dacb519402cb38caf7c151572ad5ac399c032c7cc850bc644f6decb",
     "verdict_test_images_2026-12-09.json": "ec091c17d668aead61674443f3166d60b8d232736dc6d7f69ddc50ce3d195ad6",
     "prereg_orbite_pixels_2026-12-09.json": "1a5c4afca898e2ad89a8ea117b45b2ccb8a13041b49d9ce3025adfbb3f845009",
+    "verdict_orbite_pixels_2026-12-09.json": "d1e33e2fec8de40056be6e3871d3d1a64cc03e465755fb1be21f2570ef332ce0",
     "prereg_test_images_2026-12-09.json": "5f07081c65ecf0d117338cd6fa1ec694a035ab9726f859cf52c9d2835e605b91",
 }
 

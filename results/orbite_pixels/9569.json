@@ -1,0 +1,978 @@
+{
+ "config": {
+  "source": "pipeline/42_orbite_depuis_pixels.py (exploratoire, non scellé)",
+  "objet": "9569",
+  "nom": "Cindygraber",
+  "jd_debut": 2461005.5,
+  "jd_fin": 2461080.5,
+  "duree_ajustement_j": 7.0,
+  "decoupe_arcsec": 900,
+  "rayon_gaia_deg": 0.17,
+  "g_max_gaia": 19.0,
+  "seuil_detection": 4.5,
+  "rayon_appariement_arcsec": 4.0,
+  "seeing_max": 3.0,
+  "marge_profondeur_mag": 1.0,
+  "degres_calibration": [
+   1,
+   2
+  ],
+  "plis": 5,
+  "graine": 2026,
+  "base_mpc": true
+ },
+ "V": 17.8,
+ "poses_trouvees": 53,
+ "poses_retenues": 52,
+ "mesures": [
+  {
+   "pose": "20251126414132",
+   "jd": 2461005.9143209723,
+   "trouve": false
+  },
+  {
+   "pose": "20251126430440",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251127422535",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251127466007",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251129421215",
+   "filtre": "zg",
+   "jd": 2461008.921408229,
+   "trouve": true,
+   "ra": 134.09422173836884,
+   "dec": 15.422190307435242,
+   "err_horizons": 0.0903,
+   "ambigu": false,
+   "snr": 30.8,
+   "degre": 2,
+   "sigma_calibration": 0.0441,
+   "etoiles": 139,
+   "verite": [
+    134.094216267,
+    15.422165777
+   ]
+  },
+  {
+   "pose": "20251129478507",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251130419583",
+   "filtre": "zr",
+   "jd": 2461009.9198021297,
+   "trouve": true,
+   "ra": 134.14976833349257,
+   "dec": 15.428059823522304,
+   "err_horizons": 0.0217,
+   "ambigu": false,
+   "snr": 52.4,
+   "degre": 2,
+   "sigma_calibration": 0.0387,
+   "etoiles": 93,
+   "verite": [
+    134.149762106,
+    15.428059207
+   ]
+  },
+  {
+   "pose": "20251130479595",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251201458079",
+   "filtre": "zg",
+   "jd": 2461010.958265995,
+   "trouve": true,
+   "ra": 134.19953054645666,
+   "dec": 15.436722830065627,
+   "err_horizons": 0.0274,
+   "ambigu": false,
+   "snr": 40.4,
+   "degre": 2,
+   "sigma_calibration": 0.0371,
+   "etoiles": 128,
+   "verite": [
+    134.199529439,
+    15.436730353
+   ]
+  },
+  {
+   "pose": "20251202420069",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251204470255",
+   "filtre": "zr",
+   "jd": 2461013.9704416143,
+   "trouve": true,
+   "ra": 134.29943587404483,
+   "dec": 15.47653163778466,
+   "err_horizons": 0.1787,
+   "ambigu": false,
+   "snr": 16.7,
+   "degre": 2,
+   "sigma_calibration": 0.0736,
+   "etoiles": 133,
+   "verite": [
+    134.299384453,
+    15.476534702
+   ]
+  },
+  {
+   "pose": "20251205372697",
+   "trouve": false,
+   "erreur": "HTTP Error 503: Service Temporarily Unavailable"
+  },
+  {
+   "pose": "20251206382338",
+   "filtre": "zr",
+   "jd": 2461015.8825296583,
+   "trouve": true,
+   "ra": 134.32812248478095,
+   "dec": 15.51331916805618,
+   "err_horizons": 0.0561,
+   "ambigu": false,
+   "snr": 26.2,
+   "degre": 2,
+   "sigma_calibration": 0.038,
+   "etoiles": 109,
+   "verite": [
+    134.328111176,
+    15.513308032
+   ]
+  },
+  {
+   "pose": "20251206395625",
+   "filtre": "zr",
+   "jd": 2461015.895812436,
+   "trouve": true,
+   "ra": 134.32812814053645,
+   "dec": 15.513595929204229,
+   "err_horizons": 0.0531,
+   "ambigu": false,
+   "snr": 28.2,
+   "degre": 2,
+   "sigma_calibration": 0.0315,
+   "etoiles": 130,
+   "verite": [
+    134.328129227,
+    15.513610655
+   ]
+  },
+  {
+   "pose": "20251206422789",
+   "filtre": "zg",
+   "jd": 2461015.9229776156,
+   "trouve": true,
+   "ra": 134.32818098033246,
+   "dec": 15.514201463370897,
+   "err_horizons": 0.1424,
+   "ambigu": false,
+   "snr": 13.9,
+   "degre": 1,
+   "sigma_calibration": 0.0459,
+   "etoiles": 121,
+   "verite": [
+    134.328148194,
+    15.514225286
+   ]
+  },
+  {
+   "pose": "20251211437639",
+   "filtre": "zg",
+   "jd": 2461020.937835017,
+   "trouve": true,
+   "ra": 134.2670926997926,
+   "dec": 15.655189645338812,
+   "err_horizons": 0.0594,
+   "ambigu": false,
+   "snr": 34.3,
+   "degre": 1,
+   "sigma_calibration": 0.0383,
+   "etoiles": 133,
+   "verite": [
+    134.267109726,
+    15.655191511
+   ]
+  },
+  {
+   "pose": "20251211479479",
+   "filtre": "zr",
+   "jd": 2461020.9796724822,
+   "trouve": true,
+   "ra": 134.26547286114842,
+   "dec": 15.656655338103901,
+   "err_horizons": 0.0525,
+   "ambigu": false,
+   "snr": 55.1,
+   "degre": 2,
+   "sigma_calibration": 0.038,
+   "etoiles": 137,
+   "verite": [
+    134.265461188,
+    15.656646061
+   ]
+  },
+  {
+   "pose": "20251211480949",
+   "filtre": "zr",
+   "jd": 2461020.9811399537,
+   "trouve": true,
+   "ra": 134.26540554033568,
+   "dec": 15.656702040873263,
+   "err_horizons": 0.0209,
+   "ambigu": false,
+   "snr": 63.4,
+   "degre": 2,
+   "sigma_calibration": 0.0367,
+   "etoiles": 77,
+   "verite": [
+    134.265403028,
+    15.656696765
+   ]
+  },
+  {
+   "pose": "20251213400394",
+   "filtre": "zg",
+   "jd": 2461022.900580989,
+   "trouve": true,
+   "ra": 134.19025676332433,
+   "dec": 15.727870382977132,
+   "err_horizons": 0.0914,
+   "ambigu": false,
+   "snr": 46.1,
+   "degre": 2,
+   "sigma_calibration": 0.0378,
+   "etoiles": 144,
+   "verite": [
+    134.190250251,
+    15.727894998
+   ]
+  },
+  {
+   "pose": "20251213482315",
+   "filtre": "zr",
+   "jd": 2461022.9825022914,
+   "trouve": true,
+   "ra": 134.18577189007152,
+   "dec": 15.7311685372019,
+   "err_horizons": 0.0601,
+   "ambigu": false,
+   "snr": 75.6,
+   "degre": 2,
+   "sigma_calibration": 0.0491,
+   "etoiles": 142,
+   "verite": [
+    134.18575546,
+    15.731173871
+   ]
+  },
+  {
+   "pose": "20251216399317",
+   "filtre": "zg",
+   "jd": 2461025.8995106304,
+   "trouve": true,
+   "ra": 134.01409035849076,
+   "dec": 15.858191731329972,
+   "err_horizons": 0.0271,
+   "ambigu": false,
+   "snr": 43.2,
+   "degre": 1,
+   "sigma_calibration": 0.0371,
+   "etoiles": 115,
+   "verite": [
+    134.014086796,
+    15.858185027
+   ]
+  },
+  {
+   "pose": "20251216443785",
+   "filtre": "zr",
+   "jd": 2461025.9439804917,
+   "trouve": true,
+   "ra": 134.01061399089622,
+   "dec": 15.860320498268592,
+   "err_horizons": 0.0414,
+   "ambigu": false,
+   "snr": 71.1,
+   "degre": 2,
+   "sigma_calibration": 0.0247,
+   "etoiles": 114,
+   "verite": [
+    134.010605673,
+    15.860312255
+   ]
+  },
+  {
+   "pose": "20251218379468",
+   "jd": 2461027.8796946527,
+   "trouve": false
+  },
+  {
+   "pose": "20251218436065",
+   "jd": 2461027.9362503644,
+   "trouve": false
+  },
+  {
+   "pose": "20251220420972",
+   "filtre": "zr",
+   "jd": 2461029.9211617075,
+   "trouve": true,
+   "ra": 133.66751464389046,
+   "dec": 16.06882478878897,
+   "err_horizons": 0.0927,
+   "ambigu": false,
+   "snr": 103.4,
+   "degre": 2,
+   "sigma_calibration": 0.0767,
+   "etoiles": 69,
+   "verite": [
+    133.667528245,
+    16.068846965
+   ]
+  },
+  {
+   "pose": "20251220445370",
+   "filtre": "zg",
+   "jd": 2461029.9455652954,
+   "trouve": true,
+   "ra": 133.66485197783982,
+   "dec": 16.070242756862186,
+   "err_horizons": 0.0378,
+   "ambigu": false,
+   "snr": 72.9,
+   "degre": 1,
+   "sigma_calibration": 0.0381,
+   "etoiles": 69,
+   "verite": [
+    133.664850424,
+    16.070253151
+   ]
+  },
+  {
+   "pose": "20251222337766",
+   "filtre": "zg",
+   "jd": 2461031.837956597,
+   "trouve": true,
+   "ra": 133.45929768574308,
+   "dec": 16.183289258823336,
+   "err_horizons": 0.0455,
+   "ambigu": false,
+   "snr": 66.0,
+   "degre": 1,
+   "sigma_calibration": 0.0488,
+   "etoiles": 110,
+   "verite": [
+    133.459304275,
+    16.183278303
+   ]
+  },
+  {
+   "pose": "20251222424595",
+   "filtre": "zr",
+   "jd": 2461031.924791707,
+   "trouve": true,
+   "ra": 133.44853741951806,
+   "dec": 16.18876403268319,
+   "err_horizons": 0.0759,
+   "ambigu": false,
+   "snr": 114.1,
+   "degre": 1,
+   "sigma_calibration": 0.0568,
+   "etoiles": 109,
+   "verite": [
+    133.448543561,
+    16.188743784
+   ]
+  },
+  {
+   "pose": "20251229444514",
+   "filtre": "zr",
+   "jd": 2461038.944709589,
+   "trouve": true,
+   "ra": 132.44919907268923,
+   "dec": 16.681525231094902,
+   "err_horizons": 0.0354,
+   "ambigu": false,
+   "snr": 76.3,
+   "degre": 2,
+   "sigma_calibration": 0.0296,
+   "etoiles": 123,
+   "verite": [
+    132.449193208,
+    16.681517146
+   ]
+  },
+  {
+   "pose": "20260114286539",
+   "jd": 2461054.786734716,
+   "trouve": false
+  },
+  {
+   "pose": "20260114343889",
+   "jd": 2461054.8440750693,
+   "trouve": false
+  },
+  {
+   "pose": "20260116296354",
+   "filtre": "zr",
+   "jd": 2461056.796542384,
+   "trouve": true,
+   "ra": 128.59065622957974,
+   "dec": 18.30457078920617,
+   "err_horizons": 0.0357,
+   "ambigu": false,
+   "snr": 153.9,
+   "degre": 2,
+   "sigma_calibration": 0.0368,
+   "etoiles": 173,
+   "verite": [
+    128.590647381,
+    18.304576049
+   ]
+  },
+  {
+   "pose": "20260116322488",
+   "filtre": "zg",
+   "jd": 2461056.82292555,
+   "trouve": true,
+   "ra": 128.58376335491243,
+   "dec": 18.307225105271687,
+   "err_horizons": 0.0588,
+   "ambigu": false,
+   "snr": 81.5,
+   "degre": 2,
+   "sigma_calibration": 0.0448,
+   "etoiles": 174,
+   "verite": [
+    128.583750758,
+    18.307213965
+   ]
+  },
+  {
+   "pose": "20260118316771",
+   "filtre": "zr",
+   "jd": 2461058.8169712266,
+   "trouve": true,
+   "ra": 128.07444996369006,
+   "dec": 18.505412849427646,
+   "err_horizons": 0.0778,
+   "ambigu": false,
+   "snr": 97.5,
+   "degre": 2,
+   "sigma_calibration": 0.0625,
+   "etoiles": 83,
+   "verite": [
+    128.074468404,
+    18.505425568
+   ]
+  },
+  {
+   "pose": "20260118364826",
+   "filtre": "zg",
+   "jd": 2461058.865021707,
+   "trouve": true,
+   "ra": 128.06168530044127,
+   "dec": 18.510213043896577,
+   "err_horizons": 0.0216,
+   "ambigu": false,
+   "snr": 80.4,
+   "degre": 1,
+   "sigma_calibration": 0.0353,
+   "etoiles": 80,
+   "verite": [
+    128.061682474,
+    18.510218423
+   ]
+  },
+  {
+   "pose": "20260120294803",
+   "filtre": "zr",
+   "jd": 2461060.7950059664,
+   "trouve": true,
+   "ra": 127.56243389095881,
+   "dec": 18.70231534508021,
+   "err_horizons": 0.0466,
+   "ambigu": false,
+   "snr": 191.9,
+   "degre": 2,
+   "sigma_calibration": 0.0919,
+   "etoiles": 149,
+   "verite": [
+    127.562443344,
+    18.702306002
+   ]
+  },
+  {
+   "pose": "20260120315104",
+   "filtre": "zr",
+   "jd": 2461060.8153298087,
+   "trouve": true,
+   "ra": 127.55698591637687,
+   "dec": 18.70434897125563,
+   "err_horizons": 0.0297,
+   "ambigu": false,
+   "snr": 134.7,
+   "degre": 2,
+   "sigma_calibration": 0.0311,
+   "etoiles": 153,
+   "verite": [
+    127.556983253,
+    18.704341119
+   ]
+  },
+  {
+   "pose": "20260120358692",
+   "filtre": "zg",
+   "jd": 2461060.858878918,
+   "trouve": true,
+   "ra": 127.5452663828589,
+   "dec": 18.70869349445262,
+   "err_horizons": 0.0546,
+   "ambigu": false,
+   "snr": 85.8,
+   "degre": 1,
+   "sigma_calibration": 0.0552,
+   "etoiles": 149,
+   "verite": [
+    127.545270488,
+    18.708678847
+   ]
+  },
+  {
+   "pose": "20260125334317",
+   "filtre": "zr",
+   "jd": 2461065.834607853,
+   "trouve": true,
+   "ra": 126.24415811097973,
+   "dec": 19.199292569499057,
+   "err_horizons": 0.0342,
+   "ambigu": false,
+   "snr": 163.5,
+   "degre": 2,
+   "sigma_calibration": 0.0317,
+   "etoiles": 165,
+   "verite": [
+    126.244151451,
+    19.199285455
+   ]
+  },
+  {
+   "pose": "20260125376482",
+   "filtre": "zg",
+   "jd": 2461065.876995978,
+   "trouve": true,
+   "ra": 126.23271368810448,
+   "dec": 19.203385106122347,
+   "err_horizons": 0.02,
+   "ambigu": false,
+   "snr": 91.4,
+   "degre": 2,
+   "sigma_calibration": 0.0626,
+   "etoiles": 164,
+   "verite": [
+    126.232713361,
+    19.203390659
+   ]
+  },
+  {
+   "pose": "20260128274248",
+   "filtre": "zg",
+   "jd": 2461068.774441233,
+   "trouve": true,
+   "ra": 125.48074244115043,
+   "dec": 19.48196726658431,
+   "err_horizons": 0.1049,
+   "ambigu": false,
+   "snr": 55.1,
+   "degre": 2,
+   "sigma_calibration": 0.0512,
+   "etoiles": 170,
+   "verite": [
+    125.480755068,
+    19.481993848
+   ]
+  },
+  {
+   "pose": "20260128354155",
+   "jd": 2461068.8543669153,
+   "trouve": false
+  },
+  {
+   "pose": "20260130251019",
+   "filtre": "zr",
+   "jd": 2461070.7512050522,
+   "trouve": true,
+   "ra": 124.9747285184547,
+   "dec": 19.66759751738435,
+   "err_horizons": 0.0483,
+   "ambigu": false,
+   "snr": 44.5,
+   "degre": 1,
+   "sigma_calibration": 0.0579,
+   "etoiles": 131,
+   "verite": [
+    124.974714403,
+    19.667599239
+   ]
+  },
+  {
+   "pose": "20260203281817",
+   "jd": 2461074.782007656,
+   "trouve": false
+  },
+  {
+   "pose": "20260203405035",
+   "jd": 2461074.9052255265,
+   "trouve": false
+  },
+  {
+   "pose": "20260205141944",
+   "filtre": "zr",
+   "jd": 2461076.6421405785,
+   "trouve": true,
+   "ra": 123.52777674220918,
+   "dec": 20.19286897457891,
+   "err_horizons": 0.0229,
+   "ambigu": false,
+   "snr": 69.4,
+   "degre": 2,
+   "sigma_calibration": 0.0447,
+   "etoiles": 168,
+   "verite": [
+    123.527777568,
+    20.192862667
+   ]
+  },
+  {
+   "pose": "20260205221574",
+   "filtre": "zg",
+   "jd": 2461076.721761655,
+   "trouve": true,
+   "ra": 123.50851938007892,
+   "dec": 20.199761560505056,
+   "err_horizons": 0.0824,
+   "ambigu": false,
+   "snr": 28.2,
+   "degre": 2,
+   "sigma_calibration": 0.0772,
+   "etoiles": 160,
+   "verite": [
+    123.508501367,
+    20.19977699
+   ]
+  },
+  {
+   "pose": "20260207278067",
+   "filtre": "zr",
+   "jd": 2461078.7782543055,
+   "trouve": true,
+   "ra": 123.03249619548897,
+   "dec": 20.37150936853343,
+   "err_horizons": 0.1028,
+   "ambigu": false,
+   "snr": 19.1,
+   "degre": 2,
+   "sigma_calibration": 0.0613,
+   "etoiles": 148,
+   "verite": [
+    123.032517194,
+    20.37148867
+   ]
+  },
+  {
+   "pose": "20260208240729",
+   "filtre": "zg",
+   "jd": 2461079.740924803,
+   "trouve": true,
+   "ra": 122.81662001299227,
+   "dec": 20.44955847754951,
+   "err_horizons": 0.0433,
+   "ambigu": false,
+   "snr": 57.8,
+   "degre": 2,
+   "sigma_calibration": 0.0499,
+   "etoiles": 168,
+   "verite": [
+    122.816608933,
+    20.449552392
+   ]
+  },
+  {
+   "pose": "20260208241678",
+   "filtre": "zg",
+   "jd": 2461079.7418654747,
+   "trouve": true,
+   "ra": 122.8164085495823,
+   "dec": 20.449622691959952,
+   "err_horizons": 0.0595,
+   "ambigu": false,
+   "snr": 59.2,
+   "degre": 2,
+   "sigma_calibration": 0.0463,
+   "etoiles": 170,
+   "verite": [
+    122.816392076,
+    20.449628599
+   ]
+  },
+  {
+   "pose": "20260208304190",
+   "filtre": "zr",
+   "jd": 2461079.8043783274,
+   "trouve": true,
+   "ra": 122.80198233070374,
+   "dec": 20.45466667951473,
+   "err_horizons": 0.0438,
+   "ambigu": false,
+   "snr": 97.7,
+   "degre": 2,
+   "sigma_calibration": 0.0303,
+   "etoiles": 172,
+   "verite": [
+    122.801976999,
+    20.454655594
+   ]
+  },
+  {
+   "pose": "20260208305139",
+   "filtre": "zr",
+   "jd": 2461079.80532555,
+   "trouve": true,
+   "ra": 122.80176899842789,
+   "dec": 20.454730748812196,
+   "err_horizons": 0.0347,
+   "ambigu": false,
+   "snr": 100.3,
+   "degre": 2,
+   "sigma_calibration": 0.0333,
+   "etoiles": 173,
+   "verite": [
+    122.801758736,
+    20.454731194
+   ]
+  }
+ ],
+ "ajustement": {
+  "source": "nos pixels",
+  "n": 6,
+  "arc_j": 6.974,
+  "rms_arcsec": 0.0396
+ },
+ "prediction": [
+  {
+   "jours": 7.0,
+   "err_horizons": 0.0329,
+   "err_nos_mesures": 0.1254
+  },
+  {
+   "jours": 12.02,
+   "err_horizons": 1.057,
+   "err_nos_mesures": 1.014
+  },
+  {
+   "jours": 12.06,
+   "err_horizons": 1.0743,
+   "err_nos_mesures": 1.0887
+  },
+  {
+   "jours": 12.06,
+   "err_horizons": 1.0749,
+   "err_nos_mesures": 1.071
+  },
+  {
+   "jours": 13.98,
+   "err_horizons": 1.9265,
+   "err_nos_mesures": 1.9958
+  },
+  {
+   "jours": 14.06,
+   "err_horizons": 1.9736,
+   "err_nos_mesures": 2.0316
+  },
+  {
+   "jours": 16.98,
+   "err_horizons": 3.9108,
+   "err_nos_mesures": 3.9085
+  },
+  {
+   "jours": 17.02,
+   "err_horizons": 3.9494,
+   "err_nos_mesures": 3.9583
+  },
+  {
+   "jours": 21.0,
+   "err_horizons": 8.0973,
+   "err_nos_mesures": 8.0973
+  },
+  {
+   "jours": 21.02,
+   "err_horizons": 8.1304,
+   "err_nos_mesures": 8.1539
+  },
+  {
+   "jours": 22.92,
+   "err_horizons": 10.8127,
+   "err_nos_mesures": 10.7735
+  },
+  {
+   "jours": 23.0,
+   "err_horizons": 10.9541,
+   "err_nos_mesures": 10.9
+  },
+  {
+   "jours": 30.02,
+   "err_horizons": 25.8348,
+   "err_nos_mesures": 25.8395
+  },
+  {
+   "jours": 47.88,
+   "err_horizons": 104.567,
+   "err_nos_mesures": 104.6024
+  },
+  {
+   "jours": 47.9,
+   "err_horizons": 104.7306,
+   "err_nos_mesures": 104.7538
+  },
+  {
+   "jours": 49.9,
+   "err_horizons": 117.1379,
+   "err_nos_mesures": 117.0985
+  },
+  {
+   "jours": 49.94,
+   "err_horizons": 117.4511,
+   "err_nos_mesures": 117.4677
+  },
+  {
+   "jours": 51.87,
+   "err_horizons": 130.0181,
+   "err_nos_mesures": 129.9752
+  },
+  {
+   "jours": 51.89,
+   "err_horizons": 130.1562,
+   "err_nos_mesures": 130.1533
+  },
+  {
+   "jours": 51.94,
+   "err_horizons": 130.4521,
+   "err_nos_mesures": 130.4184
+  },
+  {
+   "jours": 56.91,
+   "err_horizons": 164.9465,
+   "err_nos_mesures": 164.9575
+  },
+  {
+   "jours": 56.96,
+   "err_horizons": 165.2564,
+   "err_nos_mesures": 165.2651
+  },
+  {
+   "jours": 59.85,
+   "err_horizons": 186.2926,
+   "err_nos_mesures": 186.2892
+  },
+  {
+   "jours": 61.83,
+   "err_horizons": 200.8746,
+   "err_nos_mesures": 200.9213
+  },
+  {
+   "jours": 67.72,
+   "err_horizons": 244.4391,
+   "err_nos_mesures": 244.4282
+  },
+  {
+   "jours": 67.8,
+   "err_horizons": 245.0349,
+   "err_nos_mesures": 245.1119
+  },
+  {
+   "jours": 69.86,
+   "err_horizons": 259.9802,
+   "err_nos_mesures": 259.8872
+  },
+  {
+   "jours": 70.82,
+   "err_horizons": 266.8675,
+   "err_nos_mesures": 266.8944
+  },
+  {
+   "jours": 70.82,
+   "err_horizons": 266.8743,
+   "err_nos_mesures": 266.9339
+  },
+  {
+   "jours": 70.88,
+   "err_horizons": 267.3303,
+   "err_nos_mesures": 267.3326
+  },
+  {
+   "jours": 70.88,
+   "err_horizons": 267.3371,
+   "err_nos_mesures": 267.37
+  }
+ ],
+ "base_mpc": {
+  "n": 26,
+  "stations": [
+   "327",
+   "D29",
+   "F52",
+   "O18",
+   "T05",
+   "T08"
+  ],
+  "rms_arcsec": 0.2396,
+  "err_horizons": [
+   0.875,
+   2.5656,
+   2.5793,
+   2.5798,
+   3.2705,
+   3.2998,
+   4.6798,
+   4.7067,
+   8.6757,
+   8.7121,
+   12.0292,
+   12.2121,
+   35.7971,
+   201.1503,
+   201.5251,
+   230.3186,
+   231.0491,
+   260.7195,
+   261.0469,
+   261.7488,
+   345.462,
+   346.2254,
+   398.7504,
+   435.7557,
+   549.1184,
+   550.6928,
+   590.5619,
+   609.1102,
+   609.1287,
+   610.3554,
+   610.3739
+  ]
+ }
+}

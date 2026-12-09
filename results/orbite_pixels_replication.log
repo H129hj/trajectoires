@@ -1,0 +1,328 @@
+tirés : ['1999 NN11', '1995 UX5', '1989 KF', '2001 OV60', 'Quintenmatsijs', 'Davidvito', 'Sveta', 'Boyan', 'Vaasa', 'Starr']
+21 poses contenant l'objet, 21 assez profondes (V = 18.0 )
+20251216400312 zg None 
+20251216460255 zr None 
+20251218388738 zr 0.0592 
+38 poses contenant l'objet, 37 assez profondes (V = 17.4 )
+20251126402616 zg None HTTP Error 503: Service Temporarily Unavailable
+20251218434641 zg None 
+20251126453935 zr 0.0691 
+20251218435590 zg 0.1408 
+20251220421447 zr None HTTP Error 503: Service Temporarily Unavailable
+20251222337280 zg None HTTP Error 503: Service Temporarily Unavailable
+20251222425069 zr None HTTP Error 503: Service Temporarily Unavailable
+20260112421887 zr None HTTP Error 503: Service Temporarily Unavailable
+20251128348032 zr 0.1797 
+20251128407940 zg None HTTP Error 503: Service Temporarily Unavailable
+20260114361134 zr 0.05 
+20260114422072 zg None HTTP Error 503: Service Temporarily Unavailable
+20251130416632 zr 0.0856 
+20251130480093 zg None HTTP Error 503: Service Temporarily Unavailable
+20251202318808 zg None HTTP Error 503: Service Temporarily Unavailable
+20260116274317 zr 0.0949 
+20260116337280 zg None HTTP Error 503: Service Temporarily Unavailable
+20260118317257 zr None HTTP Error 503: Service Temporarily Unavailable
+20251202390556 zr 0.0216 
+20251211382257 zg None HTTP Error 503: Service Temporarily Unavailable
+20251211461597 zr None HTTP Error 503: Service Temporarily Unavailable
+20260118365775 zg 0.0256 
+20260125328646 zr None HTTP Error 503: Service Temporarily Unavailable
+20251213398009 zg 0.0828 
+20251213456713 zr None HTTP Error 503: Service Temporarily Unavailable
+20251216359398 zr None HTTP Error 503: Service Temporarily Unavailable
+20260130277373 zr 0.0302 
+20260130316146 zg None HTTP Error 503: Service Temporarily Unavailable
+20260203281238 zr None HTTP Error 503: Service Temporarily Unavailable
+20251216398229 zg 0.0127 
+20251220287326 zg None HTTP Error 503: Service Temporarily Unavailable
+20251222374398 zg None HTTP Error 503: Service Temporarily Unavailable
+20260203424190 zg 0.2839 
+20260205435972 zr None HTTP Error 503: Service Temporarily Unavailable
+/Users/hugob/Dev/trajectoires/src/trajectoires/orbite.py:167: RuntimeWarning: invalid value encountered in scalar divide
+  A = (-D[0, 1] * t3 / tt + D[1, 1] + D[2, 1] * t1 / tt) / D0
+/Users/hugob/Dev/trajectoires/src/trajectoires/orbite.py:168: RuntimeWarning: invalid value encountered in scalar divide
+  B = (D[0, 1] * (t3**2 - tt**2) * t3 / tt + D[2, 1] * (tt**2 - t1**2) * t1 / tt) / (6 * D0)
+53 poses contenant l'objet, 52 assez profondes (V = 17.8 )
+20251222378414 zr 0.0589 
+20251229370035 zr None HTTP Error 503: Service Temporarily Unavailable
+20251229377894 zg None HTTP Error 503: Service Temporarily Unavailable
+20260117338449 zr None HTTP Error 503: Service Temporarily Unavailable
+20260119283646 zr None HTTP Error 503: Service Temporarily Unavailable
+20260119317824 zg None HTTP Error 503: Service Temporarily Unavailable
+20260121237500 zg None HTTP Error 503: Service Temporarily Unavailable
+20260121291690 zr None HTTP Error 503: Service Temporarily Unavailable
+20251126414132 zg None 
+20251126430440 zr None HTTP Error 503: Service Temporarily Unavailable
+20251127422535 zr None HTTP Error 503: Service Temporarily Unavailable
+20251127466007 zg None HTTP Error 503: Service Temporarily Unavailable
+20260126216458 zr 0.1831 
+20260129403056 zg None HTTP Error 503: Service Temporarily Unavailable
+20260201234502 zr None HTTP Error 503: Service Temporarily Unavailable
+20260201365532 zg None HTTP Error 503: Service Temporarily Unavailable
+20251129421215 zg 0.0903 
+20251129478507 zr None HTTP Error 503: Service Temporarily Unavailable
+20260201366481 zg 0.0825 
+20260203163137 zg None HTTP Error 503: Service Temporarily Unavailable
+20251130419583 zr 0.0217 
+20251130479595 zg None HTTP Error 503: Service Temporarily Unavailable
+20260203275579 zr 0.0434 
+20251201458079 zg 0.0274 
+20251202420069 zr None HTTP Error 503: Service Temporarily Unavailable
+20260205143900 zr 0.0405 
+20260205189942 zg None HTTP Error 503: Service Temporarily Unavailable
+20260208159757 zr None HTTP Error 503: Service Temporarily Unavailable
+20251204470255 zr 0.1787 
+20251205372697 zr None HTTP Error 503: Service Temporarily Unavailable
+20260208160729 zr 0.0967 
+20251206382338 zr 0.0561 
+20260208211644 zg 0.0383 
+20260208212593 zg None HTTP Error 503: Service Temporarily Unavailable
+   it0: rms=9.5258" gardées 4/4 A2=0.000e+00
+   it1: rms=0.0471" gardées 4/4 A2=0.000e+00
+   it2: rms=0.0344" gardées 4/4 A2=0.000e+00
+   it3: rms=0.0344" gardées 4/4 A2=0.000e+00
+   it4: rms=0.0344" gardées 4/4 A2=0.000e+00
+   it5: rms=0.0344" gardées 4/4 A2=0.000e+00
+   it0: rms=256.7981" gardées 4/4 A2=0.000e+00
+   it1: rms=140.2082" gardées 4/4 A2=0.000e+00
+   it2: rms=33.1747" gardées 3/4 A2=0.000e+00
+   it3: rms=434182.6838" gardées 4/4 A2=0.000e+00
+20251206395625 zr 0.0531 
+   it0: rms=9.5769" gardées 35/35 A2=0.000e+00
+   it1: rms=0.1723" gardées 35/35 A2=0.000e+00
+   it2: rms=0.1670" gardées 35/35 A2=0.000e+00
+   it3: rms=0.1670" gardées 35/35 A2=0.000e+00
+   it4: rms=0.1670" gardées 35/35 A2=0.000e+00
+   it5: rms=0.1670" gardées 35/35 A2=0.000e+00
+20251206422789 zg 0.1424 
+20251211437639 zg 0.0594 
+20251211479479 zr 0.0525 
+20251211480949 zr 0.0209 
+20251213400394 zg 0.0914 
+20251213482315 zr 0.0601 
+20251216399317 zg 0.0271 
+20251216443785 zr 0.0414 
+20251218379468 zr None 
+20251218436065 zg None 
+20251220420972 zr 0.0927 
+20251220445370 zg 0.0378 
+20251222337766 zg 0.0455 
+20251222424595 zr 0.0759 
+20251229444514 zr 0.0354 
+20260114286539 zg None 
+20260114343889 zr None 
+20260116296354 zr 0.0357 
+20260116322488 zg 0.0588 
+20260118316771 zr 0.0778 
+20260118364826 zg 0.0216 
+20260120294803 zr 0.0466 
+20260120315104 zr 0.0297 
+20260120358692 zg 0.0546 
+20260125334317 zr 0.0342 
+20260125376482 zg 0.02 
+20260128274248 zg 0.1049 
+20260128354155 zr None 
+20260130251019 zr 0.0483 
+20260203281817 zr None 
+20260203405035 zg None 
+20260205141944 zr 0.0229 
+20260205221574 zg 0.0824 
+20260207278067 zr 0.1028 
+20260208240729 zg 0.0433 
+20260208241678 zg 0.0595 
+20260208304190 zr 0.0438 
+20260208305139 zr 0.0347 
+   it0: rms=7.8208" gardées 6/6 A2=0.000e+00
+   it1: rms=0.0409" gardées 6/6 A2=0.000e+00
+   it2: rms=0.0396" gardées 6/6 A2=0.000e+00
+   it3: rms=0.0396" gardées 6/6 A2=0.000e+00
+   it4: rms=0.0396" gardées 6/6 A2=0.000e+00
+   it5: rms=0.0396" gardées 6/6 A2=0.000e+00
+   it0: rms=65.8908" gardées 6/6 A2=0.000e+00
+   it1: rms=28.8314" gardées 6/6 A2=0.000e+00
+   it2: rms=22.0712" gardées 6/6 A2=0.000e+00
+   it3: rms=21.9503" gardées 6/6 A2=0.000e+00
+   it4: rms=21.9494" gardées 6/6 A2=0.000e+00
+   it5: rms=21.9494" gardées 6/6 A2=0.000e+00
+   it0: rms=7.8198" gardées 26/26 A2=0.000e+00
+   it1: rms=0.2472" gardées 26/26 A2=0.000e+00
+   it2: rms=0.2396" gardées 26/26 A2=0.000e+00
+   it3: rms=0.2396" gardées 26/26 A2=0.000e+00
+   it4: rms=0.2396" gardées 26/26 A2=0.000e+00
+   it5: rms=0.2396" gardées 26/26 A2=0.000e+00
+33 poses contenant l'objet, 31 assez profondes (V = 17.6 )
+20251206381863 zr 0.0256 
+20251206423727 zg 0.3379 
+20251211418634 zg 0.1187 
+20251211482407 zr 0.0531 
+20251213401331 zg 0.0446 
+20251213462245 zr 0.1048 
+20251216400312 zg 0.0297 
+20251216460255 zr 0.0108 
+20251218434641 zg 0.0476 
+20260114356250 zr 0.0244 
+20260114361134 zr 0.0409 
+20260114421609 zg 0.0858 
+20260114422072 zg 0.0357 
+20260116274317 zr None 
+20260118317257 zr 0.2638 
+20260118365775 zg 0.0269 
+20260120330266 zr None 
+20260120352870 zg None 
+20260125328646 zr 0.0151 
+20260128295174 zg None 
+20260130277373 zr 0.046 
+20260130316146 zg 0.0332 
+20260203281238 zr 0.0641 
+20260203424190 zg 0.1545 
+20260205435972 zr 0.0705 
+20260207279942 zr 0.0493 
+20260207280891 zr 0.0725 
+20260208241204 zg 0.0433 
+20260208242141 zg 0.0368 
+20260208319861 zr 0.0132 
+20260208320799 zr 0.0715 
+   it0: rms=8.2045" gardées 4/4 A2=0.000e+00
+   it1: rms=0.9869" gardées 4/4 A2=0.000e+00
+   it2: rms=0.0743" gardées 4/4 A2=0.000e+00
+   it3: rms=0.0688" gardées 4/4 A2=0.000e+00
+   it4: rms=0.0688" gardées 4/4 A2=0.000e+00
+   it5: rms=0.0688" gardées 4/4 A2=0.000e+00
+ajustement sur nos pixels : {'source': 'nos pixels', 'n': 6, 'arc_j': 6.974, 'rms_arcsec': 0.0396}
+mesures contre Horizons, médiane ″ : 0.0483 sur 37
+prédiction contre Horizons : médiane 117.138 ″, max 267.337 ″, jusqu'à J+ 70.88
+base MPC ( 26 mesures, 6 stations) : médiane 230.319 ″, max 610.374
+42 poses contenant l'objet, 42 assez profondes (V = 16.5 )
+20251127422535 zr 0.0776 
+20251127466007 zg 0.0412 
+20251206395625 zr 0.0393 
+20251206422789 zg 0.0399 
+20251211437639 zg 0.0469 
+20251211479479 zr 0.0647 
+20251213400394 zg 0.0302 
+20251213482315 zr 0.0506 
+   it0: rms=1727.8623" gardées 35/35 A2=0.000e+00
+20251216399317 zg None 
+20251216443785 zr None 
+20251218379468 zr 0.0061 
+   it1: rms=362.6113" gardées 35/35 A2=0.000e+00
+   it2: rms=158.8949" gardées 33/35 A2=0.000e+00
+   it3: rms=145.5927" gardées 34/35 A2=0.000e+00
+20251218436065 zg 0.0055 
+   it4: rms=123.9368" gardées 35/35 A2=0.000e+00
+   it5: rms=79.0974" gardées 35/35 A2=0.000e+00
+20251220420972 zr None The read operation timed out
+20251220445370 zg 0.0637 
+20251222337766 zg 0.0226 
+20251222424595 zr 0.0542 
+20251229444514 zr 0.0344 
+20260114286539 zg 0.0079 
+20260114343889 zr 0.0228 
+20260116280486 zr 0.0276 
+20260116296354 zr 0.0401 
+20260116322488 zg 0.0112 
+20260118308021 zr 0.0644 
+20260118316771 zr 0.0543 
+20260118364826 zg 0.0338 
+20260120315104 zr 0.0342 
+20260120358692 zg 0.0087 
+20260125334317 zr 0.0288 
+20260125376482 zg 0.0103 
+20260128274248 zg 0.0612 
+20260128354155 zr None 
+20260130251019 zr 0.0059 
+20260203281817 zr 0.0291 
+20260203405035 zg 0.0235 
+20260205141944 zr 0.0424 
+20260205221574 zg 0.0233 
+20260207274711 zr 0.0479 
+20260207278067 zr 0.0487 
+20260208240729 zg 0.0228 
+20260208241678 zg 0.0472 
+20260208304190 zr 0.0358 
+20260208305139 zr 0.0054 
+/Users/hugob/Dev/trajectoires/src/trajectoires/orbite.py:167: RuntimeWarning: invalid value encountered in scalar divide
+  A = (-D[0, 1] * t3 / tt + D[1, 1] + D[2, 1] * t1 / tt) / D0
+/Users/hugob/Dev/trajectoires/src/trajectoires/orbite.py:168: RuntimeWarning: invalid value encountered in scalar divide
+  B = (D[0, 1] * (t3**2 - tt**2) * t3 / tt + D[2, 1] * (tt**2 - t1**2) * t1 / tt) / (6 * D0)
+ajustement sur nos pixels : {'source': 'nos pixels', 'n': 4, 'arc_j': 5.937, 'rms_arcsec': 0.0344}
+mesures contre Horizons, médiane ″ : 0.0691 sur 13
+prédiction contre Horizons : médiane 403.544 ″, max 472.269 ″, jusqu'à J+ 73.76
+base MPC ( 35 mesures, 6 stations) : médiane 554.437 ″, max 641.599
+{
+ "tires": [
+  [
+   "35991",
+   "1999 NN11",
+   18.0
+  ],
+  [
+   "9213",
+   "1995 UX5",
+   17.4
+  ],
+  [
+   "17430",
+   "1989 KF",
+   16.8
+  ],
+  [
+   "88333",
+   "2001 OV60",
+   18.0
+  ],
+  [
+   "9569",
+   "Quintenmatsijs",
+   17.8
+  ],
+  [
+   "20345",
+   "Davidvito",
+   17.6
+  ],
+  [
+   "4118",
+   "Sveta",
+   16.5
+  ],
+  [
+   "3681",
+   "Boyan",
+   16.9
+  ],
+  [
+   "1507",
+   "Vaasa",
+   17.5
+  ],
+  [
+   "4150",
+   "Starr",
+   16.7
+  ]
+ ],
+ "objets_retenus": 1,
+ "wilcoxon_p_unilateral": NaN,
+ "rapport_median_nous_sur_mpc": 0.5085907086965621,
+ "ic95_log10_rapport": [
+  -0.29363157809399293,
+  -0.29363157809399293
+ ],
+ "part_objets_nous_meilleurs": 1.0,
+ "err_mesure_mediane_nous": 0.0483,
+ "hypotheses": {
+  "H1": "non concluante (trop peu d'objets)",
+  "H2": "tenue"
+ }
+}
+{'num': '35991', 'nom': '1999 NN11', 'exclu': 'échec du suivi : Array must not contain infs or NaNs'}
+{'num': '9213', 'nom': '1995 UX5', 'exclu': '4 positions à nous, 35 au MPC, 9 poses à prédire'}
+{'num': '17430', 'nom': '1989 KF', 'exclu': 'échec du suivi : HTTP Error 503: Service Temporarily Unavailable'}
+{'num': '88333', 'nom': '2001 OV60', 'exclu': 'échec du suivi : <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>'}
+{'num': '9569', 'nom': 'Quintenmatsijs', 'V': 17.8, 'n_nous': 6, 'n_mpc': 26, 'stations_mpc': 6, 'poses_predites': 31, 'horizon_max_j': 70.88, 'err_pred_nous': 117.1379, 'err_pred_mpc': 230.3186, 'err_mesure_nous': 0.0483, 'mesures': 37}
+{'num': '20345', 'nom': 'Davidvito', 'exclu': 'échec du suivi : aucune racine de Gauss ne converge'}
+{'num': '4118', 'nom': 'Sveta', 'exclu': 'échec du suivi : Array must not contain infs or NaNs'}
+{'num': '3681', 'nom': 'Boyan', 'exclu': 'échec du suivi : <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>'}
+{'num': '1507', 'nom': 'Vaasa', 'exclu': 'échec du suivi : The read operation timed out'}
+{'num': '4150', 'nom': 'Starr', 'exclu': 'échec du suivi : <urlopen error [Errno 65] No route to host>'}
