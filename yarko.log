@@ -1,0 +1,23 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+it0: rms=0.4265" gardées 8162 A2=-2.702e-14 UA/j²
+it1: rms=0.4132" gardées 8162 A2=-2.683e-14 UA/j²
+it2: rms=0.3634" gardées 8119 A2=-2.751e-14 UA/j²
+it3: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it4: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it5: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+it6: rms=0.3633" gardées 8119 A2=-2.750e-14 UA/j²
+{
+ "A2_UA_j2": -2.75e-14,
+ "date_scellement_utc": "2026-12-09T10:19:04+00:00",
+ "distance_centre_terre_km": 38027.5,
+ "evenement": "approche terrestre de 2029",
+ "instant_TDB_JD": 2462240.407094,
+ "juge": "mesures de 2029 (astrométrie et radar), pas le JPL",
+ "modele": "Soleil, 8 planètes, Lune, Pluton, relativité du Soleil, Yarkovsky transverse A2/r² ; optique seule, poids uniformes, sans débiaisage",
+ "n_obs": 8119,
+ "objet": "99942 Apophis",
+ "rms_arcsec": 0.3633,
+ "sigma_A2": 7.28e-16,
+ "sigma_km": 3.9
+}
+SHA-256 3d349597867c9ec2035dce0124bc782251912f93eef8b25a0af03f134ea5f2d4

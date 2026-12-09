@@ -1,0 +1,14 @@
+{
+ "A2_UA_j2": -2.75e-14,
+ "date_scellement_utc": "2026-12-09T10:19:04+00:00",
+ "distance_centre_terre_km": 38027.5,
+ "evenement": "approche terrestre de 2029",
+ "instant_TDB_JD": 2462240.407094,
+ "juge": "mesures de 2029 (astrométrie et radar), pas le JPL",
+ "modele": "Soleil, 8 planètes, Lune, Pluton, relativité du Soleil, Yarkovsky transverse A2/r² ; optique seule, poids uniformes, sans débiaisage",
+ "n_obs": 8119,
+ "objet": "99942 Apophis",
+ "rms_arcsec": 0.3633,
+ "sigma_A2": 7.28e-16,
+ "sigma_km": 3.9
+}
