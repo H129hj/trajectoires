@@ -1,0 +1,15 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+  rejeu it0: rms=0.4265" gardées 8162/8162 A2=-2.702e-14
+  rejeu it1: rms=0.4132" gardées 8162/8162 A2=-2.683e-14
+  rejeu it2: rms=0.3634" gardées 8119/8162 A2=-2.751e-14
+  rejeu it3: rms=0.3633" gardées 8119/8162 A2=-2.750e-14
+  rejeu it4: rms=0.3633" gardées 8119/8162 A2=-2.750e-14
+  rejeu it5: rms=0.3633" gardées 8119/8162 A2=-2.750e-14
+  rejeu it6: rms=0.3633" gardées 8119/8162 A2=-2.750e-14
+A2 -2.7500965255523936e-14 rms 0.3632908457681722 sigma formel 7.283366949616879e-16 n 8119
+HC0 sigma 7.95576504924073e-16
+station-nuit: blocs=1084 taille moy=7.5 med=4 max=179  sigma_A2 cluster=2.589e-15  ratio=3.55  A2/sigma=10.6
+station-mois: blocs=480 taille moy=16.9 med=6 max=343  sigma_A2 cluster=2.987e-15  ratio=4.10  A2/sigma=9.2
+station: blocs=237 taille moy=34.3 med=12 max=447  sigma_A2 cluster=3.099e-15  ratio=4.25  A2/sigma=8.9
+nuit: blocs=387 taille moy=21.0 med=9 max=246  sigma_A2 cluster=2.566e-15  ratio=3.52  A2/sigma=10.7
+sigma within 0.26520066765903294 b par coordonnée (RA,Dec) station-nuit [0.30486327 0.26808546]
