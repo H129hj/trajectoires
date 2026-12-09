@@ -1,0 +1,178 @@
+{
+ "calcul": "pipeline/24_verdicts.py, sha256 c16f38bc7694d9f35301f509efd8cab23fde06697c99c5a8d052c2263264fa9a",
+ "date_utc": "2026-12-09T13:06:30+00:00",
+ "exclusions": {
+  "2025 RL3 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 RL3 3h": "moins de 3 mesures",
+  "2025 SS1 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 UO43 24h": "moins de 3 mesures",
+  "2025 UO43 3h": "moins de 3 mesures",
+  "2025 UW7 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 UZ4 24h": "arc < 12 h (hors strate 24 h)",
+  "2025 VF1 3h": "moins de 3 mesures",
+  "2025 VM1 24h": "moins de 3 mesures",
+  "2025 VM1 3h": "moins de 3 mesures"
+ },
+ "fichier_source": "results/aveugle_O1bis_resultats.json",
+ "lecture": "24 h réfuté : la région à 95 % tient aux deux fenêtres (92,3 % et 91,7 %, contre 75 % et 71,4 % pour l'itération 4 sur O1), mais le cœur à 50 % est trop large à J+1/2 (69,2 %). L'échec change de sens : de trop sûr à légèrement prudent. 3 h réfuté : cœur trop large à J+1/2 (68,8 %), trop étroit à J+30/60 (15,4 %), et région à 95 % non informative à J+30/60 (rayon médian 6 262′).",
+ "objet": "Verdict T5c : O1-bis à l'aveugle, itération 5 (grille_systematique), nouveau tirage de 20 géocroiseurs",
+ "regle": "registry/additif_audit_2026-12-09.json, regle_de_lecture_O1bis",
+ "reserves": [
+  "toutes les couvertures sont des bornes hautes : le rang isotrope ne voit pas l'excès de confiance dans le petit axe des nuages allongés (M12)",
+  "12 à 16 cibles par fenêtre, aucune correction de multiplicité",
+  "premier lancement interrompu au 14e objet (réponse vide du MPC mise en cache) ; relancé en entier, les 26 lignes déjà calculées se reproduisent à l'identique (results/aveugle_O1bis_lancement1_partiel.json)",
+  "comparaison à O1 : tirages différents, pas un appariement"
+ ],
+ "sha256_source": "b1c3b525caeb4168ab805fffec61c521198670d68cda031468853b807425b4aa",
+ "strates": {
+  "24h": {
+   "J+1/2": {
+    "c50": {
+     "c": 0.692,
+     "ic": [
+      0.462,
+      0.923
+     ],
+     "n_cibles": 13,
+     "n_objets": 13
+    },
+    "c95": {
+     "c": 0.923,
+     "ic": [
+      0.769,
+      1.0
+     ],
+     "n_cibles": 13,
+     "n_objets": 13
+    },
+    "rayon95_median_arcmin": 0.7
+   },
+   "J+30/60": {
+    "c50": {
+     "c": 0.583,
+     "ic": [
+      0.333,
+      0.833
+     ],
+     "n_cibles": 12,
+     "n_objets": 12
+    },
+    "c95": {
+     "c": 0.917,
+     "ic": [
+      0.75,
+      1.0
+     ],
+     "n_cibles": 12,
+     "n_objets": 12
+    },
+    "rayon95_median_arcmin": 230.2
+   },
+   "centre_meilleur_que_grand_cercle": 0.977,
+   "criteres_manques": [
+    "J+1/2 : 50 % à 69.2%"
+   ],
+   "err_centre_med_arcmin": 0.8,
+   "err_grand_cercle_med_arcmin": 39.15,
+   "fenetres_non_informatives": [],
+   "n_objets": 14,
+   "toutes_cibles_information": {
+    "c50": {
+     "c": 0.682,
+     "ic": [
+      0.458,
+      0.889
+     ],
+     "n_cibles": 44,
+     "n_objets": 14
+    },
+    "c95": {
+     "c": 0.909,
+     "ic": [
+      0.727,
+      1.0
+     ],
+     "n_cibles": 44,
+     "n_objets": 14
+    }
+   },
+   "verdict": "réfuté"
+  },
+  "3h": {
+   "J+1/2": {
+    "c50": {
+     "c": 0.688,
+     "ic": [
+      0.438,
+      0.875
+     ],
+     "n_cibles": 16,
+     "n_objets": 16
+    },
+    "c95": {
+     "c": 1.0,
+     "ic": [
+      1.0,
+      1.0
+     ],
+     "n_cibles": 16,
+     "n_objets": 16
+    },
+    "rayon95_median_arcmin": 164.4
+   },
+   "J+30/60": {
+    "c50": {
+     "c": 0.154,
+     "ic": [
+      0.0,
+      0.385
+     ],
+     "n_cibles": 13,
+     "n_objets": 13
+    },
+    "c95": {
+     "c": 1.0,
+     "ic": [
+      1.0,
+      1.0
+     ],
+     "n_cibles": 13,
+     "n_objets": 13
+    },
+    "rayon95_median_arcmin": 6261.5
+   },
+   "centre_meilleur_que_grand_cercle": 0.216,
+   "criteres_manques": [
+    "J+1/2 : 50 % à 68.8%",
+    "J+30/60 : 50 % à 15.4%"
+   ],
+   "err_centre_med_arcmin": 213.53,
+   "err_grand_cercle_med_arcmin": 47.09,
+   "fenetres_non_informatives": [
+    "J+30/60 : rayon médian 6261.5′"
+   ],
+   "n_objets": 16,
+   "toutes_cibles_information": {
+    "c50": {
+     "c": 0.51,
+     "ic": [
+      0.36,
+      0.66
+     ],
+     "n_cibles": 51,
+     "n_objets": 16
+    },
+    "c95": {
+     "c": 1.0,
+     "ic": [
+      1.0,
+      1.0
+     ],
+     "n_cibles": 51,
+     "n_objets": 16
+    }
+   },
+   "verdict": "réfuté"
+  }
+ }
+}

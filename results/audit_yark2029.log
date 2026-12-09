@@ -1,0 +1,9 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+  r it0: rms=0.4265" gardées 8162/8162 A2=-2.702e-14
+  r it1: rms=0.4132" gardées 8162/8162 A2=-2.683e-14
+  r it2: rms=0.3634" gardées 8119/8162 A2=-2.751e-14
+  r it3: rms=0.3633" gardées 8119/8162 A2=-2.750e-14
+sigma within RA,Dec [0.28130755 0.2480501 ]  b station-nuit RA,Dec [0.28561509 0.2551537 ]  blocs>=2: 1073
+dca 38027.52401590076 sigma formel km 3.925576058467064 sigma cluster km 20.732442578965102
+A2 -2.7501182731232633e-14 sA2 formel 7.283030209848166e-16 cluster 2.5887469276844127e-15
+fini 0
