@@ -15,6 +15,18 @@ Trois recherches indépendantes, en lecture seule, le 09/12/2026. Chaque affirma
 | [r/todayilearned, 11/03/2026](https://www.reddit.com/r/todayilearned/comments/1rr20ip/til_that_an_asteroid_named_hermes_was_lost_for_66/) | Hermès, perdu 66 ans : trajectoire trop chaotique pour relier 1937 et 2003 | rejoint M18 : les rencontres proches détruisent la prévisibilité |
 | [r/askastronomy, 09/12/2019](https://www.reddit.com/r/askastronomy/comments/e87l4z/orbit_determination_with_find_orb/) | à un amateur sous Find_Orb : des résidus moyens trop grands signalent un mauvais référencement ou un mauvais temps ; ils devraient être environ dix fois plus petits | rejoint notre plancher de bruit (0,42″) : on ne prédit pas mieux qu'on ne mesure |
 
+**Le chaos, vu par Reddit.** La réponse la plus répandue ([r/explainlikeimfive](https://www.reddit.com/r/explainlikeimfive/comments/70yda6/eli5_why_is_it_so_difficult_to_predict_the/), [r/Showerthoughts](https://www.reddit.com/r/Showerthoughts/comments/50nybo/we_can_predict_the_trajectory_of_planets_and/), un fil ELI5 collé par l'équipe) : « l'espace a peu de forces, donc c'est prévisible ; la météo est chaotique ». Deux réponses plus justes : « les orbites et la météo sont toutes deux chaotiques, mais pour les orbites l'exposant est minuscule » ([r/askscience, 2016](https://www.reddit.com/r/askscience/comments/4mz05r/how_can_people_predict_when_the_next_eclipse/)) ; « le chaos compte pour les objets qui passent près d'une planète » ([r/askscience, 2018](https://www.reddit.com/r/askscience/comments/94fd86/why_cant_we_precisely_compute_orbits/)). Le public a aussi l'intuition du trou de serrure d'Apophis ([r/asteroid, 2024](https://www.reddit.com/r/asteroid/comments/1crh1xr/apophis_99942/)).
+
+**Ce que nos données tranchent.** Trois régimes :
+
+| Régime | Ce qui limite | Mesure |
+| --- | --- | --- |
+| Objet récent, horizon de jours à mois | le manque de données, pas le chaos | erreur ∝ (horizon / durée)^1,6 ; croissance en puissance dans 96 % des 119 séries (M20) |
+| Objet bien suivi | le bruit des mesures | plancher de 0,42″ (M19) |
+| Après une rencontre proche | le chaos, d'un coup | Apophis : incertitude × 3 260 en 2029 (M18) |
+
+L'idée reçue se trompe donc de cause : un astéroïde neuf est difficile à prédire parce qu'on l'a observé trop peu longtemps, pas parce que sa dynamique est chaotique. La comparaison avec la limite de prévisibilité de la météo (de l'ordre de deux semaines selon les travaux issus de Lorenz) reste à sourcer précisément avant l'oral.
+
 **Sources professionnelles**, lues en complément :
 
 | Idée qui circule | Source | Lecture |
