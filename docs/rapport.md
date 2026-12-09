@@ -16,6 +16,8 @@ Trois enseignements en découlent :
 - elle donne **l'ordre de grandeur, pas l'erreur d'un objet précis** : point par point, sur les objets jamais vus, 34 % des erreurs sont à un facteur 2 de la loi, 51 % à un facteur 3, 80 % à un facteur 10 ; d'un objet à l'autre, le préfacteur varie d'un facteur 12 environ ;
 - la corroboration est **à la limite** : 75,9 % des cellules à un facteur 2, mais 70,0 % (le seuil exact) si l'on réintègre deux objets exclus par un défaut de code (le même défaut a retiré 23 calculs sur 9 objets à l'apprentissage). Ces deux objets, aux mesures groupées en paquets, sont plus mal prédits que la loi ne l'annonce : la durée totale observée ne résume pas tout, la répartition des nuits compte aussi.
 
+- **la réplication la réfute selon notre règle** (`registry/verdict_replication_loi_2026-12-09.json`, tag `verdict-replication`) : sur 99 objets neufs, 65,4 % des cellules sont à un facteur 2, sous le seuil de 70 %. La loi reste 2,7 fois plus juste que le modèle nul sur l'échelle logarithmique, mais elle sous-estime l'erreur réelle d'environ 30 % (biais +0,11 dex). Elle tient pour les objets suivis moins d'un mois (76,5 %) et échoue pour ceux suivis plus longtemps (58,3 %). Conclusion honnête : **la loi donne l'ordre de grandeur de l'erreur pour tout géocroiseur, à un facteur 10 près dans trois cas sur quatre ; elle n'est pas assez juste pour prédire l'erreur à un facteur 2**. Une loi v3 (biais corrigé, nombre de nuits) devra être jugée sur un tirage neuf.
+
 ![Loi de précision](../results/figures/loi_precision.png)
 
 Les cas particuliers ci-dessous, d'Apophis aux nuits de 3 h, sont des points de cette loi.

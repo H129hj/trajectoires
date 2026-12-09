@@ -16,6 +16,9 @@ Nos propres tests, chacun comparé à une référence. Le pourquoi de chaque chi
 | Test | Notre résultat | Comparé à | Lecture |
 | --- | --- | --- | --- |
 | **Loi de précision, 20 géocroiseurs jamais vus** | médiane de chaque cellule à un facteur 2 dans 76 % des cellules (70 % avec les exclus) ; point par point : 34 % à un facteur 2, 80 % à un facteur 10 | critère : 70 % des cellules ; modèle sans la durée : 2,6 fois plus d'écart | **corroboré à la limite** : donne l'ordre de grandeur, pas l'erreur d'un objet précis |
+| **Réplication de la loi, 99 géocroiseurs neufs** | 65 % des cellules à un facteur 2 ; 76 % des points à un facteur 10 ; biais +0,11 dex | critère : 70 % ; modèle nul : écart 2,7 fois plus grand | **réfuté selon la règle** : la loi bat largement le modèle nul mais sous-estime l'erreur d'environ 30 % ; tient pour les objets suivis < 31 j (77 %), pas pour les autres (58 %) |
+| Ellipse d'erreur après plusieurs nuits (T2, 80 objets) | couvre 72 à 80 % au lieu de 95 % ; version « robuste » 46 à 66 % | critère : formelle < 85 % ; robuste dans [85 ; 99] % | ellipse classique trop optimiste (tenu) ; le remède robuste échoue sur les arcs courts (réfuté) |
+| Nos propres positions sur images ZTF (champ de développement) | 18/18 objets, 0,040″ d'erreur médiane | catalogue ZTF : 0,145″ | test sur 8 quadrants jamais vus en cours, préenregistré |
 | Apophis : janv.-mai 2021 caché | 1,08″ d'erreur médiane | ajustement : 0,36″ ; Soleil seul : 660″ | chaque ingrédient physique a un gain mesuré |
 | Apophis : effet Yarkovsky (optique seule) | A2 = −2,75·10⁻¹⁴ UA/j², ≈ 10 σ | JPL (avec radar) : −2,90·10⁻¹⁴ | compatible (0,6 σ) |
 | Apophis : 13/04/2029 | 38 027,5 km, σ ≈ 20 km | JPL : 38 011,5 km | écart non significatif ; scellé, jugé en 2029 |

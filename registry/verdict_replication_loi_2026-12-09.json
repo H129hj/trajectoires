@@ -1,0 +1,44 @@
+{
+ "date_utc": "2026-12-09T15:32:16+00:00",
+ "objet": "Verdict de la réplication de la loi de précision v2 sur 100 géocroiseurs neufs (juin-août 2025)",
+ "preregistrement": [
+  "registry/prereg_replication_loi_2026-12-09.json",
+  "registry/prereg_replication_loi_correctif_2026-12-09.json",
+  "registry/additif_replication_reprise_2026-12-09.json"
+ ],
+ "sha256_resultats": "279a5e1a49d0a0cf729f2b2109f1b6a58b35f4619effe53cd6aa88a4cf530ee3",
+ "sha256_journal": "d3865225826ca60a4a6138d6b48777425a7a097ff2180510ab761979ea199e0c",
+ "toutes": {
+  "objets": 99,
+  "points": 601,
+  "cellules_eligibles": 26,
+  "part_cellules_facteur_2": 0.654,
+  "part_points_facteur_2": 0.333,
+  "part_points_facteur_10": 0.76,
+  "biais_log_median": 0.113,
+  "ecart_log_median_loi": 0.485,
+  "ecart_log_median_nul": 1.297
+ },
+ "strates": {
+  "suivis < 31 j": {
+   "objets": 74,
+   "cellules_eligibles": 17,
+   "part_cellules_facteur_2": 0.765,
+   "part_points_facteur_10": 0.804,
+   "biais_log_median": 0.148
+  },
+  "suivis ≥ 31 j": {
+   "objets": 25,
+   "cellules_eligibles": 24,
+   "part_cellules_facteur_2": 0.583,
+   "part_points_facteur_10": 0.686,
+   "biais_log_median": 0.05
+  }
+ },
+ "C1": "RÉFUTÉ : 65,4 % des cellules (17 sur 26) à un facteur 2, sous le seuil de 70 %",
+ "C2": "TENU : écart absolu médian de la loi 0,485 dex contre 1,297 pour le modèle nul (2,7 fois plus petit sur l'échelle logarithmique)",
+ "verdict": "réfuté selon la règle (C1). La loi v2 reste bien meilleure que le modèle nul, mais sa justesse cellule par cellule ne tient pas au seuil fixé ; elle sous-estime l'erreur réelle d'environ 30 % (biais +0,11 dex)",
+ "lecture": "cohérent avec le bootstrap du premier verdict (probabilité ≈ 0,32 d'atteindre 70 % sur un tirage voisin). Le seuil est atteint pour les objets peu suivis (< 31 j) et manqué pour les objets suivis longtemps",
+ "exclusions": "428 combinaisons objet × durée sans mesure : 242 sans mesure nouvelle dans la durée, 80 avec moins de 3 mesures, 70 sans observation ultérieure, 36 par le défaut connu de pipeline/26 (NoneType, déclaré dans registry/additif_T1_2026-12-09.json ; 26 est scellé et n'a pas été corrigé)",
+ "suite": "une loi v3 (biais corrigé, nombre de nuits en plus de la durée, piste de M19) devra être apprise sur apprentissage + test, puis jugée sur un tirage NEUF"
+}
