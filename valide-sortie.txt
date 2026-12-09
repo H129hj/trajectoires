@@ -1,0 +1,15 @@
+[A] ajustement 2004-2020 (4640 obs, rms 0.335") -> observations 2021-2026 jamais vues
+    prédiction 2021-2026: n=3511  médiane=1.077"  rms=1.203"  95 %=1.950"  max=8.35"
+      2021: n=3511 médiane=1.077"
+[B] ajustement 2004-2007 seulement (1374 obs) -> 2008-2026 jamais vues
+    prédiction 2008-2026: n=6783  médiane=4.185"  rms=4.149"  95 %=6.013"  max=8.82"
+    dont 2021-2026 (14 à 19 ans plus tard): n=3511  médiane=5.094"  rms=4.738"  95 %=6.255"  max=8.82"
+[C] ce que chaque ingrédient apporte (même ajustement 2004-2020, même prédiction 2021-2026)
+    Soleil seul (Kepler): ajustement rms=212.27" ; prédiction médiane=659.75" max=2254.4"
+    Soleil + planètes + Lune, sans relativité: ajustement rms=0.34" ; prédiction médiane=3.20" max=6.9"
+[D] approche terrestre d'avril 2029 (ajustement sur toutes les données, 8 118 obs)
+    nous : JD 2462240.40706 TDB, distance au centre de la Terre 38,131.6 km ± 5.5 km (1σ, sans Yarkovsky)
+    JPL  : JD 2462240.40709 TDB (2029-Apr-13 21:46), 38,011.5 km (3σ 38,008.2 - 38,014.7)
+    écart : +120.1 km ; -3 s
+[E] position comparée à JPL Horizons, 2026-01-01 0 h TDB, barycentrique ICRF
+    écart de position : 44.8 km (à 1.582 UA de la Terre)
