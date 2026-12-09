@@ -1,0 +1,22 @@
+{
+ "coefficients": {
+  "a": 0.47503369959368036,
+  "b": -1.4721180826618825,
+  "c": 1.4660645695830872,
+  "d": -0.010516489356053394
+ },
+ "date_utc": "2026-12-09T13:51:12Z",
+ "dispersion_log10": 0.749061167666849,
+ "forme": "log10(erreur″) = a + b·log10(arc, j) + c·log10(horizon, j) + d·log10(arc)·log10(horizon)",
+ "modele_nul_median_par_horizon": {
+  "(0.5, 2)": 0.5551718429293409,
+  "(100, 1000000000.0)": 3.4318907421499634,
+  "(2, 7)": 0.606020084321613,
+  "(30, 100)": 2.161033316799037,
+  "(7, 30)": 1.2956660418641368
+ },
+ "n_points": 903,
+ "objet": "Loi de précision ajustée sur les 60 objets d'apprentissage, scellée avant le téléchargement des 20 objets de test",
+ "r2": 0.8158840559151093,
+ "sha256_resultats": "4c186546b757db3b35db8ec2e8d8a23cfca2737758b2298070cd4cbcd5f3ea8d"
+}
