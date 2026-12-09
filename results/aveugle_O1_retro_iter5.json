@@ -1,0 +1,1055 @@
+[
+ {
+  "des": "2025 RM1",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.44,
+  "n_stations": 1,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.03,
+  "zooms": 1,
+  "ess": 41.6,
+  "n_ech": 1183,
+  "rho_med": 0.0070028909234909325,
+  "part_admissible": 0.986,
+  "cibles": [
+   {
+    "jours": 1.38,
+    "rang": 0.524,
+    "rayon95_arcmin": 75.798,
+    "err_centre_arcmin": 30.51,
+    "err_grand_cercle_arcmin": 620.393
+   },
+   {
+    "jours": 8.8,
+    "rang": 0.478,
+    "rayon95_arcmin": 150.803,
+    "err_centre_arcmin": 61.724,
+    "err_grand_cercle_arcmin": 5188.59
+   },
+   {
+    "jours": 40.7,
+    "rang": 0.38,
+    "rayon95_arcmin": 157.301,
+    "err_centre_arcmin": 67.562,
+    "err_grand_cercle_arcmin": 3803.893
+   }
+  ]
+ },
+ {
+  "des": "2025 RM1",
+  "fenetre_j": 1.0,
+  "n_nuit": 9,
+  "arc_h": 13.44,
+  "n_stations": 3,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 3,
+  "sigma": 0.5,
+  "ddl": 12,
+  "chi2_min": 1.98,
+  "zooms": 3,
+  "ess": 39.9,
+  "n_ech": 1200,
+  "rho_med": 0.005529338372471725,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.6,
+    "rang": 0.848,
+    "rayon95_arcmin": 0.312,
+    "err_centre_arcmin": 0.225,
+    "err_grand_cercle_arcmin": 183.454
+   },
+   {
+    "jours": 8.8,
+    "rang": 0.868,
+    "rayon95_arcmin": 0.817,
+    "err_centre_arcmin": 0.615,
+    "err_grand_cercle_arcmin": 2148.595
+   },
+   {
+    "jours": 40.7,
+    "rang": 0.844,
+    "rayon95_arcmin": 0.893,
+    "err_centre_arcmin": 0.659,
+    "err_grand_cercle_arcmin": 10097.69
+   }
+  ]
+ },
+ {
+  "des": "2025 RS5",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.15,
+  "n_stations": 1,
+  "pre_decouverte": true,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 2,
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.02,
+  "zooms": 1,
+  "ess": 684.4,
+  "n_ech": 1182,
+  "rho_med": 0.02695525745883659,
+  "part_admissible": 0.985,
+  "cibles": [
+   {
+    "jours": 1.94,
+    "rang": 0.486,
+    "rayon95_arcmin": 10732.363,
+    "err_centre_arcmin": 77.29,
+    "err_grand_cercle_arcmin": 4.796
+   },
+   {
+    "jours": 3.93,
+    "rang": 0.297,
+    "rayon95_arcmin": 10338.641,
+    "err_centre_arcmin": 645.155,
+    "err_grand_cercle_arcmin": 9.961
+   },
+   {
+    "jours": 10.85,
+    "rang": 0.474,
+    "rayon95_arcmin": 9269.888,
+    "err_centre_arcmin": 9004.58,
+    "err_grand_cercle_arcmin": 30.775
+   },
+   {
+    "jours": 38.71,
+    "rang": 0.843,
+    "rayon95_arcmin": 9820.866,
+    "err_centre_arcmin": 8780.726,
+    "err_grand_cercle_arcmin": 234.499
+   }
+  ]
+ },
+ {
+  "des": "2025 RS5",
+  "fenetre_j": 1.0,
+  "arc_h": 0.15,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ },
+ {
+  "des": "2025 RY1",
+  "fenetre_j": 0.125,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 RY1",
+  "fenetre_j": 1.0,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 SE4",
+  "fenetre_j": 0.125,
+  "n_nuit": 11,
+  "arc_h": 2.06,
+  "n_stations": 2,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 2,
+  "sigma": 1.394,
+  "ddl": 16,
+  "chi2_min": 31.11,
+  "zooms": 1,
+  "ess": 178.8,
+  "n_ech": 1171,
+  "rho_med": 0.36653690802296357,
+  "part_admissible": 0.976,
+  "cibles": [
+   {
+    "jours": 1.93,
+    "rang": 0.917,
+    "rayon95_arcmin": 9.053,
+    "err_centre_arcmin": 5.699,
+    "err_grand_cercle_arcmin": 8.361
+   },
+   {
+    "jours": 3.95,
+    "rang": 0.886,
+    "rayon95_arcmin": 35.767,
+    "err_centre_arcmin": 20.958,
+    "err_grand_cercle_arcmin": 20.045
+   },
+   {
+    "jours": 7.99,
+    "rang": 0.848,
+    "rayon95_arcmin": 124.359,
+    "err_centre_arcmin": 72.679,
+    "err_grand_cercle_arcmin": 50.046
+   },
+   {
+    "jours": 32.92,
+    "rang": 0.86,
+    "rayon95_arcmin": 961.265,
+    "err_centre_arcmin": 558.313,
+    "err_grand_cercle_arcmin": 335.7
+   }
+  ]
+ },
+ {
+  "des": "2025 SE4",
+  "fenetre_j": 1.0,
+  "n_nuit": 24,
+  "arc_h": 23.2,
+  "n_stations": 5,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 5,
+  "sigma": 1.182,
+  "ddl": 42,
+  "chi2_min": 58.63,
+  "zooms": 2,
+  "ess": 40.7,
+  "n_ech": 1200,
+  "rho_med": 0.30595884575350285,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.93,
+    "rang": 0.037,
+    "rayon95_arcmin": 0.341,
+    "err_centre_arcmin": 0.011,
+    "err_grand_cercle_arcmin": 0.701
+   },
+   {
+    "jours": 3.95,
+    "rang": 0.058,
+    "rayon95_arcmin": 1.936,
+    "err_centre_arcmin": 0.105,
+    "err_grand_cercle_arcmin": 4.381
+   },
+   {
+    "jours": 7.99,
+    "rang": 0.032,
+    "rayon95_arcmin": 8.853,
+    "err_centre_arcmin": 0.42,
+    "err_grand_cercle_arcmin": 18.313
+   },
+   {
+    "jours": 32.92,
+    "rang": 0.022,
+    "rayon95_arcmin": 105.255,
+    "err_centre_arcmin": 4.722,
+    "err_grand_cercle_arcmin": 256.379
+   }
+  ]
+ },
+ {
+  "des": "2025 SO6",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 1.01,
+  "n_stations": 1,
+  "pre_decouverte": true,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.02,
+  "zooms": 1,
+  "ess": 367.2,
+  "n_ech": 1189,
+  "rho_med": 0.11733866249872298,
+  "part_admissible": 0.991,
+  "cibles": [
+   {
+    "jours": 9.88,
+    "rang": 0.0,
+    "rayon95_arcmin": 9066.616,
+    "err_centre_arcmin": 972.77,
+    "err_grand_cercle_arcmin": 94.321
+   },
+   {
+    "jours": 35.67,
+    "rang": 0.855,
+    "rayon95_arcmin": 5683.879,
+    "err_centre_arcmin": 3419.897,
+    "err_grand_cercle_arcmin": 919.941
+   }
+  ]
+ },
+ {
+  "des": "2025 SO6",
+  "fenetre_j": 1.0,
+  "arc_h": 1.01,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ },
+ {
+  "des": "2025 ST20",
+  "fenetre_j": 0.125,
+  "n_nuit": 6,
+  "arc_h": 1.82,
+  "n_stations": 2,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 2,
+  "sigma": 0.5,
+  "ddl": 6,
+  "chi2_min": 0.31,
+  "zooms": 1,
+  "ess": 355.1,
+  "n_ech": 1194,
+  "rho_med": 0.16704659814856385,
+  "part_admissible": 0.995,
+  "cibles": [
+   {
+    "jours": 1.05,
+    "rang": 0.711,
+    "rayon95_arcmin": 21.266,
+    "err_centre_arcmin": 13.828,
+    "err_grand_cercle_arcmin": 4.762
+   },
+   {
+    "jours": 5.06,
+    "rang": 0.594,
+    "rayon95_arcmin": 6364.934,
+    "err_centre_arcmin": 956.496,
+    "err_grand_cercle_arcmin": 40.781
+   },
+   {
+    "jours": 8.18,
+    "rang": 0.401,
+    "rayon95_arcmin": 6378.645,
+    "err_centre_arcmin": 2647.697,
+    "err_grand_cercle_arcmin": 103.745
+   },
+   {
+    "jours": 36.06,
+    "rang": 0.944,
+    "rayon95_arcmin": 5266.821,
+    "err_centre_arcmin": 6208.606,
+    "err_grand_cercle_arcmin": 1619.361
+   }
+  ]
+ },
+ {
+  "des": "2025 ST20",
+  "fenetre_j": 1.0,
+  "arc_h": 1.82,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ },
+ {
+  "des": "2025 SX21",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.52,
+  "n_stations": 1,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.0,
+  "zooms": 1,
+  "ess": 466.8,
+  "n_ech": 1180,
+  "rho_med": 0.07054525702248757,
+  "part_admissible": 0.983,
+  "cibles": [
+   {
+    "jours": 1.21,
+    "rang": 0.614,
+    "rayon95_arcmin": 259.201,
+    "err_centre_arcmin": 44.323,
+    "err_grand_cercle_arcmin": 2.707
+   },
+   {
+    "jours": 39.98,
+    "rang": 0.919,
+    "rayon95_arcmin": 9096.914,
+    "err_centre_arcmin": 193.082,
+    "err_grand_cercle_arcmin": 804.07
+   }
+  ]
+ },
+ {
+  "des": "2025 SX21",
+  "fenetre_j": 1.0,
+  "n_nuit": 8,
+  "arc_h": 15.22,
+  "n_stations": 3,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 3,
+  "sigma": 0.5,
+  "ddl": 10,
+  "chi2_min": 0.85,
+  "zooms": 2,
+  "ess": 55.7,
+  "n_ech": 1200,
+  "rho_med": 0.301631489961948,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 39.98,
+    "rang": 0.674,
+    "rayon95_arcmin": 2738.108,
+    "err_centre_arcmin": 20.138,
+    "err_grand_cercle_arcmin": 785.125
+   }
+  ]
+ },
+ {
+  "des": "2025 SY2",
+  "fenetre_j": 0.125,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 SY2",
+  "fenetre_j": 1.0,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 TR11",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.99,
+  "n_stations": 1,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.0,
+  "zooms": 1,
+  "ess": 647.8,
+  "n_ech": 1185,
+  "rho_med": 0.019195616905614415,
+  "part_admissible": 0.988,
+  "cibles": [
+   {
+    "jours": 2.48,
+    "rang": 0.51,
+    "rayon95_arcmin": 10531.49,
+    "err_centre_arcmin": 122.908,
+    "err_grand_cercle_arcmin": 10.057
+   },
+   {
+    "jours": 3.0,
+    "rang": 0.435,
+    "rayon95_arcmin": 10575.657,
+    "err_centre_arcmin": 140.008,
+    "err_grand_cercle_arcmin": 12.476
+   },
+   {
+    "jours": 8.95,
+    "rang": 0.43,
+    "rayon95_arcmin": 10608.809,
+    "err_centre_arcmin": 156.921,
+    "err_grand_cercle_arcmin": 61.001
+   },
+   {
+    "jours": 31.87,
+    "rang": 0.862,
+    "rayon95_arcmin": 10286.056,
+    "err_centre_arcmin": 957.945,
+    "err_grand_cercle_arcmin": 892.599
+   }
+  ]
+ },
+ {
+  "des": "2025 TR11",
+  "fenetre_j": 1.0,
+  "arc_h": 0.99,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ },
+ {
+  "des": "2025 UB3",
+  "fenetre_j": 0.125,
+  "n_nuit": 5,
+  "arc_h": 0.78,
+  "n_stations": 2,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 3,
+  "sigma": 0.898,
+  "ddl": 4,
+  "chi2_min": 3.22,
+  "zooms": 1,
+  "ess": 108.6,
+  "n_ech": 1192,
+  "rho_med": 0.1978064087957599,
+  "part_admissible": 0.993,
+  "cibles": [
+   {
+    "jours": 1.8,
+    "rang": 0.009,
+    "rayon95_arcmin": 20.947,
+    "err_centre_arcmin": 13.642,
+    "err_grand_cercle_arcmin": 6.58
+   },
+   {
+    "jours": 4.93,
+    "rang": 0.083,
+    "rayon95_arcmin": 484.925,
+    "err_centre_arcmin": 198.511,
+    "err_grand_cercle_arcmin": 14.141
+   },
+   {
+    "jours": 9.99,
+    "rang": 0.185,
+    "rayon95_arcmin": 6752.434,
+    "err_centre_arcmin": 2359.575,
+    "err_grand_cercle_arcmin": 15.581
+   },
+   {
+    "jours": 37.97,
+    "rang": 0.783,
+    "rayon95_arcmin": 7503.003,
+    "err_centre_arcmin": 6741.844,
+    "err_grand_cercle_arcmin": 511.974
+   }
+  ]
+ },
+ {
+  "des": "2025 UB3",
+  "fenetre_j": 1.0,
+  "n_nuit": 8,
+  "arc_h": 23.05,
+  "n_stations": 3,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 4,
+  "sigma": 0.616,
+  "ddl": 10,
+  "chi2_min": 3.8,
+  "zooms": 2,
+  "ess": 54.4,
+  "n_ech": 1200,
+  "rho_med": 0.19781577420639648,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.8,
+    "rang": 0.259,
+    "rayon95_arcmin": 1.421,
+    "err_centre_arcmin": 0.298,
+    "err_grand_cercle_arcmin": 1.098
+   },
+   {
+    "jours": 4.93,
+    "rang": 0.194,
+    "rayon95_arcmin": 18.72,
+    "err_centre_arcmin": 4.189,
+    "err_grand_cercle_arcmin": 4.712
+   },
+   {
+    "jours": 9.99,
+    "rang": 0.192,
+    "rayon95_arcmin": 92.466,
+    "err_centre_arcmin": 22.001,
+    "err_grand_cercle_arcmin": 26.79
+   },
+   {
+    "jours": 37.97,
+    "rang": 0.028,
+    "rayon95_arcmin": 1890.301,
+    "err_centre_arcmin": 493.764,
+    "err_grand_cercle_arcmin": 645.345
+   }
+  ]
+ },
+ {
+  "des": "2025 UB5",
+  "fenetre_j": 0.125,
+  "n_nuit": 8,
+  "arc_h": 2.18,
+  "n_stations": 3,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 3,
+  "sigma": 0.5,
+  "ddl": 10,
+  "chi2_min": 1.44,
+  "zooms": 1,
+  "ess": 254.1,
+  "n_ech": 1192,
+  "rho_med": 0.41364044550119433,
+  "part_admissible": 0.993,
+  "cibles": [
+   {
+    "jours": 1.83,
+    "rang": 0.475,
+    "rayon95_arcmin": 9.011,
+    "err_centre_arcmin": 2.293,
+    "err_grand_cercle_arcmin": 5.767
+   },
+   {
+    "jours": 3.93,
+    "rang": 0.494,
+    "rayon95_arcmin": 39.699,
+    "err_centre_arcmin": 9.823,
+    "err_grand_cercle_arcmin": 17.201
+   }
+  ]
+ },
+ {
+  "des": "2025 UB5",
+  "fenetre_j": 1.0,
+  "n_nuit": 15,
+  "arc_h": 22.2,
+  "n_stations": 4,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 5,
+  "sigma": 0.5,
+  "ddl": 24,
+  "chi2_min": 1.82,
+  "zooms": 2,
+  "ess": 42.4,
+  "n_ech": 1200,
+  "rho_med": 0.3452874152707276,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.83,
+    "rang": 0.04,
+    "rayon95_arcmin": 0.37,
+    "err_centre_arcmin": 0.071,
+    "err_grand_cercle_arcmin": 1.223
+   },
+   {
+    "jours": 3.93,
+    "rang": 0.158,
+    "rayon95_arcmin": 2.476,
+    "err_centre_arcmin": 0.447,
+    "err_grand_cercle_arcmin": 7.292
+   }
+  ]
+ },
+ {
+  "des": "2025 UQ3",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.73,
+  "n_stations": 1,
+  "pre_decouverte": true,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.07,
+  "zooms": 1,
+  "ess": 492.5,
+  "n_ech": 1184,
+  "rho_med": 0.2550670330718646,
+  "part_admissible": 0.987,
+  "cibles": [
+   {
+    "jours": 3.98,
+    "rang": 0.32,
+    "rayon95_arcmin": 673.427,
+    "err_centre_arcmin": 12.7,
+    "err_grand_cercle_arcmin": 5.966
+   },
+   {
+    "jours": 30.76,
+    "rang": 0.686,
+    "rayon95_arcmin": 9728.945,
+    "err_centre_arcmin": 24.244,
+    "err_grand_cercle_arcmin": 378.863
+   }
+  ]
+ },
+ {
+  "des": "2025 UQ3",
+  "fenetre_j": 1.0,
+  "arc_h": 0.73,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ },
+ {
+  "des": "2025 UQ4",
+  "fenetre_j": 0.125,
+  "n_nuit": 8,
+  "arc_h": 1.06,
+  "n_stations": 1,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 2,
+  "sigma": 0.5,
+  "ddl": 10,
+  "chi2_min": 0.99,
+  "zooms": 1,
+  "ess": 458.0,
+  "n_ech": 1183,
+  "rho_med": 0.1055366118130269,
+  "part_admissible": 0.986,
+  "cibles": [
+   {
+    "jours": 1.74,
+    "rang": 0.473,
+    "rayon95_arcmin": 233.431,
+    "err_centre_arcmin": 64.142,
+    "err_grand_cercle_arcmin": 4.85
+   },
+   {
+    "jours": 4.03,
+    "rang": 0.344,
+    "rayon95_arcmin": 9984.655,
+    "err_centre_arcmin": 418.132,
+    "err_grand_cercle_arcmin": 7.527
+   },
+   {
+    "jours": 8.04,
+    "rang": 0.139,
+    "rayon95_arcmin": 8716.321,
+    "err_centre_arcmin": 1543.486,
+    "err_grand_cercle_arcmin": 34.93
+   },
+   {
+    "jours": 30.23,
+    "rang": 0.684,
+    "rayon95_arcmin": 7021.262,
+    "err_centre_arcmin": 5611.1,
+    "err_grand_cercle_arcmin": 495.672
+   }
+  ]
+ },
+ {
+  "des": "2025 UQ4",
+  "fenetre_j": 1.0,
+  "n_nuit": 15,
+  "arc_h": 23.97,
+  "n_stations": 3,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 4,
+  "sigma": 0.5,
+  "ddl": 24,
+  "chi2_min": 2.11,
+  "zooms": 2,
+  "ess": 43.4,
+  "n_ech": 1200,
+  "rho_med": 0.22589947486755402,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.74,
+    "rang": 0.385,
+    "rayon95_arcmin": 0.217,
+    "err_centre_arcmin": 0.012,
+    "err_grand_cercle_arcmin": 1.456
+   },
+   {
+    "jours": 4.03,
+    "rang": 0.0,
+    "rayon95_arcmin": 1.942,
+    "err_centre_arcmin": 0.136,
+    "err_grand_cercle_arcmin": 10.829
+   },
+   {
+    "jours": 8.04,
+    "rang": 0.012,
+    "rayon95_arcmin": 9.51,
+    "err_centre_arcmin": 0.699,
+    "err_grand_cercle_arcmin": 49.661
+   },
+   {
+    "jours": 30.23,
+    "rang": 0.089,
+    "rayon95_arcmin": 153.815,
+    "err_centre_arcmin": 13.23,
+    "err_grand_cercle_arcmin": 563.163
+   }
+  ]
+ },
+ {
+  "des": "2025 UT9",
+  "fenetre_j": 0.125,
+  "n_nuit": 6,
+  "arc_h": 2.98,
+  "n_stations": 2,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 2,
+  "sigma": 0.5,
+  "ddl": 6,
+  "chi2_min": 0.31,
+  "zooms": 1,
+  "ess": 347.3,
+  "n_ech": 1183,
+  "rho_med": 0.12454239513625402,
+  "part_admissible": 0.986,
+  "cibles": [
+   {
+    "jours": 1.03,
+    "rang": 0.059,
+    "rayon95_arcmin": 20.437,
+    "err_centre_arcmin": 6.177,
+    "err_grand_cercle_arcmin": 2.857
+   },
+   {
+    "jours": 3.19,
+    "rang": 0.212,
+    "rayon95_arcmin": 623.251,
+    "err_centre_arcmin": 97.888,
+    "err_grand_cercle_arcmin": 12.926
+   }
+  ]
+ },
+ {
+  "des": "2025 UT9",
+  "fenetre_j": 1.0,
+  "n_nuit": 13,
+  "arc_h": 20.57,
+  "n_stations": 4,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 4,
+  "sigma": 0.5,
+  "ddl": 20,
+  "chi2_min": 0.89,
+  "zooms": 2,
+  "ess": 40.6,
+  "n_ech": 1200,
+  "rho_med": 0.2539187989117871,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.84,
+    "rang": 0.693,
+    "rayon95_arcmin": 0.318,
+    "err_centre_arcmin": 0.175,
+    "err_grand_cercle_arcmin": 1.526
+   },
+   {
+    "jours": 3.19,
+    "rang": 0.783,
+    "rayon95_arcmin": 1.344,
+    "err_centre_arcmin": 0.822,
+    "err_grand_cercle_arcmin": 7.255
+   }
+  ]
+ },
+ {
+  "des": "2025 UU3",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.94,
+  "n_stations": 1,
+  "pre_decouverte": true,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.0,
+  "zooms": 1,
+  "ess": 427.4,
+  "n_ech": 1182,
+  "rho_med": 0.44430540698016086,
+  "part_admissible": 0.985,
+  "cibles": [
+   {
+    "jours": 32.63,
+    "rang": 0.787,
+    "rayon95_arcmin": 9826.747,
+    "err_centre_arcmin": 157.736,
+    "err_grand_cercle_arcmin": 769.189
+   }
+  ]
+ },
+ {
+  "des": "2025 UU3",
+  "fenetre_j": 1.0,
+  "arc_h": 0.94,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ },
+ {
+  "des": "2025 UV",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.88,
+  "n_stations": 1,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.01,
+  "zooms": 1,
+  "ess": 366.0,
+  "n_ech": 1184,
+  "rho_med": 0.09965116582204192,
+  "part_admissible": 0.987,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.656,
+    "rayon95_arcmin": 86.565,
+    "err_centre_arcmin": 39.929,
+    "err_grand_cercle_arcmin": 5.115
+   },
+   {
+    "jours": 30.85,
+    "rang": 0.687,
+    "rayon95_arcmin": 5494.378,
+    "err_centre_arcmin": 4711.642,
+    "err_grand_cercle_arcmin": 386.963
+   }
+  ]
+ },
+ {
+  "des": "2025 UV",
+  "fenetre_j": 1.0,
+  "n_nuit": 16,
+  "arc_h": 17.15,
+  "n_stations": 5,
+  "pre_decouverte": false,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 5,
+  "sigma": 0.5,
+  "ddl": 26,
+  "chi2_min": 4.03,
+  "zooms": 2,
+  "ess": 42.8,
+  "n_ech": 1200,
+  "rho_med": 0.22316085758983958,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.952,
+    "rayon95_arcmin": 0.174,
+    "err_centre_arcmin": 0.193,
+    "err_grand_cercle_arcmin": 1.599
+   },
+   {
+    "jours": 30.85,
+    "rang": 0.973,
+    "rayon95_arcmin": 63.777,
+    "err_centre_arcmin": 79.086,
+    "err_grand_cercle_arcmin": 479.036
+   }
+  ]
+ },
+ {
+  "des": "2025 VC5",
+  "fenetre_j": 0.125,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 VC5",
+  "fenetre_j": 1.0,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 VG1",
+  "fenetre_j": 0.125,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 VG1",
+  "fenetre_j": 1.0,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 VH1",
+  "fenetre_j": 0.125,
+  "exclu": "moins de 3 mesures"
+ },
+ {
+  "des": "2025 VH1",
+  "fenetre_j": 1.0,
+  "n_nuit": 4,
+  "arc_h": 23.15,
+  "n_stations": 2,
+  "pre_decouverte": true,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 2,
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.2,
+  "zooms": 2,
+  "ess": 36.8,
+  "n_ech": 1200,
+  "rho_med": 0.06027777482972588,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.98,
+    "rang": 0.964,
+    "rayon95_arcmin": 0.713,
+    "err_centre_arcmin": 0.783,
+    "err_grand_cercle_arcmin": 18.596
+   },
+   {
+    "jours": 7.05,
+    "rang": 0.977,
+    "rayon95_arcmin": 9.127,
+    "err_centre_arcmin": 10.697,
+    "err_grand_cercle_arcmin": 347.613
+   },
+   {
+    "jours": 31.0,
+    "rang": 0.978,
+    "rayon95_arcmin": 32.484,
+    "err_centre_arcmin": 38.413,
+    "err_grand_cercle_arcmin": 4899.156
+   }
+  ]
+ },
+ {
+  "des": "2025 WT3",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.88,
+  "n_stations": 1,
+  "pre_decouverte": true,
+  "methode": "grille5",
+  "b_sys": 0.206,
+  "n_blocs": 1,
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.02,
+  "zooms": 1,
+  "ess": 397.9,
+  "n_ech": 1176,
+  "rho_med": 0.13346592065123364,
+  "part_admissible": 0.98,
+  "cibles": [
+   {
+    "jours": 30.88,
+    "rang": 0.916,
+    "rayon95_arcmin": 9394.242,
+    "err_centre_arcmin": 365.259,
+    "err_grand_cercle_arcmin": 1587.479
+   }
+  ]
+ },
+ {
+  "des": "2025 WT3",
+  "fenetre_j": 1.0,
+  "arc_h": 0.88,
+  "exclu": "arc < 12 h (hors strate 24 h)"
+ }
+]
