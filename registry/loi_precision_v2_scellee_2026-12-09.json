@@ -1,0 +1,17 @@
+{
+ "coefficients": {
+  "a": 0.32108818923552496,
+  "b": -1.5765176813755226,
+  "c": 1.600915022043311,
+  "log10_plancher": -0.380035381852602
+ },
+ "criteres": "mêmes critères C1 et C2 que la v1 (registry/prereg_loi_precision_2026-12-09.json), sur les mêmes 20 objets de test ; les deux lois sont publiées",
+ "date_utc": "2026-12-09T13:52:18+00:00",
+ "dispersion_log10": 0.7291559563823146,
+ "forme": "log10(erreur″) = min( ½·log10( f² + 10^(2·(a + b·log10 arc + c·log10 horizon)) ), log10(648000) )",
+ "motif": "la figure des données d'apprentissage (results/figures/loi_precision.png) montre que les erreurs ne descendent pas sous ≈ 0,3″ aux longues durées (bruit des mesures) et saturent aux très courtes (taille du ciel) ; la loi v1 log-linéaire prolonge ses droites au-delà",
+ "objet": "Loi de précision v2 (plancher de bruit et plafond du ciel), ajustée sur les 60 objets d'apprentissage SEULS, scellée pendant que le test à l'aveugle tournait, avant d'en voir le moindre résultat",
+ "plancher_arcsec": 0.416835422619144,
+ "r2": 0.8255181828923789,
+ "transparence": "au moment de ce scellement, results/loi_precision_test.json n'existe pas et le journal du test n'a pas été lu"
+}
