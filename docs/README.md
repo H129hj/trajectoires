@@ -2,6 +2,7 @@
 
 | Document | Contenu |
 | --- | --- |
+| [veille.md](veille.md) | forums et sources professionnelles, état de l'art 2022-2026, relecture sceptique de la loi |
 | [cadrage.md](cadrage.md) | périmètre, arbre problèmes et sous-problèmes, cartes des données et des manques, plan de tests |
 | [problematique.md](problematique.md) | la question, les sous-questions réfutables, les données qu'on a, qu'on doit et qu'on peut obtenir |
 | [rapport.md](rapport.md) | nos résultats, comparés à une référence, questionnés et expliqués |

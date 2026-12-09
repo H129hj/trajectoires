@@ -15,7 +15,7 @@ Nos propres tests, chacun comparé à une référence. Le pourquoi de chaque chi
 
 | Test | Notre résultat | Comparé à | Lecture |
 | --- | --- | --- | --- |
-| **Loi de précision, 20 géocroiseurs jamais vus** | erreur prédite à un facteur 2 dans 76 % des cas (loi v2) | critère : 70 % ; modèle sans la durée : 2,6 fois plus d'écart | **corroboré à l'aveugle** ; la v1 sans plancher, réfutée d'une cellule |
+| **Loi de précision, 20 géocroiseurs jamais vus** | médiane de chaque cellule à un facteur 2 dans 76 % des cellules (70 % avec les exclus) ; point par point : 34 % à un facteur 2, 80 % à un facteur 10 | critère : 70 % des cellules ; modèle sans la durée : 2,6 fois plus d'écart | **corroboré à la limite** : donne l'ordre de grandeur, pas l'erreur d'un objet précis |
 | Apophis : janv.-mai 2021 caché | 1,08″ d'erreur médiane | ajustement : 0,36″ ; Soleil seul : 660″ | chaque ingrédient physique a un gain mesuré |
 | Apophis : effet Yarkovsky (optique seule) | A2 = −2,75·10⁻¹⁴ UA/j², ≈ 10 σ | JPL (avec radar) : −2,90·10⁻¹⁴ | compatible (0,6 σ) |
 | Apophis : 13/04/2029 | 38 027,5 km, σ ≈ 20 km | JPL : 38 011,5 km | écart non significatif ; scellé, jugé en 2029 |

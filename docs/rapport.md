@@ -13,8 +13,8 @@ Ce rapport ne reprend que nos propres tests et leurs chiffres, tirés de `result
 Trois enseignements en découlent :
 - la précision dépend surtout du **rapport entre l'horizon et la durée observée** : prédire deux fois plus loin coûte autant que d'avoir observé deux fois moins longtemps ;
 - elle ne descend jamais sous **0,42″**, le bruit des mesures elles-mêmes : on ne prédit pas mieux qu'on ne mesure ;
-- la loi prédit l'erreur de chaque objet à un facteur 2,9 près en médiane : elle donne l'ordre de grandeur, pas la valeur exacte ;
-- la corroboration est **à la limite** : 75,9 % des cellules à un facteur 2, mais 70,0 % (le seuil exact) si l'on réintègre deux objets exclus par un défaut de code. Ces deux objets, aux mesures groupées en paquets, sont plus mal prédits que la loi ne l'annonce : la durée totale observée ne résume pas tout, la répartition des nuits compte aussi.
+- elle donne **l'ordre de grandeur, pas l'erreur d'un objet précis** : point par point, sur les objets jamais vus, 34 % des erreurs sont à un facteur 2 de la loi, 51 % à un facteur 3, 80 % à un facteur 10 ; d'un objet à l'autre, le préfacteur varie d'un facteur 12 environ ;
+- la corroboration est **à la limite** : 75,9 % des cellules à un facteur 2, mais 70,0 % (le seuil exact) si l'on réintègre deux objets exclus par un défaut de code (le même défaut a retiré 23 calculs sur 9 objets à l'apprentissage). Ces deux objets, aux mesures groupées en paquets, sont plus mal prédits que la loi ne l'annonce : la durée totale observée ne résume pas tout, la répartition des nuits compte aussi.
 
 ![Loi de précision](../results/figures/loi_precision.png)
 
