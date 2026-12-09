@@ -4,6 +4,7 @@ Chaque décision de méthode est écrite ici avec son motif et ce qu'elle a chan
 
 | N° | Date | Décision | Motif mesuré | Effet |
 | --- | --- | --- | --- | --- |
+| D-16 | 09/12/2026 | Porte O3 de l'itération 4 passée : lancement d'O1 | 50 % : 40,8 % [27,7 ; 54,4] ; 95 % : 93,9 % [86 ; 99] ; χ²/ddl médian 0,269 à 24 h ; rayon à 95 % à J+30 (24 h) de 137′ à 15,5′ | Verdict et lancement scellés (`registry/verdict_O3_iter4_*`, `registry/lancement_O1_*`) |
 | D-15 | 09/12/2026 | Itération 4 (`grille_adaptative`) : σ estimé sur la grille la plus fine, σ = max(0,5″, √(χ²/ddl)), zoom adaptatif jusqu'à une taille effective ≥ 30 | La v3 estimait σ sur la grille grossière : χ²min de 20 à 5·10¹¹ à 24 h (attendu ≈ ddl·0,25) ; sur 2 essais, χ²min retombe à 4,5 et 15,6 | Préenregistré (`registry/prereg_iter4_2026-12-09.json`) avant le banc complet ; go de l'équipe (Hugo) |
 | D-14 | 09/12/2026 | Porte O3 réfutée : O1 n'est pas lancé comme résultat | Région à 50 % : 65,3 % des 98 cibles, hors de [40 ; 60] ; σ fixé à 0,8″ ou mal estimé alors que le vrai bruit vaut 0,5″ | Verdict scellé dans `registry/verdict_O3_2026-12-09.json` ; itération 4 (σ annoncé par station, convergence de la grille à 24 h) sur décision de l'équipe |
 | D-13 | 09/12/2026 | Dépôt restructuré (data/src/pipeline/results/registry), sceaux protégés contre la réécriture | Un rejeu de l'étape 12 aurait changé l'horodatage, donc l'empreinte du sceau | `12_yarkovsky_sceau.py` écrit `results/apophis_2029_rejeu.json` si le sceau existe |

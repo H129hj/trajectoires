@@ -1,0 +1,12 @@
+{
+ "ajout": "variable de stratification descriptive pre_decouverte (EDA, M5) ; elle ne change pas le critère",
+ "criteres": "inchangés depuis registry/prereg_2026-12-09.json : région à 95 % ≥ 85 % à J+1/2 et à J+30/60, par strate ; région à 50 % dans [35 ; 65] % ; bootstrap sur les objets ; publié quel qu'il soit avec « réfuté » ou « corroboré »",
+ "date_utc": "2026-12-09T11:25:24+00:00",
+ "empreintes": {
+  "pipeline/18_aveugle_O1.py": "3d01bdee15f531145236a11c0608a35061bed23005e7cc6355a517f8ef04c550",
+  "src/trajectoires/corps_neuf.py": "ffe88832cb0cf9c958868e111c28ffbc6e6349e82ad9c1db1d3a6774a53ef5f5",
+  "src/trajectoires/orbite.py": "7294318b5502b1ec4660c9846254d6dc218cbff6d2833d43a9768a65dee828bf"
+ },
+ "objet": "Lancement d'O1 (test à l'aveugle), après la porte O3 de l'itération 4 passée (registry/verdict_O3_iter4_2026-12-09.json)",
+ "tirage": "20 objets de registry/prereg_2026-12-09.json, aucune observation téléchargée avant ce scellé"
+}
