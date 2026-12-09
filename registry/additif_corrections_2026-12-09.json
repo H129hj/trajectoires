@@ -1,0 +1,20 @@
+{
+ "date_utc": "2026-12-09T20:03:33+00:00",
+ "objet": "Additif de corrections : deux phrases de verdicts scellés, relevées par la vérification des fiches de preuve du Laboratoire",
+ "nature": "corrections de lecture ; aucune mesure, aucune hypothèse et aucun verdict H1 à H4 ne change",
+ "corrections": [
+  {
+   "fichier": "registry/verdict_test_images_2026-12-09.json",
+   "sha256": "ec091c17d668aead61674443f3166d60b8d232736dc6d7f69ddc50ce3d195ad6",
+   "phrase": "« 2 quadrants (4 poses) sans résultat, téléchargement IRSA en échec (HTTP 408), avant tout calcul sur leurs pixels »",
+   "correction": "la détection et la calibration de ces poses ont tourné (pipeline/35_essai_images.py, fonction mesure) avant que le téléchargement du catalogue ou de la vérité échoue ; aucun résultat de ces calculs n'a été lu ni utilisé, la sélection ne change pas"
+  },
+  {
+   "fichier": "registry/resultat_reprise_orbite_pixels_2026-12-09.json",
+   "sha256": "0a0762bf0ff9598ca20d2cb37307bba8114cba8955b4abdb4c681306f3b21c20",
+   "phrase": "« la panne réseau n'était pas le vrai goulot. Une fenêtre de 7 jours ne donne à ZTF que 3 ou 4 poses pour la plupart des objets »",
+   "correction": "en partie faux. Les pannes HTTP 503 frappent aussi des poses isolées, que pipeline/42 range en « non trouvée » sans nouvelle tentative (l'additif ne retentait que les objets entièrement en échec). 1995 UX5 et 1989 KF ont perdu 4 poses de leur fenêtre (sur 8 et sur 7) ainsi ; Quintenmatsijs 4 sur 10. Seuls Boyan et 2001 OV60 manquaient vraiment de poses. Le goulot est donc à la fois la cadence de ZTF et les pannes par pose non reprises"
+  }
+ ],
+ "suite": "toute nouvelle réplication des pixels à l'orbite reprend les pannes par pose et compte séparément les poses perdues ; à préenregistrer"
+}

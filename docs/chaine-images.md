@@ -139,8 +139,10 @@ seulement, et on prédit toutes les poses suivantes.
 - **Comparaison à la loi v2 :** pour L = 6 j et H ≈ 74 j, la loi annonce environ 120″. Les positions du MPC tombent dessus.
   Nos positions font environ 4,6 fois mieux, ce qui est cohérent avec une erreur de prédiction proportionnelle au bruit
   des mesures.
-- **Ce que ça ne prouve pas :** un seul objet. 6 mesures pour 6 paramètres, donc aucun degré de liberté : le rms de
-  l'ajustement (0,013″) ne veut rien dire, et la différence peut tenir à la chance. Il faut le refaire sur une dizaine
+- **Ce que ça ne prouve pas :** un seul objet. 6 positions donnent 12 coordonnées (ascension droite et déclinaison)
+  pour 6 paramètres d'orbite : 6 degrés de liberté, c'est peu. Le rms de l'ajustement (0,013″) dit seulement que
+  l'orbite passe par ces points, et la différence peut tenir à la chance. (Corrigé le 09/12 : nous avions écrit
+  « aucun degré de liberté », ce qui confondait positions et coordonnées ; zéro degré, ce serait 3 positions.) Il faut le refaire sur une dizaine
   d'objets, avec préenregistrement : comparaison appariée « nos pixels contre MPC » et bootstrap sur les objets.
 
 ## Des pixels à l'orbite : réplication préenregistrée sur 10 objets (M28)
@@ -160,9 +162,11 @@ additif et résultat de reprise dans `registry/` (tags `prereg-orbite-pixels`, `
 - **Verdict :** H1 non concluante (2 objets retenus, 6 exigés). H2 tenue : nos mesures sont justes à 0,048″.
 - **Le défaut de protocole découvert, puis corrigé :** la règle ne distinguait pas panne réseau et échec de méthode.
   La reprise, déclarée avant d'être lancée, montre que ce n'était pas le vrai goulot.
-- **Le vrai goulot :** ZTF ne repasse que quelques nuits par semaine. En 7 jours, la plupart des objets n'ont que 3 ou 4
-  poses. Notre chaîne, nourrie d'une seule station, n'a pas assez de positions. Quand elle en a juste assez, l'ajustement
-  diverge 4 fois sur 10.
+- **Le vrai goulot, en deux parts (lecture corrigée) :** la cadence de ZTF, et des pannes **par pose** que la chaîne
+  avale. Boyan et 2001 OV60 manquaient vraiment de poses dans la fenêtre. Mais 1995 UX5 et 1989 KF ont perdu 4 poses de
+  leur fenêtre (sur 8 et sur 7) en HTTP 503 : `pipeline/42` les range en « non trouvée » sans nouvelle tentative, et
+  l'additif de reprise ne retentait que les objets entièrement en échec. Quintenmatsijs a aussi perdu 4 de ses 10 poses.
+  Quand la chaîne a juste assez de positions, l'ajustement diverge 4 fois sur 10.
 - **Ce que ça change :** Cindygraber était favorable (6 poses en 6 jours). Sur les 3 objets suivis jusqu'au bout, nos
   pixels prédisent mieux 2 fois sur 3. C'est un indice, pas une preuve. La justesse des mesures, elle, se réplique.
 - **Suite :** fixer la fenêtre en nombre de poses plutôt qu'en jours, ou joindre nos positions à celles du MPC, avec un

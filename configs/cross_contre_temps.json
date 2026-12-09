@@ -1,18 +1,1 @@
-{
- "source": "pipeline/44_cross_contre_temps.py (exploratoire, non scellé)",
- "graine": 2026,
- "plis": 10,
- "jd_debut_annee": 2460676.5,
- "origines_quantiles": [
-  0.3,
-  0.4,
-  0.5,
-  0.6,
-  0.7,
-  0.8,
-  0.9
- ],
- "pas_quantile": 0.1,
- "duree_courte_max_j": 2.0,
- "duree_longue_min_j": 4.0
-}
+{"source": "pipeline/44_cross_contre_temps.py (exploratoire, non scellé)", "graine": 2026, "plis": 10, "jd_debut_annee": 2460676.5, "origines_quantiles": [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9], "pas_quantile": 0.1, "duree_courte_max_j": 2.0, "duree_longue_min_j": 4.0, "phase_apprentissage_v2": "apprentissage", "bootstrap_tirages": 1000}

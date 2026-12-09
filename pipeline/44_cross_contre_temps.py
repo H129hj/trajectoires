@@ -33,9 +33,18 @@ def evalue(R, plis):
         for n, fab in T.candidats().items():
             f, _ = fab(A); pred[n][e] = f(B)
     ev = np.any([e for _, e in plis], axis=0)
-    return {n: dict(ecart=round(float(np.median(np.abs(p[ev] - R['y'][ev]))), 4),
-                    facteur_2=round(float(np.mean(np.abs(p[ev] - R['y'][ev]) <= math.log10(2))), 3),
-                    biais=round(float(np.median(p[ev] - R['y'][ev])), 4)) for n, p in pred.items()}, int(ev.sum())
+    # La loi v2 figée a été apprise sur la phase « apprentissage » : la juger sur ces objets-là la favorise. On juge donc
+    # TOUS les modèles deux fois, sur les mêmes plis : sur toutes les cellules évaluées, puis sur les seules cellules
+    # d'objets que la v2 n'a jamais vus (test et réplication). Seule la seconde comparaison est équitable pour la v2.
+    hors = ev & (R['phase'] != CFG['phase_apprentissage_v2'])
+    def mesure(p, m):
+        r = p[m] - R['y'][m]; d = R['des'][m]; obj = np.unique(d); grp = [np.abs(r[d == o]) for o in obj]
+        bs = np.random.default_rng(CFG['graine']); B = []
+        for _ in range(CFG['bootstrap_tirages']):   # bootstrap par objet : les cellules d'un même objet ne sont pas indépendantes
+            B.append(np.median(np.concatenate([grp[i] for i in bs.integers(0, len(obj), len(obj))])))
+        return dict(ecart=round(float(np.median(np.abs(r))), 4), ic95=[round(float(x), 4) for x in np.percentile(B, [2.5, 97.5])],
+                    facteur_2=round(float(np.mean(np.abs(r) <= math.log10(2))), 3), biais=round(float(np.median(r)), 4), objets=int(len(obj)))
+    return ({n: mesure(p, ev) for n, p in pred.items()}, {n: mesure(p, hors) for n, p in pred.items()}), (int(ev.sum()), int(hors.sum()))
 
 
 if __name__ == '__main__':
@@ -67,10 +76,12 @@ if __name__ == '__main__':
     schemas['extrapolation en durée'] = evalue(R, plis4)
     out = dict(config=CFG, cellules=len(rows), objets=n,
                decouverte_jd=dict(min=round(min(dec.values()), 1), max=round(max(dec.values()), 1)),
-               schemas={s: dict(cellules_evaluees=v[1], modeles=v[0]) for s, v in schemas.items()})
+               schemas={s: dict(cellules_evaluees=v[1][0], modeles=v[0][0]) for s, v in schemas.items()},
+               schemas_hors_apprentissage_v2={s: dict(cellules_evaluees=v[1][1], modeles=v[0][1]) for s, v in schemas.items()})
     json.dump(out, open(RESULTS / 'cross_contre_temps.json', 'w'), ensure_ascii=False, indent=1)
     noms = list(T.candidats())
-    print(f"{'modèle':36s}" + ''.join(f'{s[:18]:>20s}' for s in schemas))
-    for m in noms:
-        print(f'{m:36s}' + ''.join(f"{schemas[s][0][m]['ecart']:>20.3f}" for s in schemas))
-    print('cellules évaluées :', {s: v[1] for s, v in schemas.items()})
+    for j, titre in enumerate(('toutes les cellules', 'cellules d’objets jamais vus par la v2')):
+        print(titre); print(f"{'modèle':36s}" + ''.join(f'{s[:18]:>20s}' for s in schemas))
+        for m in noms:
+            print(f'{m:36s}' + ''.join(f"{schemas[s][0][j][m]['ecart']:>7.3f} [{schemas[s][0][j][m]['ic95'][0]:.2f}-{schemas[s][0][j][m]['ic95'][1]:.2f}]" for s in schemas))
+        print('cellules évaluées :', {s: v[1][j] for s, v in schemas.items()})

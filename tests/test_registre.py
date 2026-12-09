@@ -40,6 +40,7 @@ SCEAUX = {
     "verdict_orbite_pixels_2026-12-09.json": "d1e33e2fec8de40056be6e3871d3d1a64cc03e465755fb1be21f2570ef332ce0",
     "additif_orbite_pixels_reprise_2026-12-09.json": "e2a3c988da20abbee222947dd054e654abc02518bd57bfe371562b7b0e0c26b7",
     "resultat_reprise_orbite_pixels_2026-12-09.json": "0a0762bf0ff9598ca20d2cb37307bba8114cba8955b4abdb4c681306f3b21c20",
+    "additif_corrections_2026-12-09.json": "3e8fed3d11458da1d4f1075cc3b3d026de41840f7290168c4061b4fab4a30d17",
     "prereg_test_images_2026-12-09.json": "5f07081c65ecf0d117338cd6fa1ec694a035ab9726f859cf52c9d2835e605b91",
 }
 

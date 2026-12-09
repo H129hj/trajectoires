@@ -29,7 +29,7 @@ _CRITERES = {"objets_min_par_cellule": int, "part_cellules_min": float}
 SCHEMAS = {
     "cross_contre_temps": {
         "source": str, "graine": int, "plis": int, "jd_debut_annee": float, "origines_quantiles": [float],
-        "pas_quantile": float, "duree_courte_max_j": float, "duree_longue_min_j": float,
+        "pas_quantile": float, "duree_courte_max_j": float, "duree_longue_min_j": float, "phase_apprentissage_v2": str, "bootstrap_tirages": int,
     },
     "tournoi_orbites": {
         "source": str, "objet": str, "prereg_objets": str, "objets": dict, "processus": int, "graine": str,
