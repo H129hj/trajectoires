@@ -11,6 +11,9 @@ P = json.load(open(REGISTRY / 'prereg_replication_loi_2026-12-09.json'))
 CORR = REGISTRY / 'prereg_replication_loi_correctif_2026-12-09.json'
 if CORR.exists():                       # correctif scellé : nouvelle empreinte de ce seul script
     P['empreintes'].update(json.load(open(CORR))['empreintes'])
+REPRISE = REGISTRY / 'additif_replication_reprise_2026-12-09.json'
+if REPRISE.exists():                    # reprise scellée après une interruption : nouvelle empreinte et fichiers déjà là
+    P['empreintes'].update(json.load(open(REPRISE))['empreintes'])
 for k, v in P['empreintes'].items():
     assert hashlib.sha256((RACINE / k).read_bytes()).hexdigest() == v, f'{k} a changé depuis le préenregistrement'
 sys.argv = [sys.argv[0], 'replication']
@@ -19,7 +22,11 @@ M = importlib.util.module_from_spec(spec); sys.modules['loi26'] = M; spec.loader
 spec = importlib.util.spec_from_file_location('v31', RACINE / 'pipeline' / '31_verdict_loi.py')
 
 if __name__ == '__main__':
-    assert all(not (RAW / f"obs_{d.replace(' ', '_')}.json").exists() for d in P['objets']), 'un objet a déjà été téléchargé'
+    deja = json.load(open(REPRISE))['fichiers_deja_telecharges'] if REPRISE.exists() else {}
+    for d in P['objets']:              # un fichier présent doit être l'un de ceux scellés à la reprise, octet pour octet
+        f = RAW / f"obs_{d.replace(' ', '_')}.json"
+        if f.exists():
+            assert deja.get(f.name) == hashlib.sha256(f.read_bytes()).hexdigest(), f'{f.name} présent sans être scellé'
     with ProcessPoolExecutor(max_workers=P['processus']) as ex:
         res = [l for ls in ex.map(M.mesure_objet, P['objets']) for l in ls]
     json.dump(res, open(RESULTS / 'loi_precision_replication.json', 'w'), ensure_ascii=False, indent=1)

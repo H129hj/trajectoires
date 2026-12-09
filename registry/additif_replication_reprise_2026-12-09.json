@@ -1,0 +1,59 @@
+{
+ "date_utc": "2026-12-09T14:55:00+00:00",
+ "objet": "Additif : reprise de la réplication de la loi v2 après interruption",
+ "faits": [
+  "le premier lancement a été coupé par la fin de la session de travail, sans erreur du calcul",
+  "41 objets sur 100 avaient déjà leurs observations téléchargées ; le garde-fou du script refuse alors de relancer",
+  "aucune agrégation, aucune cellule de la loi ni aucun verdict n'a été calculé : seul le journal brut des ajustements existe (conservé)"
+ ],
+ "geste": "le script accepte désormais un fichier déjà présent seulement si son empreinte est listée ici ; tout autre fichier présent bloque le calcul. Les mesures sont refaites intégralement, avec les mêmes graines par objet",
+ "journal_interrompu": {
+  "results/loi_precision_replication_interrompu1.log": "78c7d5d7e846df2b4a2dbf8fba8cddd1d17fa871802c2f20fd185a4e7f007f32"
+ },
+ "empreintes": {
+  "pipeline/32_replication_loi.py": "7e7b643eec9cacfd8b6924c4b951468e829cefc574ad918e1264d888d78c7f89"
+ },
+ "fichiers_deja_telecharges": {
+  "obs_2025_LB.json": "7341b0b898abac5b078f97c83b63fad883fd87db9720b25814b7f638511c600c",
+  "obs_2025_LQ.json": "8cfceb4e7925f80b942579630393b1af46f4a05ff67dbd1bab37e4be4443dcd4",
+  "obs_2025_LS.json": "dd14826636c2b262386eb9fe0d02a3faedf448d2448765a5717415666bd0858a",
+  "obs_2025_LW.json": "01ba2257b75cac6c21c86a00212e646a2a8cd18567c6c2412a9818987299620e",
+  "obs_2025_MA2.json": "333d9a7014f7e9765b95c4b82529b526e6c6132bfebae9ca363f47f5d47706fb",
+  "obs_2025_MD89.json": "7a2307462b8db6944c1b347b254afdbe63b0de9e67da1734195b7573ffd687e9",
+  "obs_2025_MJ.json": "bcc659e272d5c57925d69b278411550eeb42c831708ad9a89b1940f94453e725",
+  "obs_2025_MK91.json": "fad471a001b30041c39839626c27457a6183f1953c48e0bda785a0dc780c2ccc",
+  "obs_2025_ML2.json": "8f1dfa0c48012b017557bab8f50fed736e18a6248a45d113eb4775e8d27a1459",
+  "obs_2025_ML90.json": "71f25cda68b5f16c96989b1b2d271c9e6960c82a606dc58324869702e0d6fac5",
+  "obs_2025_ML93.json": "f10bd314f5e9791976a0babc4998a87a1f1b88bc4572cba0ad803465dbeeae3c",
+  "obs_2025_MN89.json": "7614e5095deaf37149a936b3073a140b673ace210337c2363fe93d6fc5ad78ef",
+  "obs_2025_MO89.json": "e4de2884e6577d44692fab1b5fc63a73a3d5b385b93a74782aeecc99bc8a9364",
+  "obs_2025_MP91.json": "7b20be1a2bda87f1bf798d409a740056914e388274d688be5e028ce0d44b9069",
+  "obs_2025_MS1.json": "62b8d6451088829807daf584ebe3afd6e30ed308d3dfec274a6195b459eaaecb",
+  "obs_2025_MU90.json": "c552846f508ccc24fa47901c24fce9fc9348c84ea25d95150efeab0bd96ac496",
+  "obs_2025_MV88.json": "f8d7f1698ca749ffac53f712d0dc96bc11df37fc360f4ac508814a9d98c557c1",
+  "obs_2025_MX1.json": "d70727342971a6ffaca143f9dc337726d14e7b994afaeead823ec81716125ac4",
+  "obs_2025_MX91.json": "f12b626d9ef917679733ebbe60a22615cf687a1697911ed7f595839b5c7f6dda",
+  "obs_2025_MZ89.json": "860e5c4a9bf0cbfdaa17d9d88cf448736a8fa1f8402cc6e9e625d1b6f2c5691d",
+  "obs_2025_NE.json": "b2987a2ee29b0e041d9338ade10e38150913ed33dd580197a9a152903d674e7d",
+  "obs_2025_NS250.json": "385e36ad6dee211b3387d3a1f9fd3dc8659a0ef4331fd8a44a0abbb3ac0fff31",
+  "obs_2025_OC17.json": "9bb71e60f84ee90c8e24f36e1658c0f482cf8bd44f561e2d1e679eace359b8d0",
+  "obs_2025_OC5.json": "22e81a1459da67affe051141bade7f1d3a9ccccca72e9bb4d53a01eaa7ab56f6",
+  "obs_2025_OE137.json": "ad8e345f231f95563352a7aa8677710ac4f4dd7e4ab7b35d2973e88a39807571",
+  "obs_2025_OE2.json": "cb22dc634bbdd8cadc913e30909223bee3e0449c12fe98f9ae6f1c613595a2c2",
+  "obs_2025_OF11.json": "f86ae14517220625a30568714102493169aa880a6e3a5b524e9373e56f09e9a0",
+  "obs_2025_OF2.json": "c0486749a764d46139115d3e2b6ab5434ce2a7a787671a45fffc6a6a6609c530",
+  "obs_2025_OG10.json": "74f1df52f9f270706f4f6f2fa177ad0e1503e57d6c76b5b2ec782f97690893a7",
+  "obs_2025_OH11.json": "4afa9d623c118c8cd79974d0e4a6a80b6a0f1f835fc691babd84697e181f7704",
+  "obs_2025_OM.json": "3b26fc350c0eb8b73daf15f47affc471a4b171ddcb1f1d30fa2551c73f98cfa9",
+  "obs_2025_OP4.json": "5d5688561cbca028e471754046462dbc4584697d0488a5e28355e3fed7148718",
+  "obs_2025_OQ4.json": "358d20f587a7f7eefaf4e8051d02b8fc1e4b92773453289bcffd100a0e7848cb",
+  "obs_2025_OR15.json": "879d6c668c81e48b3ef81b7e6d37f3ec3a404e2e48a188c19bbc41cb145972fb",
+  "obs_2025_OS1.json": "1fd12b36c195518f8540f89f1fbbe3c84f258c2e47101d960bfd515345e0e77f",
+  "obs_2025_OS13.json": "aa6f7312a95bc74c38e1fd2f217105b9e6f76f39f69470c1269e811e63d2a3f0",
+  "obs_2025_OT13.json": "f833c3ae54bd2164d3d6bcee94b49a5ce974baa2daf9022ceda1a0cf08268f52",
+  "obs_2025_OT7.json": "7b5c3dbfbe089a4ce2d056f9d9cc82715746ccac9b9d276dc65c18df2c474bfe",
+  "obs_2025_OU.json": "299e1060dd228dde9e4c3b348d7812c32ca5fc81197f7ace4b5137c5e4bd3858",
+  "obs_2025_OU9.json": "a34151e1f90d73eb8d0c5acb0553713385e2de05c41bfb5a462083266c14558f",
+  "obs_2025_OV13.json": "08aeab3dc99d22b89385eefdd76fd8f9be71c5fbc23733cbf8db69dcb0616443"
+ }
+}
