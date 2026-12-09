@@ -2,6 +2,7 @@
 
 | Document | Contenu |
 | --- | --- |
+| [problematique.md](problematique.md) | la question, les sous-questions réfutables, les données qu'on a, qu'on doit et qu'on peut obtenir |
 | [rapport.md](rapport.md) | nos résultats, comparés à une référence, questionnés et expliqués |
 | [pipeline.md](pipeline.md) | les étapes du calcul, entrées, sorties, cibles make, propriétaires |
 | [architecture.md](architecture.md) | schémas C4, arborescence, protocole de scellement |

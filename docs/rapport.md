@@ -104,7 +104,7 @@ Sources : `results/aveugle_O1_resultats.json`, `results/aveugle_O1_retro_iter5.j
 **Pourquoi 3 h échoue de la même façon sur les deux tirages.** C'est le résultat le plus solide : 7,7 % puis 15,4 % au lieu de 50 % à un mois. Une nuit de 3 h, vue le plus souvent depuis une seule station (10 objets sur 15 dans O1, 12 sur 16 dans O1-bis), ne fixe pas la distance. Le nuage de positions possibles devient une banane longue de plusieurs dizaines de degrés en un mois. Son cœur, mesuré par notre score, est trop étroit, et la région à 95 % couvre plus de 100° de ciel : elle ne dit plus rien.
 
 **Ce qu'on questionne.**
-- **Puissance.** 7 à 16 cibles par fenêtre ; les intervalles font ± 20 à 30 points ; aucune correction pour les tests multiples.
+- **Puissance.** 7 à 16 cibles par fenêtre ; les intervalles font ± 20 à 30 points ; aucune correction pour les tests multiples. Pire : notre règle rejetterait une méthode parfaite dans 84 à 96 % des cas (M15, [problematique.md](problematique.md) §3).
 - **Notre score de couverture a un angle mort.** Sur un nuage allongé 100 fois plus long que large, il affiche 93 % pour une région en réalité 10 fois trop étroite dans le petit axe (`results/audit_rang.log`). Toutes ces couvertures sont donc des maxima.
 - **Sélection.** Notre univers ne contient que des objets qui ont été retrouvés après leur découverte. Les cas les plus difficiles en sont absents.
 - **Vérité imparfaite.** Pour 2025 VH1, l'arc de vérification lui-même s'ajuste mal (rms 3″).
