@@ -1,12 +1,13 @@
 # Architecture
 
-Quatre vues, du plus large au plus fin, selon le modèle C4 de Simon Brown, puis l'arborescence et le protocole. Les schémas sont en Mermaid : GitHub les dessine directement. Propriétaire : Hugo (architecte).
+Quatre vues, du plus large au plus fin, selon le modèle C4 de Simon Brown, puis l'arborescence, le protocole et la configuration. Les schémas sont en Mermaid : GitHub les dessine directement. Propriétaire : Hugo (architecte).
 
 1. Contexte : le système, ses utilisateurs, ses sources externes.
 2. Conteneurs : les grandes briques du dépôt et ce qui circule entre elles.
 3. Composants : les modules du paquet `trajectoires` et leurs dépendances réelles.
 4. Arborescence : où vit chaque chose, et dans quel sens les données coulent.
 5. Protocole : comment un résultat est scellé avant d'être calculé.
+6. Configuration : où vivent les paramètres des expériences et comment une configuration est scellée.
 
 ## 1. Contexte
 
@@ -106,6 +107,7 @@ flowchart TB
     cn2["<b>corps_neuf_it2</b><br/>itération 2 (MCMC), archivée"]
     cn5["<b>corps_neuf5</b><br/>itération 5 : biais par<br/>station et par nuit"]
     ini["<b>initial</b><br/>orbite de départ par Gauss,<br/>téléchargement MPC sûr"]
+    cfg["<b>config</b><br/>charge et vérifie configs/*.json,<br/>empreinte à sceller"]
 
     orbite --> chemins
     ajuste --> orbite
@@ -118,6 +120,7 @@ flowchart TB
     cn5 --> orbite
     ini --> orbite
     ini --> yark
+    cfg --> chemins
 
     deps[["numpy · scipy · jplephem · sympy"]]
     orbite -.-> deps
@@ -128,7 +131,7 @@ flowchart TB
     classDef methode fill:#1f4e79,stroke:#0b2a45,color:#ffffff
     classDef gele fill:#fa7319,stroke:#a84807,color:#ffffff
     classDef lib fill:#6b6b6b,stroke:#3d3d3d,color:#ffffff
-    class chemins base
+    class chemins,cfg base
     class orbite moteur
     class ajuste,yark,cn2,cn5,ini methode
     class cn gele
@@ -157,8 +160,10 @@ mindmap
       external/ : DE440s, hors dépôt
       interim/ : nuages .npy
       processed/ : états d'Apophis
+    configs/
+      un JSON par expérience
     src/trajectoires/
-      chemins · orbite
+      chemins · config · orbite
       ajuste · yarkovsky
       corps_neuf 🔒 · corps_neuf5
     pipeline/
@@ -190,6 +195,7 @@ trajectoires/
 │   ├── external/       éphémérides DE440s, hors dépôt (make data)
 │   ├── interim/        nuages de points .npy, hors dépôt, régénérables
 │   └── processed/      états ajustés d'Apophis
+├── configs/            paramètres de chaque expérience, un JSON par expérience (README.md)
 ├── src/trajectoires/   paquet installable (pip install -e .)
 ├── pipeline/           étapes 00 à 24, audit/, exploratoire/
 ├── results/            toutes les sorties (JSON, logs, figures de l'EDA)
@@ -224,3 +230,27 @@ sequenceDiagram
     R->>G: commit et tag (verdict-*)
     Note over R: une correction ultérieure = additif daté,<br/>le sceau d'origine reste
 ```
+
+## 6. Configuration
+
+Un paramètre d'expérience (liste d'objets, champ ZTF, seuil, graine, durée L, classe d'horizon, rayon de recherche,
+facteur d'inflation) n'est jamais écrit en dur dans un script neuf : il vit dans `configs/<expérience>.json`, avec un
+champ `"source"` qui dit d'où viennent les valeurs. `trajectoires.config` fait le travail :
+
+| Appel | Rôle |
+| --- | --- |
+| `config.charge(nom)` | lit `configs/<nom>.json`, vérifie les clés et les types contre le schéma (`config.SCHEMAS`), rend un dict ; erreur claire (`ConfigErreur`) si une clé manque, est inconnue ou a le mauvais type |
+| `config.empreinte(nom)` | sha256 du fichier, à écrire dans un préenregistrement pour sceller la configuration au même titre que les scripts |
+
+Deux régimes, selon que le script est scellé ou non :
+
+- **Script non scellé** (25, 27, 30, 31, 33, 34, 37, 38, 39) : il lit ses paramètres avec `config.charge(...)`. Changer
+  une valeur se fait dans le JSON, sans toucher au code.
+- **Script scellé** (14, 18 à 21, 23, 24, 26, 28, 32, 35, 36, `audit/`, et 29, qui contrôle sa propre empreinte) : il ne
+  change pas d'un octet (`tests/test_gel.py`), donc ses paramètres restent écrits dedans. Sa config le documente, et
+  `tests/test_configs.py` compare chaque valeur, sans exécuter le script, au préenregistrement de `registry/` et au code
+  du script lu comme arbre syntaxique. Il échoue si la config, le préenregistrement ou le script dérive.
+
+Une même valeur n'a qu'une demeure : la chaîne image est décrite une fois (`images_dev`), lue par le labo (38) et le
+tournoi (39) ; la règle des cibles à l'aveugle une fois (`cibles_aveugle`), lue par le labo (34). Liste des configs :
+`configs/README.md`.
