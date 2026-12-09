@@ -15,6 +15,8 @@ SCEAUX = {
     "verdict_O1_2026-12-09.json": "f1c75fe8b6b1cde92eb7ce8373ddbb5544196cd88036e99fe3c90f108be254e7",
     "prereg_iter5_2026-12-09.json": "b321c53bd83b620a60cecc73d228cca7ae0a1b9ff44e37b4510439a6e248d20c",
     "prereg_validation_croisee_2026-12-09.json": "3195db012e5e7822d7d46ea4e4921ab45b15284637ed4ecab58518539af47408",
+    "verdict_validation_croisee_2026-12-09.json": "74e572b38fe2dacde6571358c4a01157f6deb85b5d9a1d58ac3712f0f1655c9f",
+    "prereg_yarkovsky_fin_arc_2026-12-09.json": "0a2605c951dc43c014410ada206046e0b029c7d2e41185c53fba6c2366b67870",
     "verdict_O3_2026-12-09.json": "9337edacb3a3f96c66ce6e6ee71bdc053eaae37a09e2aa9f47a5d80d977a38ae",
 }
 

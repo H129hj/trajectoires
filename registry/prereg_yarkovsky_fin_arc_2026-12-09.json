@@ -1,0 +1,11 @@
+{
+ "contexte": "préenregistré APRÈS l'échec de la validation croisée par apparition (registry/verdict_validation_croisee_2026-12-09.json), qui testait l'identifiabilité ; ce test est conçu pour un paramètre en t² et le dit",
+ "date_utc": "2026-12-09T11:58:54+00:00",
+ "empreintes": {
+  "pipeline/23_yarkovsky_fin_arc.py": "b1b59a32dd718a424abfee6a21489db6862209a15244be66754831e386d35bf0",
+  "src/trajectoires/yarkovsky.py": "13995d3cce9fe88bfe538913e0d7bca8a2597dd2e607adb8f41eea34d8441430"
+ },
+ "objet": "Yarkovsky : prédiction de la fin d'arc (avril-mai 2021), trois apparitions dans l'ajustement",
+ "prediction": "si l'effet est physique : erreur médiane de prédiction du modèle à 7 paramètres inférieure à celle du modèle à 6, et A2 ajusté dans [−3,5e−14 ; −2,0e−14]",
+ "refute_si": "le modèle à 6 paramètres prédit aussi bien ou mieux, ou A2 hors de l'intervalle"
+}
