@@ -1,0 +1,32 @@
+{
+ "auteur": "orchestrateur de la session, avant tout calcul sur ces objets",
+ "date_utc": "2026-12-09T10:14:59+00:00",
+ "objectifs": {
+  "O1_aveugle": "20 NOUVEAUX géocroiseurs tirés ci-dessous (graine 20261209, les 20 anciens exclus). Méthode GRILLE gelée au commit du fichier corps_neuf.py dont l'empreinte suit. Situations : premières 3 h et premières 24 h, étiquetées par la DURÉE RÉELLE d'arc (3 h : arc ≤ 3 h ; 24 h : arc ≥ 12 h, sinon exclu de la strate 24 h). Critère : région à 95 % ≥ 85 % à J+1/2 et à J+30/60 (par strate) ; région à 50 % entre 35 et 65 %. Intervalles par bootstrap sur les objets. Résultat publié quel qu'il soit, avec le mot « réfuté » ou « corroboré » (jamais « validé »).",
+  "O2_apophis_2029": "Ajustement sur toutes les observations avec Yarkovsky (A2, accélération transverse en 1/r²) comme 7e paramètre ; distance au centre de la Terre et instant du périgée du 13/04/2029 scellés par SHA-256 ; jugés contre les mesures de 2029, pas contre le JPL.",
+  "O3_porte_synthetique": "Banc synthétique (vérité tirée de l'a priori, angles de la vraie nuit, bruit 0,5″) avec la méthode GRILLE : régions à 50 % entre 40 et 60 %, à 95 % entre 88 et 99 %, sur les 32 cas des 20 anciens objets. Si la porte ne passe pas, aucun chiffre réel O1 n'est publié comme résultat.",
+  "budget": "8 heures-agent au total jusqu'au 16/12/2026, puis arrêt (aucune itération 4 sans nouveau go)."
+ },
+ "tirage_O1": [
+  "2025 RM1",
+  "2025 RS5",
+  "2025 RY1",
+  "2025 SE4",
+  "2025 SO6",
+  "2025 ST20",
+  "2025 SX21",
+  "2025 SY2",
+  "2025 TR11",
+  "2025 UB3",
+  "2025 UB5",
+  "2025 UQ3",
+  "2025 UQ4",
+  "2025 UT9",
+  "2025 UU3",
+  "2025 UV",
+  "2025 VC5",
+  "2025 VG1",
+  "2025 VH1",
+  "2025 WT3"
+ ]
+}
