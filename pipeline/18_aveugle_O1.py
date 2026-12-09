@@ -22,7 +22,7 @@ for des in tirage:
     lignes = json.load(open(RAW / f"obs_{des.replace(' ', '_')}.json"))[0]['OBS80'].splitlines()
     t = np.array([x[1] for x in o])
     decs = [x for l in lignes if l[12:13] == '*' for x in lire_obs80([l], c.oc)]
-    pre_decouverte = bool(decs) and decs[0][1] - t[0] > 0.5
+    pre_decouverte = bool(decs) and bool(decs[0][1] - t[0] > 0.5)
     for fen in (0.125, 1.0):
         T = time.time()
         try:

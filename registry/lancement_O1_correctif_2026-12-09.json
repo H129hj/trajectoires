@@ -1,0 +1,12 @@
+{
+ "changement": "pre_decouverte converti en booléen Python ; aucune autre ligne modifiée ; méthode et critères inchangés",
+ "date_utc": "2026-12-09T11:27:32+00:00",
+ "empreintes": {
+  "pipeline/18_aveugle_O1.py": "951fb42b4ccceb40e0417da0c99bf2a5f3813aa3091976135b828e1010a486c1",
+  "src/trajectoires/corps_neuf.py": "ffe88832cb0cf9c958868e111c28ffbc6e6349e82ad9c1db1d3a6774a53ef5f5",
+  "src/trajectoires/orbite.py": "7294318b5502b1ec4660c9846254d6dc218cbff6d2833d43a9768a65dee828bf"
+ },
+ "motif": "le premier lancement a planté à l'écriture du premier résultat (booléen numpy non sérialisable dans pre_decouverte) ; aucun rang ni aucune couverture n'a été affiché ni écrit. Seules les observations de 2025 RM1 ont été téléchargées.",
+ "objet": "Correctif du lancement d'O1",
+ "remplace": "registry/lancement_O1_2026-12-09.json (empreinte du script de lancement)"
+}
