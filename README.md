@@ -3,7 +3,7 @@
 Ce dépôt contient une chaîne de détermination d'orbite écrite de zéro, à partir de l'astrométrie brute du Minor Planet Center.
 - Elle est étalonnée sur Apophis, puis appliquée à des géocroiseurs découverts en 2025.
 - L'incertitude est calibrée et le protocole est préenregistré.
-- Projet d'équipe à quatre rôles : chef de projet, architecte, programmeur / data scientist, analyste. Voir [docs/gestion-projet.md](docs/gestion-projet.md).
+- Projet d'équipe : Hugo (architecte, GitHub), Nohan (chef de projet, analyste), Mahmoud (programmeur), Dimitri (data scientist). Tâches faites et à faire par rôle : [docs/gestion-projet.md](docs/gestion-projet.md).
 
 Statuts relus par un audit adversarial le 09/12/2026 ([docs/audit/2026-12-09.md](docs/audit/2026-12-09.md)). Aucun résultat n'est « validé » : il faudrait deux corroborations, une réplication et un tiers.
 
