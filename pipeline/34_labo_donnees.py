@@ -4,7 +4,7 @@
 #   + points et coefficients de la loi de précision.
 # Le balayage rejoue les passes de corps_neuf.grille_adaptative avec ses propres fonctions (mêmes formules), puis la
 # fonction officielle fournit les tirages (même graine). Aucun résultat scellé n'est modifié. Sortie : results/labo.json
-import contextlib, hashlib, io, json, math, sys, time
+import re, contextlib, hashlib, io, json, math, sys, time
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from trajectoires import config, orbite
@@ -160,8 +160,13 @@ def ajustement(o, R, t, L=AJU['L_j']):
     fit = [o[i] for i in idx]; buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
         t2, x, rms = orbite_initiale(fit, R[idx])
-    tous = [float(l.split('rms=')[1].split('"')[0]) for l in buf.getvalue().splitlines() if 'rms=' in l]
-    paquets = [tous[i:i + 6] for i in range(0, len(tous), 6)]          # une racine de Gauss = 6 itérations
+    paquets = []                                                         # une racine de Gauss = un appel à ajuste7, journal it0, it1…
+    for l in buf.getvalue().splitlines():                                # une racine qui diverge s'arrête avant la 6e itération :
+        m = re.search(r' it(\d+): rms=([0-9.eE+-]+)"', l)                # on coupe au retour de it0, pas tous les 6
+        if m:
+            if m.group(1) == '0' or not paquets:
+                paquets.append([])
+            paquets[-1].append(float(m.group(2)))
     rms_it = min(paquets, key=lambda q: abs(q[-1] - rms)) if paquets else []
     orbite.EPS = 0.0
     f = Y.integre7(t2, x[None, :], t[idx].min() - 1, t[idx].max() + 1)
