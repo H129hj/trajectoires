@@ -1,0 +1,36 @@
+{
+ "date_utc": "2026-12-09T15:42:28+00:00",
+ "objet": "Verdict du test de la chaîne image sur quadrants-nuits jamais vus (T12)",
+ "preregistrement": "registry/prereg_test_images_2026-12-09.json",
+ "regle_de_lecture": "pipeline/37_verdict_images.py, version poussée avant les résultats ; la version refactorisée (configs/) rend une sortie identique octet pour octet",
+ "sha256_resultats": "4a9396bdca72d56269e62a481610a64edc194c3940ebbacd44bd0192d778b2b8",
+ "sha256_sortie_regle": "17ef26106a3fe63de7c4d33b58ed91dfb1b141185af8e1540d2f4c1c38f55a9a",
+ "couverture": "6 quadrants-nuits sur 8, 14 poses : 2 quadrants (4 poses) sans résultat, téléchargement IRSA en échec (HTTP 408), avant tout calcul sur leurs pixels",
+ "mesures": {
+  "eligibles": 118,
+  "trouves": 97,
+  "rappel": 0.822,
+  "erreur_mediane_nous": 0.0869,
+  "erreur_mediane_ztf": 0.1764,
+  "paires": 93,
+  "part_paires_gagnees": 0.817,
+  "wilcoxon_p_unilateral": 0.0,
+  "ecart_type_z_gonfle": 2.873,
+  "ic95_bootstrap_quadrants": {
+   "erreur_mediane": [
+    0.0758,
+    0.1111
+   ],
+   "part_gagnees": [
+    0.756,
+    0.859
+   ]
+  }
+ },
+ "H1": "RÉFUTÉE : erreur médiane 0,087″ (IC 95 % par quadrant : 0,076 à 0,111) pour un seuil de 0,08″",
+ "H2": "TENUE : nos positions plus justes que le catalogue ZTF dans 81,7 % des 93 paires (IC 75,6 à 85,9 %), Wilcoxon unilatéral p < 1e-6 ; 0,087″ contre 0,176″",
+ "H3": "RÉFUTÉE : 97 objets trouvés sur 118 éligibles, rappel 82,2 % pour un seuil de 90 %",
+ "H4": "RÉFUTÉE : écart type des résidus normalisés 2,87 après l'inflation de 1,56 apprise sur le développement",
+ "verdict": "la chaîne mesure mieux que le catalogue livré par ZTF sur des champs jamais vus (deux fois plus juste), mais elle est un peu moins juste que sur le développement, elle manque 18 % des objets et son incertitude annoncée reste trop petite d'un facteur ≈ 2,9 : l'inflation apprise sur un seul champ ne se transporte pas",
+ "suite": "diagnostic exploratoire des objets manqués et des résidus extrêmes ; sensibilité en rejouant les 2 quadrants en échec réseau (déclarée comme telle, le verdict ne change pas)"
+}

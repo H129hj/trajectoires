@@ -35,6 +35,7 @@ SCEAUX = {
     "verdict_honnetete_2026-12-09.json": "6c18b1c92a57426ffe5431f1fc938e4cad32b63992dcff149e2ec60046d16299",
     "additif_replication_reprise_2026-12-09.json": "cb81d609c7baea1df2fb2709af20977772aa95d7550112b1a97a41c88964f5aa",
     "verdict_replication_loi_2026-12-09.json": "b372c8fa1dacb519402cb38caf7c151572ad5ac399c032c7cc850bc644f6decb",
+    "verdict_test_images_2026-12-09.json": "ec091c17d668aead61674443f3166d60b8d232736dc6d7f69ddc50ce3d195ad6",
     "prereg_test_images_2026-12-09.json": "5f07081c65ecf0d117338cd6fa1ec694a035ab9726f859cf52c9d2835e605b91",
 }
 

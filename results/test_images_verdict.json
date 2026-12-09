@@ -1,0 +1,67 @@
+{
+ "quadrants_nuits": 6,
+ "poses": 14,
+ "exclus": [
+  {
+   "pose": "20260205143900",
+   "quadrant": [
+    "613",
+    "1",
+    "3"
+   ],
+   "erreur": "HTTP Error 408: 408"
+  },
+  {
+   "pose": "20260205189942",
+   "quadrant": [
+    "613",
+    "1",
+    "3"
+   ],
+   "erreur": "HTTP Error 408: 408"
+  },
+  {
+   "pose": "20251217211875",
+   "quadrant": [
+    "610",
+    "1",
+    "3"
+   ],
+   "erreur": "HTTP Error 408: 408"
+  },
+  {
+   "pose": "20251217339468",
+   "quadrant": [
+    "610",
+    "1",
+    "3"
+   ],
+   "erreur": "HTTP Error 408: 408"
+  }
+ ],
+ "eligibles": 118,
+ "trouves": 97,
+ "rappel": 0.822,
+ "erreur_mediane_nous": 0.0869,
+ "erreur_mediane_ztf": 0.1764,
+ "paires": 93,
+ "part_paires_gagnees": 0.817,
+ "wilcoxon_p_unilateral": 0.0,
+ "ecart_type_z_gonfle": 2.873,
+ "ic95_bootstrap_quadrants": {
+  "erreur_mediane": [
+   0.0758,
+   0.1111
+  ],
+  "part_gagnees": [
+   0.756,
+   0.859
+  ]
+ },
+ "hypotheses": {
+  "H1": "réfutée",
+  "H2": "tenue",
+  "H3": "réfutée",
+  "H4": "réfutée"
+ }
+}
