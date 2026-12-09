@@ -1,0 +1,1646 @@
+{
+ "cibles": [
+  {
+   "test": "O1",
+   "des": "2025 RM1",
+   "fenetre": 0.125,
+   "jours": 1.38,
+   "station": "M28",
+   "partagee": false,
+   "rang": 0.522,
+   "err": 30.511
+  },
+  {
+   "test": "O1",
+   "des": "2025 RM1",
+   "fenetre": 0.125,
+   "jours": 8.8,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.477,
+   "err": 61.726
+  },
+  {
+   "test": "O1",
+   "des": "2025 RM1",
+   "fenetre": 0.125,
+   "jours": 40.7,
+   "station": "309",
+   "partagee": false,
+   "rang": 0.38,
+   "err": 67.563
+  },
+  {
+   "test": "O1",
+   "des": "2025 RM1",
+   "fenetre": 1.0,
+   "jours": 1.6,
+   "station": "Y05",
+   "partagee": true,
+   "rang": 0.826,
+   "err": 0.217
+  },
+  {
+   "test": "O1",
+   "des": "2025 RM1",
+   "fenetre": 1.0,
+   "jours": 8.8,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.861,
+   "err": 0.593
+  },
+  {
+   "test": "O1",
+   "des": "2025 RM1",
+   "fenetre": 1.0,
+   "jours": 40.7,
+   "station": "309",
+   "partagee": false,
+   "rang": 0.853,
+   "err": 0.635
+  },
+  {
+   "test": "O1",
+   "des": "2025 RS5",
+   "fenetre": 0.125,
+   "jours": 1.94,
+   "station": "V00",
+   "partagee": true,
+   "rang": 0.485,
+   "err": 107.643
+  },
+  {
+   "test": "O1",
+   "des": "2025 RS5",
+   "fenetre": 0.125,
+   "jours": 3.93,
+   "station": "F52",
+   "partagee": false,
+   "rang": 0.311,
+   "err": 561.805
+  },
+  {
+   "test": "O1",
+   "des": "2025 RS5",
+   "fenetre": 0.125,
+   "jours": 10.85,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.454,
+   "err": 8582.475
+  },
+  {
+   "test": "O1",
+   "des": "2025 RS5",
+   "fenetre": 0.125,
+   "jours": 38.71,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.867,
+   "err": 8709.614
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 0.125,
+   "jours": 1.93,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.966,
+   "err": 5.727
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 0.125,
+   "jours": 3.95,
+   "station": "734",
+   "partagee": false,
+   "rang": 0.913,
+   "err": 20.845
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 0.125,
+   "jours": 7.99,
+   "station": "H36",
+   "partagee": false,
+   "rang": 0.855,
+   "err": 72.317
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 0.125,
+   "jours": 32.92,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.868,
+   "err": 564.31
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 1.0,
+   "jours": 1.93,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.07,
+   "err": 0.01
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 1.0,
+   "jours": 3.95,
+   "station": "734",
+   "partagee": false,
+   "rang": 0.26,
+   "err": 0.051
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 1.0,
+   "jours": 7.99,
+   "station": "H36",
+   "partagee": false,
+   "rang": 0.168,
+   "err": 0.145
+  },
+  {
+   "test": "O1",
+   "des": "2025 SE4",
+   "fenetre": 1.0,
+   "jours": 32.92,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.048,
+   "err": 1.554
+  },
+  {
+   "test": "O1",
+   "des": "2025 SO6",
+   "fenetre": 0.125,
+   "jours": 9.88,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.0,
+   "err": 972.762
+  },
+  {
+   "test": "O1",
+   "des": "2025 SO6",
+   "fenetre": 0.125,
+   "jours": 35.67,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.855,
+   "err": 3419.919
+  },
+  {
+   "test": "O1",
+   "des": "2025 ST20",
+   "fenetre": 0.125,
+   "jours": 1.05,
+   "station": "X10",
+   "partagee": true,
+   "rang": 0.709,
+   "err": 13.793
+  },
+  {
+   "test": "O1",
+   "des": "2025 ST20",
+   "fenetre": 0.125,
+   "jours": 5.06,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.592,
+   "err": 952.961
+  },
+  {
+   "test": "O1",
+   "des": "2025 ST20",
+   "fenetre": 0.125,
+   "jours": 8.18,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.399,
+   "err": 2641.672
+  },
+  {
+   "test": "O1",
+   "des": "2025 ST20",
+   "fenetre": 0.125,
+   "jours": 36.06,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.942,
+   "err": 6203.414
+  },
+  {
+   "test": "O1",
+   "des": "2025 SX21",
+   "fenetre": 0.125,
+   "jours": 1.21,
+   "station": "T12",
+   "partagee": false,
+   "rang": 0.615,
+   "err": 44.312
+  },
+  {
+   "test": "O1",
+   "des": "2025 SX21",
+   "fenetre": 0.125,
+   "jours": 39.98,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.919,
+   "err": 193.063
+  },
+  {
+   "test": "O1",
+   "des": "2025 SX21",
+   "fenetre": 1.0,
+   "jours": 39.98,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.648,
+   "err": 20.02
+  },
+  {
+   "test": "O1",
+   "des": "2025 TR11",
+   "fenetre": 0.125,
+   "jours": 2.48,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.509,
+   "err": 122.901
+  },
+  {
+   "test": "O1",
+   "des": "2025 TR11",
+   "fenetre": 0.125,
+   "jours": 3.0,
+   "station": "O18",
+   "partagee": true,
+   "rang": 0.435,
+   "err": 139.993
+  },
+  {
+   "test": "O1",
+   "des": "2025 TR11",
+   "fenetre": 0.125,
+   "jours": 8.95,
+   "station": "D29",
+   "partagee": false,
+   "rang": 0.43,
+   "err": 156.886
+  },
+  {
+   "test": "O1",
+   "des": "2025 TR11",
+   "fenetre": 0.125,
+   "jours": 31.87,
+   "station": "D29",
+   "partagee": false,
+   "rang": 0.862,
+   "err": 957.914
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 0.125,
+   "jours": 1.8,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.017,
+   "err": 13.53
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 0.125,
+   "jours": 4.93,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.035,
+   "err": 193.656
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 0.125,
+   "jours": 9.99,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.172,
+   "err": 2307.925
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 0.125,
+   "jours": 37.97,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.794,
+   "err": 6744.188
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 1.0,
+   "jours": 1.8,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.026,
+   "err": 0.306
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 1.0,
+   "jours": 4.93,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.236,
+   "err": 4.303
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 1.0,
+   "jours": 9.99,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.119,
+   "err": 22.601
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB3",
+   "fenetre": 1.0,
+   "jours": 37.97,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.091,
+   "err": 502.55
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB5",
+   "fenetre": 0.125,
+   "jours": 1.83,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.529,
+   "err": 2.574
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB5",
+   "fenetre": 0.125,
+   "jours": 3.93,
+   "station": "291",
+   "partagee": false,
+   "rang": 0.504,
+   "err": 11.016
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB5",
+   "fenetre": 1.0,
+   "jours": 1.83,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.097,
+   "err": 0.071
+  },
+  {
+   "test": "O1",
+   "des": "2025 UB5",
+   "fenetre": 1.0,
+   "jours": 3.93,
+   "station": "291",
+   "partagee": false,
+   "rang": 0.033,
+   "err": 0.444
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ3",
+   "fenetre": 0.125,
+   "jours": 3.98,
+   "station": "V00",
+   "partagee": false,
+   "rang": 0.315,
+   "err": 12.708
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ3",
+   "fenetre": 0.125,
+   "jours": 30.76,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.686,
+   "err": 24.272
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 0.125,
+   "jours": 1.74,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.481,
+   "err": 65.258
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 0.125,
+   "jours": 4.03,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.342,
+   "err": 402.885
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 0.125,
+   "jours": 8.04,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.126,
+   "err": 1545.679
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 0.125,
+   "jours": 30.23,
+   "station": "D29",
+   "partagee": false,
+   "rang": 0.677,
+   "err": 5629.164
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 1.0,
+   "jours": 1.74,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.407,
+   "err": 0.015
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 1.0,
+   "jours": 4.03,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.165,
+   "err": 0.169
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 1.0,
+   "jours": 8.04,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.179,
+   "err": 0.851
+  },
+  {
+   "test": "O1",
+   "des": "2025 UQ4",
+   "fenetre": 1.0,
+   "jours": 30.23,
+   "station": "D29",
+   "partagee": false,
+   "rang": 0.147,
+   "err": 14.998
+  },
+  {
+   "test": "O1",
+   "des": "2025 UT9",
+   "fenetre": 0.125,
+   "jours": 1.03,
+   "station": "H01",
+   "partagee": false,
+   "rang": 0.057,
+   "err": 6.164
+  },
+  {
+   "test": "O1",
+   "des": "2025 UT9",
+   "fenetre": 0.125,
+   "jours": 3.19,
+   "station": "691",
+   "partagee": false,
+   "rang": 0.211,
+   "err": 96.202
+  },
+  {
+   "test": "O1",
+   "des": "2025 UT9",
+   "fenetre": 1.0,
+   "jours": 1.84,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.818,
+   "err": 0.17
+  },
+  {
+   "test": "O1",
+   "des": "2025 UT9",
+   "fenetre": 1.0,
+   "jours": 3.19,
+   "station": "691",
+   "partagee": false,
+   "rang": 0.846,
+   "err": 0.801
+  },
+  {
+   "test": "O1",
+   "des": "2025 UU3",
+   "fenetre": 0.125,
+   "jours": 32.63,
+   "station": "204",
+   "partagee": false,
+   "rang": 0.787,
+   "err": 157.498
+  },
+  {
+   "test": "O1",
+   "des": "2025 UV",
+   "fenetre": 0.125,
+   "jours": 1.66,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.66,
+   "err": 39.927
+  },
+  {
+   "test": "O1",
+   "des": "2025 UV",
+   "fenetre": 0.125,
+   "jours": 30.85,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.688,
+   "err": 4711.58
+  },
+  {
+   "test": "O1",
+   "des": "2025 UV",
+   "fenetre": 1.0,
+   "jours": 1.66,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.988,
+   "err": 0.19
+  },
+  {
+   "test": "O1",
+   "des": "2025 UV",
+   "fenetre": 1.0,
+   "jours": 30.85,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.998,
+   "err": 78.266
+  },
+  {
+   "test": "O1",
+   "des": "2025 VH1",
+   "fenetre": 1.0,
+   "jours": 1.98,
+   "station": "U68",
+   "partagee": false,
+   "rang": 0.969,
+   "err": 0.782
+  },
+  {
+   "test": "O1",
+   "des": "2025 VH1",
+   "fenetre": 1.0,
+   "jours": 7.05,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.979,
+   "err": 10.684
+  },
+  {
+   "test": "O1",
+   "des": "2025 VH1",
+   "fenetre": 1.0,
+   "jours": 31.0,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.979,
+   "err": 38.365
+  },
+  {
+   "test": "O1",
+   "des": "2025 WT3",
+   "fenetre": 0.125,
+   "jours": 30.88,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.916,
+   "err": 365.277
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RG5",
+   "fenetre": 0.125,
+   "jours": 1.84,
+   "station": "673",
+   "partagee": false,
+   "rang": 0.293,
+   "err": 6.6
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RG5",
+   "fenetre": 0.125,
+   "jours": 7.92,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.147,
+   "err": 284.737
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RG5",
+   "fenetre": 0.125,
+   "jours": 32.79,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.846,
+   "err": 574.066
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RG5",
+   "fenetre": 1.0,
+   "jours": 1.84,
+   "station": "673",
+   "partagee": false,
+   "rang": 0.745,
+   "err": 0.436
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RG5",
+   "fenetre": 1.0,
+   "jours": 7.92,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.792,
+   "err": 15.929
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RG5",
+   "fenetre": 1.0,
+   "jours": 32.79,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.828,
+   "err": 567.697
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 0.125,
+   "jours": 1.39,
+   "station": "Q62",
+   "partagee": false,
+   "rang": 0.716,
+   "err": 4.556
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 0.125,
+   "jours": 3.01,
+   "station": "W68",
+   "partagee": true,
+   "rang": 0.82,
+   "err": 24.415
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 0.125,
+   "jours": 7.96,
+   "station": "W68",
+   "partagee": true,
+   "rang": 0.872,
+   "err": 186.844
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 0.125,
+   "jours": 31.85,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.887,
+   "err": 1602.302
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 1.0,
+   "jours": 1.68,
+   "station": "L81",
+   "partagee": false,
+   "rang": 0.059,
+   "err": 0.006
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 1.0,
+   "jours": 3.01,
+   "station": "W68",
+   "partagee": true,
+   "rang": 0.06,
+   "err": 0.035
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 1.0,
+   "jours": 7.96,
+   "station": "W68",
+   "partagee": true,
+   "rang": 0.0,
+   "err": 0.367
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 RW4",
+   "fenetre": 1.0,
+   "jours": 31.85,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.0,
+   "err": 3.954
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SC42",
+   "fenetre": 0.125,
+   "jours": 1.06,
+   "station": "T14",
+   "partagee": false,
+   "rang": 0.2,
+   "err": 28.109
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SC42",
+   "fenetre": 0.125,
+   "jours": 3.78,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.319,
+   "err": 472.717
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SC42",
+   "fenetre": 0.125,
+   "jours": 40.74,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.684,
+   "err": 5091.862
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SC42",
+   "fenetre": 1.0,
+   "jours": 1.52,
+   "station": "I93",
+   "partagee": false,
+   "rang": 0.328,
+   "err": 0.034
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SC42",
+   "fenetre": 1.0,
+   "jours": 3.78,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.317,
+   "err": 0.525
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SC42",
+   "fenetre": 1.0,
+   "jours": 40.74,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.373,
+   "err": 42.85
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE3",
+   "fenetre": 0.125,
+   "jours": 1.81,
+   "station": "N54",
+   "partagee": false,
+   "rang": 0.199,
+   "err": 216.416
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE3",
+   "fenetre": 0.125,
+   "jours": 4.42,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.008,
+   "err": 731.7
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE3",
+   "fenetre": 0.125,
+   "jours": 11.48,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.547,
+   "err": 2808.164
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE3",
+   "fenetre": 1.0,
+   "jours": 1.81,
+   "station": "N54",
+   "partagee": false,
+   "rang": 0.272,
+   "err": 0.559
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE3",
+   "fenetre": 1.0,
+   "jours": 4.42,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.182,
+   "err": 6.761
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE3",
+   "fenetre": 1.0,
+   "jours": 11.48,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.062,
+   "err": 85.17
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE7",
+   "fenetre": 0.125,
+   "jours": 1.8,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.16,
+   "err": 11.145
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE7",
+   "fenetre": 0.125,
+   "jours": 3.04,
+   "station": "V06",
+   "partagee": false,
+   "rang": 0.217,
+   "err": 19.357
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE7",
+   "fenetre": 0.125,
+   "jours": 7.83,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.466,
+   "err": 32.046
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE7",
+   "fenetre": 1.0,
+   "jours": 1.8,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.347,
+   "err": 0.048
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE7",
+   "fenetre": 1.0,
+   "jours": 3.04,
+   "station": "V06",
+   "partagee": false,
+   "rang": 0.4,
+   "err": 0.216
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SE7",
+   "fenetre": 1.0,
+   "jours": 7.83,
+   "station": "H21",
+   "partagee": true,
+   "rang": 0.422,
+   "err": 0.9
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SK2",
+   "fenetre": 0.125,
+   "jours": 1.47,
+   "station": "L01",
+   "partagee": false,
+   "rang": 0.525,
+   "err": 164.303
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SK2",
+   "fenetre": 0.125,
+   "jours": 9.99,
+   "station": "F51",
+   "partagee": false,
+   "rang": 0.0,
+   "err": 6219.457
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SK2",
+   "fenetre": 0.125,
+   "jours": 30.92,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.848,
+   "err": 8326.216
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SK2",
+   "fenetre": 1.0,
+   "jours": 9.99,
+   "station": "F51",
+   "partagee": true,
+   "rang": 0.007,
+   "err": 0.634
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SK2",
+   "fenetre": 1.0,
+   "jours": 30.92,
+   "station": "F52",
+   "partagee": true,
+   "rang": 0.013,
+   "err": 8.327
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 0.125,
+   "jours": 1.81,
+   "station": "M49",
+   "partagee": false,
+   "rang": 0.052,
+   "err": 116.123
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 0.125,
+   "jours": 5.4,
+   "station": "T12",
+   "partagee": false,
+   "rang": 0.138,
+   "err": 863.966
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 0.125,
+   "jours": 8.09,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.257,
+   "err": 1235.137
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 0.125,
+   "jours": 34.24,
+   "station": "T12",
+   "partagee": false,
+   "rang": 0.369,
+   "err": 1919.689
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 1.0,
+   "jours": 1.81,
+   "station": "M49",
+   "partagee": false,
+   "rang": 0.966,
+   "err": 0.203
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 1.0,
+   "jours": 5.4,
+   "station": "T12",
+   "partagee": false,
+   "rang": 0.984,
+   "err": 1.637
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 1.0,
+   "jours": 8.09,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.986,
+   "err": 2.635
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SM",
+   "fenetre": 1.0,
+   "jours": 34.24,
+   "station": "T12",
+   "partagee": false,
+   "rang": 0.986,
+   "err": 6.03
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SS1",
+   "fenetre": 0.125,
+   "jours": 1.07,
+   "station": "T14",
+   "partagee": false,
+   "rang": 0.347,
+   "err": 12.671
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SS1",
+   "fenetre": 0.125,
+   "jours": 7.91,
+   "station": "673",
+   "partagee": false,
+   "rang": 0.721,
+   "err": 206.153
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 SS1",
+   "fenetre": 0.125,
+   "jours": 31.92,
+   "station": "V00",
+   "partagee": false,
+   "rang": 0.754,
+   "err": 738.535
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TD12",
+   "fenetre": 0.125,
+   "jours": 1.54,
+   "station": "L01",
+   "partagee": false,
+   "rang": 0.308,
+   "err": 18.926
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TD12",
+   "fenetre": 0.125,
+   "jours": 7.74,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.201,
+   "err": 629.088
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TD12",
+   "fenetre": 0.125,
+   "jours": 40.83,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.841,
+   "err": 4870.649
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TD12",
+   "fenetre": 1.0,
+   "jours": 1.54,
+   "station": "L01",
+   "partagee": false,
+   "rang": 0.092,
+   "err": 0.009
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TD12",
+   "fenetre": 1.0,
+   "jours": 7.74,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.08,
+   "err": 0.462
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TD12",
+   "fenetre": 1.0,
+   "jours": 40.83,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.022,
+   "err": 37.351
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TT2",
+   "fenetre": 0.125,
+   "jours": 1.63,
+   "station": "J95",
+   "partagee": false,
+   "rang": 0.489,
+   "err": 147.301
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TT2",
+   "fenetre": 0.125,
+   "jours": 8.73,
+   "station": "L34",
+   "partagee": false,
+   "rang": 0.0,
+   "err": 1655.384
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TT2",
+   "fenetre": 0.125,
+   "jours": 32.0,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.926,
+   "err": 4285.871
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TT2",
+   "fenetre": 1.0,
+   "jours": 1.63,
+   "station": "J95",
+   "partagee": false,
+   "rang": 0.757,
+   "err": 0.019
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TT2",
+   "fenetre": 1.0,
+   "jours": 8.73,
+   "station": "L34",
+   "partagee": false,
+   "rang": 0.155,
+   "err": 1.848
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TT2",
+   "fenetre": 1.0,
+   "jours": 32.0,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.412,
+   "err": 112.111
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TZ",
+   "fenetre": 0.125,
+   "jours": 2.05,
+   "station": "291",
+   "partagee": true,
+   "rang": 0.329,
+   "err": 2.44
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TZ",
+   "fenetre": 0.125,
+   "jours": 35.81,
+   "station": "290",
+   "partagee": false,
+   "rang": 0.69,
+   "err": 130.779
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TZ",
+   "fenetre": 1.0,
+   "jours": 2.05,
+   "station": "291",
+   "partagee": true,
+   "rang": 0.684,
+   "err": 0.386
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 TZ",
+   "fenetre": 1.0,
+   "jours": 35.81,
+   "station": "290",
+   "partagee": false,
+   "rang": 0.883,
+   "err": 237.936
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 0.125,
+   "jours": 1.69,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.668,
+   "err": 3.001
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 0.125,
+   "jours": 4.95,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.61,
+   "err": 75.036
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 0.125,
+   "jours": 8.98,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.566,
+   "err": 329.219
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 0.125,
+   "jours": 36.87,
+   "station": "F51",
+   "partagee": true,
+   "rang": 0.304,
+   "err": 2288.673
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 1.0,
+   "jours": 1.69,
+   "station": "807",
+   "partagee": true,
+   "rang": 0.093,
+   "err": 0.017
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 1.0,
+   "jours": 4.95,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.121,
+   "err": 0.246
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 1.0,
+   "jours": 8.98,
+   "station": "I52",
+   "partagee": true,
+   "rang": 0.156,
+   "err": 0.772
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UA4",
+   "fenetre": 1.0,
+   "jours": 36.87,
+   "station": "F51",
+   "partagee": true,
+   "rang": 0.07,
+   "err": 5.327
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UW7",
+   "fenetre": 0.125,
+   "jours": 1.0,
+   "station": "I41",
+   "partagee": true,
+   "rang": 0.437,
+   "err": 48.887
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UW7",
+   "fenetre": 0.125,
+   "jours": 3.01,
+   "station": "I41",
+   "partagee": true,
+   "rang": 0.421,
+   "err": 72.397
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UW7",
+   "fenetre": 0.125,
+   "jours": 32.87,
+   "station": "V06",
+   "partagee": false,
+   "rang": 0.835,
+   "err": 1230.425
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UX6",
+   "fenetre": 0.125,
+   "jours": 1.01,
+   "station": "X74",
+   "partagee": true,
+   "rang": 0.491,
+   "err": 33.653
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UX6",
+   "fenetre": 0.125,
+   "jours": 3.92,
+   "station": "X74",
+   "partagee": true,
+   "rang": 0.799,
+   "err": 205.118
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UX6",
+   "fenetre": 0.125,
+   "jours": 33.11,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.808,
+   "err": 1910.677
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UX6",
+   "fenetre": 1.0,
+   "jours": 1.82,
+   "station": "M21",
+   "partagee": false,
+   "rang": 0.038,
+   "err": 0.048
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UX6",
+   "fenetre": 1.0,
+   "jours": 3.92,
+   "station": "X74",
+   "partagee": true,
+   "rang": 0.013,
+   "err": 0.27
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UX6",
+   "fenetre": 1.0,
+   "jours": 33.11,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.005,
+   "err": 2.78
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UZ4",
+   "fenetre": 0.125,
+   "jours": 2.13,
+   "station": "T05",
+   "partagee": false,
+   "rang": 0.765,
+   "err": 116.576
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UZ4",
+   "fenetre": 0.125,
+   "jours": 3.01,
+   "station": "G96",
+   "partagee": false,
+   "rang": 0.766,
+   "err": 199.644
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 UZ4",
+   "fenetre": 0.125,
+   "jours": 7.68,
+   "station": "033",
+   "partagee": false,
+   "rang": 0.77,
+   "err": 644.271
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VF1",
+   "fenetre": 1.0,
+   "jours": 1.86,
+   "station": "U68",
+   "partagee": false,
+   "rang": 0.495,
+   "err": 0.28
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VF1",
+   "fenetre": 1.0,
+   "jours": 5.49,
+   "station": "033",
+   "partagee": false,
+   "rang": 0.498,
+   "err": 4.11
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VF1",
+   "fenetre": 1.0,
+   "jours": 33.22,
+   "station": "I52",
+   "partagee": false,
+   "rang": 0.507,
+   "err": 50.78
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 0.125,
+   "jours": 1.81,
+   "station": "H21",
+   "partagee": false,
+   "rang": 0.616,
+   "err": 57.246
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 0.125,
+   "jours": 3.79,
+   "station": "695",
+   "partagee": false,
+   "rang": 0.363,
+   "err": 213.526
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 0.125,
+   "jours": 7.89,
+   "station": "691",
+   "partagee": false,
+   "rang": 0.132,
+   "err": 682.727
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 0.125,
+   "jours": 37.68,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.782,
+   "err": 4065.269
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 1.0,
+   "jours": 1.81,
+   "station": "H21",
+   "partagee": true,
+   "rang": 0.458,
+   "err": 0.119
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 1.0,
+   "jours": 3.79,
+   "station": "695",
+   "partagee": false,
+   "rang": 0.502,
+   "err": 0.828
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 1.0,
+   "jours": 7.89,
+   "station": "691",
+   "partagee": false,
+   "rang": 0.521,
+   "err": 4.396
+  },
+  {
+   "test": "O1bis",
+   "des": "2025 VQ1",
+   "fenetre": 1.0,
+   "jours": 37.68,
+   "station": "807",
+   "partagee": false,
+   "rang": 0.626,
+   "err": 101.033
+  }
+ ],
+ "synthese": {
+  "3h partagee": {
+   "n": 15,
+   "objets": 12,
+   "couv95": 1.0,
+   "couv50": 0.6,
+   "err_med_arcmin": 139.99
+  },
+  "3h independante": {
+   "n": 77,
+   "objets": 31,
+   "couv95": 0.987,
+   "couv50": 0.455,
+   "err_med_arcmin": 206.15
+  },
+  "24h partagee": {
+   "n": 28,
+   "objets": 17,
+   "couv95": 0.893,
+   "couv50": 0.75,
+   "err_med_arcmin": 0.55
+  },
+  "24h independante": {
+   "n": 41,
+   "objets": 20,
+   "couv95": 0.854,
+   "couv50": 0.561,
+   "err_med_arcmin": 0.8
+  },
+  "3h ecart_couv95_points": 1.3,
+  "24h ecart_couv95_points": 3.9
+ }
+}

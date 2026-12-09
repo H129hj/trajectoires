@@ -24,6 +24,7 @@ SCEAUX = {
     "prereg_loi_precision_2026-12-09.json": "6d003e2afb379728baa21e1732b51d92d837d0504ac221e8fa780ae92dd2c3aa",
     "prereg_honnetete_2026-12-09.json": "e648614c9c0f7cb27d4ad08a2b245a6cb07202137f2b6beedf4439a4adec142b",
     "prereg_verite_independante_2026-12-09.json": "210af271fdf40b2003f694e3a7ea6a308aed70f65df8e590c9ceaf0246a86fd5",
+    "verdict_verite_independante_2026-12-09.json": "b1f472ada01de0b5166a1365c11089c61ddc9ec4808b492f503219a961912eac",
     "additif_audit_2026-12-09.json": "c4a80b7485a6552b4b8cba9149b02fd756ca785323e1c0f69751a3705e69aece",
 }
 

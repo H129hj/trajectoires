@@ -1,0 +1,39 @@
+{
+ "date_utc": "2026-12-09T13:36:39+00:00",
+ "objet": "Verdict T3 : indépendance de la vérité (O1, O1-bis)",
+ "observation_non_prevue": "le cœur à 50 % est plus souvent atteint quand la station de vérité est déjà dans la nuit (3 h : 60 % contre 45,5 % ; 24 h : 75 % contre 56,1 %) et l'erreur médiane est plus faible (24 h : 0,55′ contre 0,80′). Sens attendu d'une erreur partagée ; non testé par le critère, à confirmer sur un tirage neuf",
+ "sha256_resultats": "9cc9018dfe6f47a5acabee0dece7b52c09a0b6b476183cb6a6a6e62587091e9c",
+ "synthese": {
+  "24h ecart_couv95_points": 3.9,
+  "24h independante": {
+   "couv50": 0.561,
+   "couv95": 0.854,
+   "err_med_arcmin": 0.8,
+   "n": 41,
+   "objets": 20
+  },
+  "24h partagee": {
+   "couv50": 0.75,
+   "couv95": 0.893,
+   "err_med_arcmin": 0.55,
+   "n": 28,
+   "objets": 17
+  },
+  "3h ecart_couv95_points": 1.3,
+  "3h independante": {
+   "couv50": 0.455,
+   "couv95": 0.987,
+   "err_med_arcmin": 206.15,
+   "n": 77,
+   "objets": 31
+  },
+  "3h partagee": {
+   "couv50": 0.6,
+   "couv95": 1.0,
+   "err_med_arcmin": 139.99,
+   "n": 15,
+   "objets": 12
+  }
+ },
+ "verdict": "vérité jugée indépendante selon le critère : écart de couverture à 95 % de 1,3 point (3 h) et 3,9 points (24 h), sous 10"
+}
