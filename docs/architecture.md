@@ -105,6 +105,7 @@ flowchart TB
     cn["<b>corps_neuf</b> 🔒<br/>attribuable, région admissible,<br/>grille, rang de la vérité"]
     cn2["<b>corps_neuf_it2</b><br/>itération 2 (MCMC), archivée"]
     cn5["<b>corps_neuf5</b><br/>itération 5 : biais par<br/>station et par nuit"]
+    ini["<b>initial</b><br/>orbite de départ par Gauss,<br/>téléchargement MPC sûr"]
 
     orbite --> chemins
     ajuste --> orbite
@@ -115,6 +116,8 @@ flowchart TB
     cn2 --> orbite
     cn5 --> cn
     cn5 --> orbite
+    ini --> orbite
+    ini --> yark
 
     deps[["numpy · scipy · jplephem · sympy"]]
     orbite -.-> deps
@@ -127,7 +130,7 @@ flowchart TB
     classDef lib fill:#6b6b6b,stroke:#3d3d3d,color:#ffffff
     class chemins base
     class orbite moteur
-    class ajuste,yark,cn2,cn5 methode
+    class ajuste,yark,cn2,cn5,ini methode
     class cn gele
     class deps lib
 ```

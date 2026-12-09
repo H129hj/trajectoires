@@ -64,6 +64,7 @@ Chaque sous-problème (SP) est assez petit pour un test. La colonne « Preuve »
 | 3.1 | Solutions multiples de Gauss | ✅ | groupe S₈ prouvé (`docs/preuves/E6.md`) |
 | 3.2 | Région admissible (lié au Soleil, pas satellite) | ✅ | `tests/test_admissible.py` |
 | 3.3 | Densité des solutions sur la fibre (ρ, ρ̇) | 🟡 | grille adaptative ; erreur de 3 σ sur ρ̇ à 24 h (M8) |
+| 3.6 | Orbite de départ quand l'arc s'allonge sans mesure nouvelle | ✅ | `src/trajectoires/initial.py` : Gauss sur trois mesures espacées ; 2025 UF10 converge (test `test_initial.py`) ; les pipelines gelés 26 et 28 gardent le défaut, déclaré (additif T1) |
 | 3.4 | Choix du point publié | 🟡 | à 3 h, la méthode naïve gagne 76 à 78 % du temps (M10) |
 | 3.5 | Apport de la magnitude pour borner la distance | ❌ | magnitudes présentes à 94 %, jamais utilisées |
 
