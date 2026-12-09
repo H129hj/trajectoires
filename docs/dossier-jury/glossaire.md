@@ -904,7 +904,7 @@ Un ordinateur ne tire pas vraiment au hasard : il suit une recette lancée par u
 
 ### IC95 (intervalle à 95 %)
 
-**En bref :** Une fourchette qui contient la vraie valeur 95 fois sur 100.
+**En bref :** Une fourchette tirée d’une méthode qui contient la vraie valeur 95 fois sur 100.
 
 C’est une fourchette calculée, pas une garantie. Plus elle est étroite, plus on est sûr.
 

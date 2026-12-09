@@ -1856,7 +1856,7 @@
    "terme": "IC95 (intervalle à 95 %)",
    "symbole": "",
    "theme": "stats",
-   "court": "Une fourchette qui contient la vraie valeur 95 fois sur 100.",
+   "court": "Une fourchette tirée d’une méthode qui contient la vraie valeur 95 fois sur 100.",
    "debutant": "C’est une fourchette calculée, pas une garantie. Plus elle est étroite, plus on est sûr.",
    "analogie": "La marge d’erreur d’un sondage.",
    "precis": "Intervalle de confiance : couvre le paramètre vrai dans 95 % des répétitions de l’expérience.",
