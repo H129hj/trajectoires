@@ -1,0 +1,70 @@
+{
+  "objet": "Tournoi des algorithmes d'orbite : 8 candidats sur une nuit (tâche A), 5 estimateurs d'incertitude sur plusieurs nuits (tâche B), mêmes cas pour tous, objets d'APPRENTISSAGE seulement",
+  "prereg_objets": "registry/prereg_loi_precision_2026-12-09.json",
+  "objets": {
+    "cle_registre": "objets_apprentissage",
+    "n": 15,
+    "graine_tirage": 20261209,
+    "eligibilite": {
+      "mesures_3h_min": 3,
+      "mesures_24h_min": 6,
+      "horizons_3h_min": 3,
+      "plus_de_mesures_a_8j_qu_a_24h": true
+    },
+    "note": "L'éligibilité ne regarde que la disponibilité des mesures (jamais un résultat). Parmi les éligibles triés par désignation, tirage sans remise avec la graine ci-dessus."
+  },
+  "processus": 6,
+  "graine": "graine(des) = int(sha256(des)[:8], 16), comme pipeline/26 ; chaque méthode repart de cette graine : résultat indépendant de l'ordre, du parallélisme et des autres méthodes",
+  "sigma_plancher_arcsec": 0.5,
+  "tache_A": {
+    "fenetres_j": [0.125, 1.0],
+    "horizons_j": [1, 3, 7, 30],
+    "marge_apres_fenetre_j": 0.5,
+    "tolerance_horizon": {"facteur": 1.5, "ajout_j": 1.0},
+    "regle_cibles": "pour chaque horizon h, la première mesure réelle à t >= t0 + max(h, fenetre + marge) et t < t0 + facteur*h + ajout (règle de corps_neuf.teste3) ; un doublon est compté une fois",
+    "temps_max_methode_s": 900,
+    "dc": {"iters": 6},
+    "mc": {"n_va": 1000, "plage_helio_ua": [0.02, 100.0]},
+    "lov": {"n_va": 1000, "sigma_max": 3.0, "n_par_cote": 15, "portee_max_ua": 3.0, "n_corr": 3},
+    "propagation": {"eps_ua": 2e-5, "rtol": 1e-9},
+    "grille": {"sous_echantillon": 300},
+    "variantes_ablation": {
+      "grille_1zoom": {"zooms_max": 1},
+      "grille_sig025": {"sig0": 0.25},
+      "grille_sig100": {"sig0": 1.0}
+    },
+    "niveaux": [0.5, 0.95]
+  },
+  "tache_B": {
+    "durees_j": [2, 4, 8],
+    "classes_horizon_j": [[0.5, 2], [2, 7], [7, 30], [30, 100], [100, 1000000000.0]],
+    "marge_apres_arc_j": 0.5,
+    "bootstrap_blocs": 1000,
+    "iters_ajustement": 6,
+    "temps_max_cas_s": 900
+  },
+  "statistiques": {
+    "bootstrap_objets": 5000,
+    "graine_bootstrap": 20261210,
+    "niveau_ic": 0.95,
+    "test_apparie": "Wilcoxon (signed-rank, deux côtés, scipy) sur les paires d'objets",
+    "correction": "Holm, une famille par tableau (fenêtre ou durée L) et par métrique"
+  },
+  "regle_gagnant": {
+    "A": "Parmi les méthodes qui annoncent une région, éligibles si (i) taux d'échec <= 0,10 et (ii) couverture à 95 % >= 0,90 dans CHACUNE des deux fenêtres, tous horizons confondus ; le gagnant est l'éligible de plus petite taille médiane de région à 95 % (moyenne des deux fenêtres des médianes), l'erreur médiane du centre départageant les ex aequo à 10 % près. Le meilleur centre seul (toutes méthodes) est donné à part.",
+    "B": "Éligibles : couverture à 95 % >= 0,90 pour CHAQUE durée L, tous horizons confondus ; le gagnant est celui de plus petit NLL médian par objet (score propre : ½(d² + ln det S)), moyenné sur les durées. Si aucun n'est éligible, celui de plus haute couverture minimale."
+  },
+  "ablation": {
+    "sur": "grille",
+    "facteurs": [
+      "propagation non linéaire (candidat 4 contre 5)",
+      "a priori physique d'admissibilité (5 contre 5 admissible, 6 contre 6 admissible)",
+      "zoom adaptatif (grille contre grille_1zoom)",
+      "niveau de bruit a priori sig0 (grille_sig025, grille, grille_sig100)",
+      "erreurs systématiques station × nuit (grille_systematique, corps_neuf5)",
+      "taille du nuage (1200 contre 300 points)",
+      "bruit de la mesure de vérité (rang avec et sans bruit)",
+      "centre : nominal seul contre centre du nuage"
+    ]
+  }
+}

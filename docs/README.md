@@ -10,6 +10,7 @@
 | [architecture.md](architecture.md) | schémas C4, arborescence, protocole de scellement |
 | [audit/2026-12-09.md](audit/2026-12-09.md) | audit adversarial extérieur et réponses |
 | [Spécification](https://claude.ai/artifact/LJPpvt8fmUp6AvjsMwNtbT) | définitions, périmètre, données, chaîne, méthode, protocole, objectifs O1 à O7, énoncés E1 à E6, risques, feuille de route |
+| [tournoi.md](tournoi.md) | tournoi des algorithmes d'orbite sur les mêmes cas, gagnants et ablation |
 | [decouvertes.md](decouvertes.md) | découvertes astronomiques et de méthode, avec preuve et statut |
 | [preuves/E6.md](preuves/E6.md) | preuve que l'équation de Lagrange a pour groupe de Galois S₈ (relue, O7) |
 | [decisions.md](decisions.md) | journal des décisions de méthode, avec motif mesuré |
