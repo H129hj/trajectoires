@@ -65,5 +65,7 @@ docs/              rapport, pipeline, architecture, décisions, découvertes, au
 - [Spécification](https://claude.ai/artifact/LJPpvt8fmUp6AvjsMwNtbT)
 - [Deck d'oral](https://claude.ai/artifact/JfecqqXq8wJazP4pwNMCjJ)
 - [Dossier](https://claude.ai/artifact/R9296CLMwhfUMZGqZAakAK)
+- [Laboratoire](https://claude.ai/artifact/Q6rCjmQpLd1aAZuuKMm7xe) : le projet expliqué pas à pas, en 8 chapitres, pour un débutant
+- [Dossier du jury](docs/dossier-jury/README.md) : 134 fiches de preuve (formule, calcul pas à pas, algorithme et alternatives, code, test, sceau, limites, questions), glossaire de 129 termes, écarts relevés
 - [docs/](docs/README.md)
 - [CONTRIBUTING.md](CONTRIBUTING.md) : workflow git d'équipe

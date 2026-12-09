@@ -1,0 +1,46 @@
+{
+ "corriges_le_09_12": [
+  {
+   "ou": "chapitre 4, objet 2025 UV",
+   "avant": "quatre fois 0,427″ en 4 tours",
+   "apres": "14,9″ → 0,84″ → 0,427″ en 6 tours",
+   "comment": "pipeline/34 découpait le journal d'ajustement par paquets de 6 lignes ; il coupe maintenant à chaque nouvelle racine de Gauss (commit 1065e82)"
+  },
+  {
+   "ou": "chapitre 8, comparaison des modèles",
+   "avant": "la loi v2 figée « n'a rien appris de ces données » et « reste la meilleure sous tous les schémas »",
+   "apres": "la v2 a été apprise sur 60 des 179 objets ; jugés équitablement sur les 119 objets qu'elle n'a jamais vus, avec intervalle à 95 % par objet, aucun modèle ne gagne dans le temps ; la v2 gagne en extrapolation (0,40 contre 1,01 pour le boosting)",
+   "comment": "pipeline/44 juge tous les modèles sur les deux sous-ensembles (results/cross_contre_temps.json, clé schemas_hors_apprentissage_v2, avec ic95) (commit 4b42083)"
+  },
+  {
+   "ou": "chapitre 7, Cindygraber",
+   "avant": "« 6 mesures pour 6 paramètres, aucun degré de liberté »",
+   "apres": "6 positions = 12 coordonnées pour 6 paramètres : 6 degrés de liberté",
+   "comment": "docs/chaine-images.md corrigé"
+  },
+  {
+   "ou": "chapitre 7, cause des exclusions",
+   "avant": "« le goulot est la cadence de ZTF »",
+   "apres": "la cadence ET des pannes HTTP 503 par pose, rangées en « non trouvée » sans reprise (1995 UX5, 1989 KF)",
+   "comment": "additif scellé registry/additif_corrections_2026-12-09.json"
+  },
+  {
+   "ou": "chapitre 6, quadrants en échec",
+   "avant": "« avant tout calcul sur leurs pixels »",
+   "apres": "détection et calibration avaient tourné ; aucun résultat lu, la sélection ne change pas",
+   "comment": "même additif scellé"
+  },
+  {
+   "ou": "chapitre 8, calibration",
+   "avant": "« d'une nuit à l'autre », « cent fois pire »",
+   "apres": "d'une pose à l'autre (4 paires d'une autre nuit, 2 de la même nuit ; même résultat restreint aux 4), 186 fois pire",
+   "comment": "docs/cross-contre-temps.md corrigé"
+  },
+  {
+   "ou": "chapitre 7, médiane de Cindygraber",
+   "avant": "28,1″ contre 130″ (médiane mal calculée pour un nombre pair de valeurs)",
+   "apres": "26,6″ contre 123″",
+   "comment": "corrigé dans la page (refonte débutant)"
+  }
+ ]
+}

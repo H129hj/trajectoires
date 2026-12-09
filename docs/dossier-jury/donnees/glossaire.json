@@ -1,0 +1,2942 @@
+{
+ "themes": [
+  {
+   "id": "ciel",
+   "nom": "Le ciel et ses mesures",
+   "intro": "Où l’on regarde, et avec quelles unités d’angle et de distance."
+  },
+  {
+   "id": "objets",
+   "nom": "Les objets et le mouvement",
+   "intro": "Ce qu’est un astéroïde et ce qui gouverne sa trajectoire."
+  },
+  {
+   "id": "mesures",
+   "nom": "Les mesures et les observatoires",
+   "intro": "Qui mesure, avec quoi, et ce qu’on jette avant de calculer."
+  },
+  {
+   "id": "images",
+   "nom": "Les images du télescope",
+   "intro": "Du pixel à la position dans le ciel."
+  },
+  {
+   "id": "maths",
+   "nom": "Les mathématiques de l’orbite",
+   "intro": "Courbes, exposants, ajustements : les outils de calcul."
+  },
+  {
+   "id": "stats",
+   "nom": "Les statistiques",
+   "intro": "Résumer, mesurer l’incertitude, comparer deux séries."
+  },
+  {
+   "id": "tests",
+   "nom": "Les tests et la prédiction",
+   "intro": "Comment on juge honnêtement une prédiction du futur."
+  },
+  {
+   "id": "rigueur",
+   "nom": "La rigueur scientifique",
+   "intro": "Écrire d’avance, sceller, refaire : ce qui rend un résultat crédible."
+  },
+  {
+   "id": "info",
+   "nom": "L’informatique du projet",
+   "intro": "Les outils et formats que le projet utilise, expliqués sans jargon."
+  }
+ ],
+ "termes": [
+  {
+   "id": "seconde-d-arc",
+   "terme": "seconde d’arc",
+   "symbole": "″",
+   "theme": "ciel",
+   "court": "Un angle minuscule : 1/3 600 de degré.",
+   "debutant": "Pour mesurer une position dans le ciel, on utilise des angles. La seconde d’arc est le plus petit pas qu’on utilise ici : il en faut 3 600 pour faire un degré. Plus l’erreur en secondes d’arc est petite, plus la position est précise.",
+   "analogie": "Une pièce de 2 cm vue à environ 4,1 km sous-tend 1″ (0,02 m ÷ (π/648 000) = 4 125 m).",
+   "precis": "Unité d’angle plane : 1″ = 1/3 600° = π/648 000 rad ≈ 4,85 µrad.",
+   "dans_le_projet": "Presque toutes les erreurs du labo sont en ″ : notre position 0,0869″ contre 0,1764″ pour ZTF (champs jamais vus).",
+   "chapitres": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "degre",
+    "minute-d-arc",
+    "pixel"
+   ],
+   "formes": [
+    "seconde d’arc",
+    "secondes d’arc",
+    "seconde d'arc",
+    "secondes d'arc",
+    "″"
+   ]
+  },
+  {
+   "id": "minute-d-arc",
+   "terme": "minute d’arc",
+   "symbole": "′",
+   "theme": "ciel",
+   "court": "Un angle : 1/60 de degré, soit 60 secondes d’arc.",
+   "debutant": "C’est l’étage au-dessus de la seconde d’arc. 60 secondes d’arc font une minute d’arc, et 60 minutes d’arc font un degré.",
+   "analogie": "La Lune pleine fait environ 30′ de large : un angle que tout le monde peut voir.",
+   "precis": "1′ = 60″ = 1/60°.",
+   "dans_le_projet": "Sert à écrire les grandes erreurs de prédiction : 117″ pour Quintenmatsijs, soit environ 1,95′.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "seconde-d-arc",
+    "degre"
+   ],
+   "formes": [
+    "minute d’arc",
+    "minutes d’arc",
+    "minute d'arc",
+    "minutes d'arc",
+    "′"
+   ]
+  },
+  {
+   "id": "degre",
+   "terme": "degré",
+   "symbole": "°",
+   "theme": "ciel",
+   "court": "L’unité d’angle usuelle : un tour complet fait 360°.",
+   "debutant": "Un angle se mesure en degrés : un tour complet vaut 360°, un angle droit 90°. Pour le ciel, c’est une grande unité : la Lune fait seulement 0,5°.",
+   "analogie": "La Lune pleine ≈ 0,5° ; un poing tendu à bout de bras ≈ 10°.",
+   "precis": "1° = 60′ = 3 600″ = π/180 rad.",
+   "dans_le_projet": "L’ascension droite et la déclinaison sont données en degrés ; le champ de ZTF est de l’ordre du degré.",
+   "chapitres": [
+    1,
+    2
+   ],
+   "voir_aussi": [
+    "seconde-d-arc",
+    "minute-d-arc",
+    "ascension-droite"
+   ],
+   "formes": [
+    "degré",
+    "degrés",
+    "°"
+   ]
+  },
+  {
+   "id": "ciel-position",
+   "terme": "position sur le ciel",
+   "symbole": "",
+   "theme": "ciel",
+   "court": "Deux angles qui repèrent un point sur la voûte céleste.",
+   "debutant": "On ne sait pas d’emblée à quelle distance est un astre ; on sait seulement dans quelle direction il est. Cette direction se donne par deux nombres, comme une adresse sur une sphère.",
+   "analogie": "Comme la latitude et la longitude donnent un point sur Terre sans dire l’altitude.",
+   "precis": "Coordonnées sphériques équatoriales (α, δ) sur la sphère céleste, sans composante radiale.",
+   "dans_le_projet": "Chaque mesure d’astéroïde du labo est un triplet (temps, ascension droite, déclinaison).",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "ascension-droite",
+    "declinaison"
+   ],
+   "formes": [
+    "position sur le ciel",
+    "positions sur le ciel"
+   ]
+  },
+  {
+   "id": "ascension-droite",
+   "terme": "ascension droite",
+   "symbole": "α",
+   "theme": "ciel",
+   "court": "L’équivalent de la longitude, pour un point du ciel.",
+   "debutant": "C’est une des deux coordonnées qui repèrent un astre dans le ciel. Elle va d’est en ouest et se compte ici en degrés, de 0 à 360.",
+   "analogie": "La longitude : elle dit de combien on est tourné autour de l’axe, pas à quelle hauteur.",
+   "precis": "Angle mesuré le long de l’équateur céleste depuis le point vernal, noté α ou RA ; 0°–360° (ou 0 h–24 h).",
+   "dans_le_projet": "Axe horizontal du graphique « Le ciel de l’objet » (chapitre 2).",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "declinaison",
+    "ciel-position"
+   ],
+   "formes": [
+    "ascension droite",
+    "RA"
+   ]
+  },
+  {
+   "id": "declinaison",
+   "terme": "déclinaison",
+   "symbole": "δ",
+   "theme": "ciel",
+   "court": "L’équivalent de la latitude, pour un point du ciel.",
+   "debutant": "L’autre coordonnée du ciel : elle dit à quelle hauteur est l’astre, du sud (négatif) au nord (positif), en degrés.",
+   "analogie": "La latitude : 0° à l’équateur, 90° au pôle.",
+   "precis": "Angle entre la direction de l’astre et le plan de l’équateur céleste, de −90° à +90° ; noté δ ou Dec.",
+   "dans_le_projet": "Axe vertical du graphique du ciel au chapitre 2.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "ascension-droite",
+    "ciel-position"
+   ],
+   "formes": [
+    "déclinaison",
+    "Dec"
+   ]
+  },
+  {
+   "id": "unite-astronomique",
+   "terme": "unité astronomique",
+   "symbole": "UA",
+   "theme": "ciel",
+   "court": "La distance Terre–Soleil : environ 150 millions de km.",
+   "debutant": "Dans le système solaire, les kilomètres donnent des nombres énormes. On compte donc en UA : 1 UA est la distance moyenne entre la Terre et le Soleil. La lumière met environ 8 minutes à la parcourir.",
+   "analogie": "Si la Terre est à 1 pas du Soleil, Jupiter est à 5 pas.",
+   "precis": "1 UA = 149 597 870,7 km exactement (définition de l’UAI, 2012).",
+   "dans_le_projet": "La distance ρ de l’astéroïde se compte en UA et sa vitesse radiale en UA par jour.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "rho",
+    "rhodot"
+   ],
+   "formes": [
+    "unité astronomique",
+    "UA"
+   ]
+  },
+  {
+   "id": "rho",
+   "terme": "distance (ρ)",
+   "symbole": "ρ",
+   "theme": "ciel",
+   "court": "La distance entre la Terre et l’astéroïde, en UA.",
+   "debutant": "La lettre grecque rho (ρ) sert ici à écrire la distance entre nous et l’astéroïde. C’est précisément ce qu’une seule nuit ne permet pas de connaître.",
+   "analogie": "On voit une luciole dans la nuit : on sait dans quelle direction elle est, pas si elle est à 1 m ou à 100 m.",
+   "precis": "Distance topocentrique ou géocentrique selon le contexte ; ici ρ > 0, tracée en échelle logarithmique.",
+   "dans_le_projet": "Axe horizontal du plan distance/vitesse (chapitre 3), souvent incertain d’un facteur de l’ordre de quelques unités.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "rhodot",
+    "fibre"
+   ],
+   "formes": [
+    "ρ",
+    "distance ρ"
+   ]
+  },
+  {
+   "id": "rhodot",
+   "terme": "vitesse radiale (ρ̇)",
+   "symbole": "ρ̇",
+   "theme": "ciel",
+   "court": "La vitesse à laquelle l’astéroïde s’éloigne ou s’approche de nous.",
+   "debutant": "Positive, l’astéroïde s’éloigne ; négative, il s’approche. C’est la seconde inconnue qu’une nuit ne détermine pas, avec la distance.",
+   "analogie": "Un train qui s’éloigne de vous sur une voie rectiligne : sa vitesse radiale est positive.",
+   "precis": "ρ̇ = dρ/dt, composante de la vitesse relative le long de la ligne de visée ; en UA/jour.",
+   "dans_le_projet": "Axe vertical du plan du chapitre 3.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "rho",
+    "fibre"
+   ],
+   "formes": [
+    "ρ̇",
+    "vitesse radiale"
+   ]
+  },
+  {
+   "id": "soleil",
+   "terme": "Soleil",
+   "symbole": "",
+   "theme": "ciel",
+   "court": "L’étoile autour de laquelle tournent les astéroïdes.",
+   "debutant": "Le Soleil concentre presque toute la masse du système solaire. Sa gravité commande la trajectoire des astéroïdes.",
+   "analogie": "Le centre d’un manège autour duquel tout tourne.",
+   "precis": "Étoile de type G2V, 99,86 % de la masse du système solaire ; dominante dans le problème des N corps.",
+   "dans_le_projet": "La page parle d’orbites « autour du Soleil » sans détailler le modèle de force utilisé : non précisé dans la page.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "orbite",
+    "gravitation"
+   ],
+   "formes": [
+    "Soleil"
+   ]
+  },
+  {
+   "id": "gravitation",
+   "terme": "gravitation",
+   "symbole": "",
+   "theme": "ciel",
+   "court": "La force qui attire les masses entre elles.",
+   "debutant": "Le Soleil attire les astéroïdes, qui tombent en permanence vers lui tout en filant de côté : c’est ce qui les fait tourner.",
+   "analogie": "Une pierre attachée à une ficelle qu’on fait tourner.",
+   "precis": "Force newtonienne F = G m₁m₂/r², corrigée en relativité générale pour les calculs de précision.",
+   "dans_le_projet": "Elle est le moteur physique de l’orbite que le labo ajuste ; la page ne détaille pas les corrections utilisées.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "orbite",
+    "probleme-n-corps"
+   ],
+   "formes": [
+    "gravitation",
+    "gravité"
+   ]
+  },
+  {
+   "id": "lumiere-retard",
+   "terme": "temps de lumière",
+   "symbole": "",
+   "theme": "ciel",
+   "court": "Le délai que met la lumière de l’astre pour nous parvenir.",
+   "debutant": "La lumière n’arrive pas instantanément : un astéroïde à 1 UA est vu tel qu’il était il y a environ 8 minutes. Un calcul exact doit en tenir compte.",
+   "analogie": "L’éclair puis le tonnerre : ce qu’on voit est déjà passé.",
+   "precis": "τ = ρ/c ; 1 UA ≈ 499 s. Correction d’aberration planétaire en astrométrie.",
+   "dans_le_projet": "Non mentionné dans la page : non prouvé que la chaîne l’applique ici.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "rho",
+    "unite-astronomique"
+   ],
+   "formes": [
+    "temps de lumière"
+   ]
+  },
+  {
+   "id": "asteroide",
+   "terme": "astéroïde",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Un petit corps rocheux qui tourne autour du Soleil.",
+   "debutant": "Un astéroïde est un caillou de l’espace, de quelques mètres à des centaines de kilomètres. On ne le voit que comme un point lumineux qui bouge d’une nuit à l’autre sur le fond d’étoiles.",
+   "analogie": "Une bille lancée sur une piste immense : tant qu’on voit où elle est, on peut prédire où elle sera.",
+   "precis": "Petit corps du système solaire, sans activité cométaire, de taille < ~1000 km.",
+   "dans_le_projet": "Le projet prédit la position de 179 objets (cellules de la loi : 1 839) et suit 10 astéroïdes jusqu’à la prédiction.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "orbite",
+    "geocroiseur",
+    "ceinture-principale"
+   ],
+   "formes": [
+    "astéroïde",
+    "astéroïdes"
+   ]
+  },
+  {
+   "id": "orbite",
+   "terme": "orbite",
+   "symbole": "",
+   "theme": "objets",
+   "court": "La trajectoire d’un astéroïde autour du Soleil.",
+   "debutant": "Une orbite est le chemin parcouru autour du Soleil. Six nombres suffisent à la décrire complètement : si on les connaît, on peut calculer où sera l’astéroïde à n’importe quelle date.",
+   "analogie": "Une piste de course ovale : on connaît la forme et la vitesse, donc la position du coureur à chaque instant.",
+   "precis": "Solution du problème des deux (ou N) corps, décrite par six éléments (ou un vecteur d’état position-vitesse à une date).",
+   "dans_le_projet": "Le cœur du chapitre 4 : « Avec toutes les nuits, l’orbite colle aux mesures à… près ».",
+   "chapitres": [
+    4,
+    7
+   ],
+   "voir_aussi": [
+    "ellipse",
+    "elements-orbitaux",
+    "ajustement"
+   ],
+   "formes": [
+    "orbite",
+    "orbites"
+   ]
+  },
+  {
+   "id": "ellipse",
+   "terme": "ellipse",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Un ovale : la forme de la plupart des orbites.",
+   "debutant": "Autour du Soleil, un astéroïde ne trace pas un cercle parfait mais un ovale allongé : une ellipse. Plus elle est allongée, plus l’orbite est excentrique.",
+   "analogie": "Un cercle écrasé comme un ballon de rugby vu de dessus.",
+   "precis": "Conique de foyer le Soleil, d’excentricité 0 ≤ e < 1 (1ʳᵉ loi de Kepler).",
+   "dans_le_projet": "Non montrée graphiquement dans la page ; l’orbite n’est utilisée que par ses prédictions.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "orbite",
+    "elements-orbitaux"
+   ],
+   "formes": [
+    "ellipse",
+    "ellipses"
+   ]
+  },
+  {
+   "id": "elements-orbitaux",
+   "terme": "éléments orbitaux",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Les six nombres qui décrivent complètement une orbite.",
+   "debutant": "Pour fixer une orbite il faut dire sa taille, son allongement, son inclinaison, sa rotation et où en est l’astéroïde. Ce sont les six éléments orbitaux.",
+   "analogie": "Six réglages d’un rail de train : longueur, courbure, inclinaison, orientation, point de départ…",
+   "precis": "a, e, i, Ω, ω et M (ou équivalent) ; ou, de façon équivalente, un vecteur 6D position-vitesse.",
+   "dans_le_projet": "Ce sont ces six inconnues que le calcul d’ajustement (chapitre 4) corrige à chaque itération.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "orbite",
+    "ajustement"
+   ],
+   "formes": [
+    "éléments orbitaux"
+   ]
+  },
+  {
+   "id": "ceinture-principale",
+   "terme": "ceinture principale",
+   "symbole": "",
+   "theme": "objets",
+   "court": "La zone entre Mars et Jupiter où vivent la plupart des astéroïdes.",
+   "debutant": "La grande majorité des astéroïdes connus tournent dans une zone située entre Mars et Jupiter, à environ 2 à 3,5 UA du Soleil.",
+   "analogie": "Une autoroute à trois voies où roulent presque tous les cailloux.",
+   "precis": "Population d’astéroïdes de demi-grand axe a ≈ 2,1–3,3 UA, de faible inclinaison.",
+   "dans_le_projet": "La page ne dit pas quelle part des 10 objets tirés au sort y appartient : non vérifié.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "asteroide",
+    "geocroiseur"
+   ],
+   "formes": [
+    "ceinture principale"
+   ]
+  },
+  {
+   "id": "geocroiseur",
+   "terme": "géocroiseur",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Un astéroïde dont l’orbite passe près de celle de la Terre.",
+   "debutant": "Certains astéroïdes s’approchent de la Terre : on les appelle géocroiseurs. Prédire leur trajectoire a un intérêt de surveillance.",
+   "analogie": "Un piéton qui traverse parfois la voie où roule votre voiture.",
+   "precis": "NEO : périhélie q < 1,3 UA.",
+   "dans_le_projet": "La page ne dit pas si un des objets est un géocroiseur ; la motivation générale du projet reste la prédiction.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "asteroide"
+   ],
+   "formes": [
+    "géocroiseur",
+    "géocroiseurs"
+   ]
+  },
+  {
+   "id": "probleme-n-corps",
+   "terme": "problème des N corps",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Calculer le mouvement de plusieurs masses qui s’attirent.",
+   "debutant": "Le Soleil et les planètes tirent tous sur l’astéroïde. Il n’existe pas de formule simple : on avance pas à pas avec un ordinateur.",
+   "analogie": "Prédire une partie de billard où chaque boule attire toutes les autres.",
+   "precis": "Intégration numérique des équations du mouvement de N masses en interaction gravitationnelle ; pas de solution fermée pour N ≥ 3.",
+   "dans_le_projet": "Non détaillé dans la page : le propagateur et les perturbations utilisés ne sont pas décrits.",
+   "chapitres": [
+    4,
+    7
+   ],
+   "voir_aussi": [
+    "gravitation",
+    "ephemeride",
+    "mecanique-celeste"
+   ],
+   "formes": [
+    "problème des N corps",
+    "N corps",
+    "N-corps"
+   ]
+  },
+  {
+   "id": "mecanique-celeste",
+   "terme": "mécanique céleste",
+   "symbole": "",
+   "theme": "objets",
+   "court": "La branche de la physique qui calcule le mouvement des astres.",
+   "debutant": "C’est l’art de prédire où seront planètes et astéroïdes, en appliquant les lois de la gravitation.",
+   "analogie": "Le livre de règles d’un jeu où les planètes sont les pions.",
+   "precis": "Application de la mécanique newtonienne et relativiste aux corps célestes.",
+   "dans_le_projet": "Arrière-plan du chapitre 4 ; la page ne cite pas de référence.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "gravitation",
+    "probleme-n-corps"
+   ],
+   "formes": [
+    "mécanique céleste"
+   ]
+  },
+  {
+   "id": "ephemeride",
+   "terme": "éphéméride",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Un tableau des positions d’un astre à des dates données.",
+   "debutant": "Une éphéméride donne la position calculée d’un astre jour après jour. JPL Horizons en fournit : nous la prenons comme « vérité » pour juger nos prédictions.",
+   "analogie": "L’horaire d’un train : il dit où sera le train à chaque heure.",
+   "precis": "Table de coordonnées d’un corps en fonction du temps, issue d’une intégration numérique ajustée sur les observations.",
+   "dans_le_projet": "Les « erreurs » du labo sont des écarts à l’éphéméride JPL Horizons.",
+   "chapitres": [
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "horizons",
+    "de440"
+   ],
+   "formes": [
+    "éphéméride",
+    "éphémérides"
+   ]
+  },
+  {
+   "id": "de440",
+   "terme": "DE440",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Le modèle de positions des planètes publié par le JPL.",
+   "debutant": "Pour calculer l’attraction des planètes sur un astéroïde, il faut savoir où sont les planètes. DE440 est une table très précise de leurs positions.",
+   "analogie": "L’horaire officiel des planètes.",
+   "precis": "Éphéméride planétaire du JPL (Park et al., 2021), ajustée sur les mesures radar, laser et sondes.",
+   "dans_le_projet": "La page ne cite pas DE440 : on ne peut pas affirmer ici que la chaîne l’utilise (non prouvé dans la page).",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "ephemeride",
+    "horizons"
+   ],
+   "formes": [
+    "DE440",
+    "DE441"
+   ]
+  },
+  {
+   "id": "yarkovsky",
+   "terme": "effet Yarkovsky",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Une très faible poussée due à la chaleur qui s’échappe de l’astéroïde.",
+   "debutant": "Un astéroïde chauffé par le Soleil réémet sa chaleur de façon inégale, ce qui le pousse très légèrement. Sur des années, cela change sa trajectoire.",
+   "analogie": "Une fusée minuscule, dont la poussée est faible mais jamais coupée.",
+   "precis": "Force non gravitationnelle due à la réémission thermique anisotrope ; elle fait dériver le demi-grand axe sur des années (valeurs dépendantes de l’objet).",
+   "dans_le_projet": "Absent de la page : les prédictions de 70 jours au plus ne s’en préoccupent a priori pas ; non vérifié.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "gravitation",
+    "limites-du-modele"
+   ],
+   "formes": [
+    "effet Yarkovsky",
+    "Yarkovsky"
+   ]
+  },
+  {
+   "id": "mpc",
+   "terme": "MPC (Minor Planet Center)",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Le centre qui rassemble toutes les positions d’astéroïdes mesurées.",
+   "debutant": "Les observatoires du monde envoient leurs mesures au MPC. C’est la grande base de référence.",
+   "analogie": "Le registre central où tous les observateurs notent leurs relevés.",
+   "precis": "Centre agréé par l’UAI pour collecter les observations astrométriques des petits corps.",
+   "dans_le_projet": "Référence à battre aux chapitres 6 et 7 ; pour Vaasa, l’orbite nourrie du MPC fait 13,6″ d’erreur contre 33,5″ pour nous.",
+   "chapitres": [
+    2,
+    7
+   ],
+   "voir_aussi": [
+    "station",
+    "observatoire"
+   ],
+   "formes": [
+    "MPC",
+    "Minor Planet Center"
+   ]
+  },
+  {
+   "id": "observatoire",
+   "terme": "observatoire",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Un lieu équipé d’un télescope pour observer le ciel.",
+   "debutant": "Un observatoire est un site, avec un code, qui envoie ses mesures de positions au MPC.",
+   "analogie": "Un poste d’observation dans une course : chacun note les passages.",
+   "precis": "Station astrométrique identifiée par un code MPC à trois caractères.",
+   "dans_le_projet": "Au chapitre 2, on compte les stations d’un objet et la part de mesures de la plus active.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "station",
+    "mpc"
+   ],
+   "formes": [
+    "observatoire",
+    "observatoires"
+   ]
+  },
+  {
+   "id": "station",
+   "terme": "station",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Un observatoire qui envoie ses mesures au MPC, avec un code.",
+   "debutant": "Une station est identifiée par un code. Au chapitre 2, on voit combien de mesures chacune a fournies.",
+   "analogie": "Un guichet parmi d’autres, chacun avec son numéro.",
+   "precis": "Code d’observatoire MPC, associé à des biais et incertitudes propres.",
+   "dans_le_projet": "Le tableau du chapitre 2 donne la part de la station principale pour chaque objet.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "observatoire",
+    "mpc"
+   ],
+   "formes": [
+    "station",
+    "stations"
+   ]
+  },
+  {
+   "id": "ztf",
+   "terme": "ZTF (Zwicky Transient Facility)",
+   "symbole": "",
+   "theme": "images",
+   "court": "Un télescope californien qui photographie le ciel chaque nuit.",
+   "debutant": "ZTF balaie une grande partie du ciel visible à répétition. Ses images contiennent des astéroïdes que nous cherchons à mesurer nous-mêmes.",
+   "analogie": "Une caméra de surveillance qui filme toujours le même ciel.",
+   "precis": "Relevé en champ large de l’observatoire Palomar ; échelle ≈ 1,012″/pixel (constante PX de la page).",
+   "dans_le_projet": "Nos 93 paires comparent notre mesure à celle du catalogue ZTF.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "pixel",
+    "gaia"
+   ],
+   "formes": [
+    "ZTF",
+    "Zwicky Transient Facility"
+   ]
+  },
+  {
+   "id": "gaia",
+   "terme": "Gaia",
+   "symbole": "",
+   "theme": "images",
+   "court": "Un satellite européen qui a cartographié plus d’un milliard d’étoiles.",
+   "debutant": "Gaia a mesuré la position d’étoiles avec une précision énorme. Elles servent de repères pour convertir les pixels en position dans le ciel.",
+   "analogie": "Des bornes kilométriques ultra précises plantées dans le ciel.",
+   "precis": "Mission ESA d’astrométrie ; catalogue de référence (DR3) du repère céleste.",
+   "dans_le_projet": "Étoiles Gaia gardées à l’écart pour mesurer l’erreur de calibration (chapitre 8).",
+   "chapitres": [
+    6,
+    8
+   ],
+   "voir_aussi": [
+    "calibration",
+    "mouvements-propres"
+   ],
+   "formes": [
+    "Gaia"
+   ]
+  },
+  {
+   "id": "horizons",
+   "terme": "JPL Horizons",
+   "symbole": "",
+   "theme": "objets",
+   "court": "Le service de la NASA qui calcule la position exacte d’un astre.",
+   "debutant": "On entre un astéroïde et une date, Horizons donne sa position calculée. Nous l’utilisons comme vérité de référence.",
+   "analogie": "Un GPS du ciel.",
+   "precis": "Service d’éphémérides en ligne du Jet Propulsion Laboratory ; non indépendant d’observations qu’il intègre.",
+   "dans_le_projet": "Toutes les erreurs de position sont des écarts à Horizons, ce qui suppose que sa précision est bien supérieure à nos erreurs.",
+   "chapitres": [
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "ephemeride",
+    "mpc"
+   ],
+   "formes": [
+    "JPL Horizons",
+    "Horizons",
+    "JPL"
+   ]
+  },
+  {
+   "id": "mesure",
+   "terme": "mesure",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Une position relevée à un instant donné.",
+   "debutant": "Une mesure est un triplet : à tel instant, l’astéroïde était à tel endroit du ciel.",
+   "analogie": "Un point marqué sur une carte avec l’heure.",
+   "precis": "Observation astrométrique (t, α, δ) accompagnée d’une incertitude et d’un code station.",
+   "dans_le_projet": "Le chapitre 2 compte les mesures reçues et gardées pour chaque objet.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "station",
+    "nettoyage"
+   ],
+   "formes": [
+    "mesure",
+    "mesures"
+   ]
+  },
+  {
+   "id": "nettoyage",
+   "terme": "nettoyage",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Écarter les mesures douteuses avant de calculer.",
+   "debutant": "Certaines mesures sont fausses : un satellite qui passait, un doublon. On les retire avant l’orbite : mieux vaut en perdre que d’en garder une mauvaise.",
+   "analogie": "Trier les œufs avant la recette.",
+   "precis": "Filtrage a priori (satellites, mobiles, mesures supprimées, quasi-doublons) ; il peut introduire un biais de sélection.",
+   "dans_le_projet": "Le chapitre 2 montre le taux d’écart ; les critères exacts ne sont pas détaillés dans la page.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "quasi-doublon",
+    "mesure"
+   ],
+   "formes": [
+    "nettoyage",
+    "nettoyée",
+    "nettoyées"
+   ]
+  },
+  {
+   "id": "quasi-doublon",
+   "terme": "quasi-doublon",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Deux mesures presque identiques : on n’en garde qu’une.",
+   "debutant": "La même observation peut arriver deux fois. Compter deux fois le même point donnerait trop de poids à cette mesure.",
+   "analogie": "Deux photocopies du même ticket de caisse.",
+   "precis": "Observations de même instant et position quasi identique, dédupliquées avant l’ajustement.",
+   "dans_le_projet": "Un des motifs de rejet listés au chapitre 2.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "nettoyage"
+   ],
+   "formes": [
+    "quasi-doublon",
+    "quasi-doublons"
+   ]
+  },
+  {
+   "id": "satellite-artificiel",
+   "terme": "satellite artificiel",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Un objet fabriqué qui peut passer dans l’image, à ne pas confondre.",
+   "debutant": "Un satellite traverse parfois le champ et ressemble à un astéroïde. Mesure à rejeter.",
+   "analogie": "Un avion qui passe devant la photo d’une étoile filante.",
+   "precis": "Contamination par objets en orbite terrestre, filtrée par leur mouvement apparent rapide.",
+   "dans_le_projet": "Un motif de rejet du chapitre 2.",
+   "chapitres": [
+    2
+   ],
+   "voir_aussi": [
+    "nettoyage"
+   ],
+   "formes": [
+    "satellite artificiel",
+    "satellite artificiels",
+    "satellites artificiel",
+    "satellites artificiels",
+    "satellite",
+    "satellites"
+   ]
+  },
+  {
+   "id": "fenetre-observation",
+   "terme": "fenêtre de la première nuit",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Combien d’heures de la première nuit on utilise.",
+   "debutant": "On peut calculer avec les 3 premières heures ou avec 24 h de mesures. Plus on a de temps, mieux on connaît la distance.",
+   "analogie": "Regarder un coureur 3 minutes ou 30 minutes pour estimer sa vitesse.",
+   "precis": "Troncature de l’arc initial à une durée T₀ (0,125 j ou 1 j).",
+   "dans_le_projet": "Boutons 3 h / 24 h du chapitre 3.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "arc",
+    "fibre"
+   ],
+   "formes": [
+    "fenêtre de la première nuit",
+    "fenêtre"
+   ]
+  },
+  {
+   "id": "arc",
+   "terme": "arc d’observation",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "La durée couverte par les mesures, de la première à la dernière.",
+   "debutant": "Un arc court donne une orbite peu précise ; un arc long la resserre. C’est le facteur n°1 de la précision.",
+   "analogie": "Plus on a vu la balle voler longtemps, mieux on prédit où elle tombe.",
+   "precis": "Intervalle temporel entre première et dernière observation utilisée dans l’ajustement.",
+   "dans_le_projet": "Axe horizontal de la loi de précision (chapitre 5).",
+   "chapitres": [
+    3,
+    4,
+    5
+   ],
+   "voir_aussi": [
+    "horizon",
+    "loi-de-precision"
+   ],
+   "formes": [
+    "arc d’observation",
+    "arc ajusté",
+    "arcs ajusté",
+    "arc de la première nuit",
+    "arcs de la première nuit",
+    "durée observée",
+    "arc long",
+    "arc longs",
+    "arcs long",
+    "arcs longs",
+    "arc plus longs",
+    "arcs plus longs",
+    "arcs d’observation",
+    "arc"
+   ]
+  },
+  {
+   "id": "pixel",
+   "terme": "pixel",
+   "symbole": "",
+   "theme": "images",
+   "court": "Le plus petit carré d’une image numérique.",
+   "debutant": "Une image est une grille de petits carrés, chacun avec une valeur de luminosité. Un pixel de ZTF couvre un peu plus d’une seconde d’arc.",
+   "analogie": "Une case dans une mosaïque.",
+   "precis": "Élément d’échantillonnage de la matrice du capteur ; ≈ 1,012″ chez ZTF.",
+   "dans_le_projet": "Les vignettes du chapitre 6 sont des grilles de pixels ; on mesure à une fraction de pixel.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "centroide",
+    "wcs"
+   ],
+   "formes": [
+    "pixel",
+    "pixels"
+   ]
+  },
+  {
+   "id": "sous-pixel",
+   "terme": "précision sous-pixel",
+   "symbole": "",
+   "theme": "images",
+   "court": "Mesurer une position à moins d’un pixel près.",
+   "debutant": "En regardant comment la lumière se répartit sur plusieurs pixels voisins, on estime un centre plus fin que la taille d’un pixel.",
+   "analogie": "Deviner le milieu d’une tache d’encre sur du papier quadrillé sans pouvoir la placer sur une case unique.",
+   "precis": "Estimation du centroïde par ajustement de la PSF ; la précision dépend du rapport signal sur bruit.",
+   "dans_le_projet": "Notre erreur 0,0869″ vaut environ 0,09 pixel (0,0869/1,012).",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "centroide",
+    "pixel"
+   ],
+   "formes": [
+    "précision sous-pixel",
+    "sous-pixel"
+   ]
+  },
+  {
+   "id": "centroide",
+   "terme": "centroïde",
+   "symbole": "",
+   "theme": "images",
+   "court": "Le centre de la tache lumineuse d’un astre.",
+   "debutant": "Un astre sur l’image est une tache floue. Le centroïde est son centre, calculé avec une précision bien inférieure à un pixel.",
+   "analogie": "Le centre de gravité d’une tache de peinture.",
+   "precis": "Barycentre pondéré par l’intensité ou position du maximum d’un modèle de PSF ajusté.",
+   "dans_le_projet": "Étape « centrer » du chapitre 6.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "pixel",
+    "sous-pixel",
+    "psf"
+   ],
+   "formes": [
+    "centroïde",
+    "centroïdes"
+   ]
+  },
+  {
+   "id": "psf",
+   "terme": "PSF",
+   "symbole": "",
+   "theme": "images",
+   "court": "La forme floue que prend un point lumineux sur l’image.",
+   "debutant": "Même une étoile minuscule apparaît comme une petite tache floue à cause de l’optique et de l’atmosphère.",
+   "analogie": "L’empreinte d’un tampon encreur.",
+   "precis": "Point Spread Function : réponse impulsionnelle du système optique et de l’atmosphère.",
+   "dans_le_projet": "Non détaillée dans la page ; le filtre adapté en dépend.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "filtre-adapte",
+    "seeing"
+   ],
+   "formes": [
+    "PSF"
+   ]
+  },
+  {
+   "id": "seeing",
+   "terme": "seeing",
+   "symbole": "",
+   "theme": "images",
+   "court": "Le flou ajouté par l’atmosphère, en secondes d’arc.",
+   "debutant": "L’air agité fait trembler les étoiles. Plus le seeing est grand, plus les taches sont étalées et plus la mesure est difficile.",
+   "analogie": "Regarder un caillou au fond d’une piscine agitée.",
+   "precis": "Largeur à mi-hauteur de la PSF atmosphérique, typiquement 1″–2″.",
+   "dans_le_projet": "Un facteur d’erreur discuté au chapitre 6 ; sa valeur par pose n’est pas détaillée.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "psf"
+   ],
+   "formes": [
+    "seeing"
+   ]
+  },
+  {
+   "id": "pose",
+   "terme": "pose",
+   "symbole": "",
+   "theme": "images",
+   "court": "Une image prise pendant quelques dizaines de secondes.",
+   "debutant": "Le télescope ouvre l’obturateur le temps d’accumuler assez de lumière : c’est une pose.",
+   "analogie": "Une photo au long temps d’exposition.",
+   "precis": "Exposition individuelle du détecteur ; ZTF utilise des poses de 30 s.",
+   "dans_le_projet": "Les vignettes et le test du chapitre 6 se comptent en poses.",
+   "chapitres": [
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "quadrant",
+    "champ"
+   ],
+   "formes": [
+    "pose",
+    "poses"
+   ]
+  },
+  {
+   "id": "quadrant",
+   "terme": "quadrant",
+   "symbole": "",
+   "theme": "images",
+   "court": "Un quart d’image du télescope.",
+   "debutant": "Le capteur de ZTF est découpé en quadrants. Chaque quadrant d’une nuit sert de champ d’essai.",
+   "analogie": "Un quart de pizza.",
+   "precis": "Sous-division du CCD ; identifiée par un code (champ-CCD-quadrant) et une nuit.",
+   "dans_le_projet": "Le test du chapitre 6 couvre 8 quadrants, dont 2 en échec (erreur HTTP 408).",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "pose",
+    "champ"
+   ],
+   "formes": [
+    "quadrant",
+    "quadrants"
+   ]
+  },
+  {
+   "id": "champ",
+   "terme": "champ",
+   "symbole": "",
+   "theme": "images",
+   "court": "Une zone du ciel couverte par une image.",
+   "debutant": "Un champ « jamais vu » n’a servi ni à régler ni à choisir la méthode : c’est ce qui rend le test honnête.",
+   "analogie": "Une page d’un atlas.",
+   "precis": "Région du ciel couverte par une pointée ; tenir un champ à l’écart sert d’ensemble de test.",
+   "dans_le_projet": "Les 93 paires du test viennent de champs jamais vus.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "quadrant",
+    "ensemble-de-test"
+   ],
+   "formes": [
+    "champ",
+    "champs"
+   ]
+  },
+  {
+   "id": "wcs",
+   "terme": "WCS",
+   "symbole": "",
+   "theme": "images",
+   "court": "La règle livrée avec l’image pour convertir pixels en position du ciel.",
+   "debutant": "Chaque image est accompagnée d’une fonction qui dit « ce pixel correspond à ce point du ciel ». C’est le WCS.",
+   "analogie": "L’échelle d’une carte.",
+   "precis": "World Coordinate System : transformation pixel → coordonnées célestes (projection + distorsion).",
+   "dans_le_projet": "Calibration à reprendre en chapitre 8.",
+   "chapitres": [
+    6,
+    8
+   ],
+   "voir_aussi": [
+    "calibration",
+    "pixel"
+   ],
+   "formes": [
+    "WCS"
+   ]
+  },
+  {
+   "id": "calibration",
+   "terme": "calibration",
+   "symbole": "",
+   "theme": "images",
+   "court": "Régler la correspondance entre pixels et position dans le ciel.",
+   "debutant": "On s’appuie sur des étoiles connues pour calculer la règle qui relie les pixels au ciel.",
+   "analogie": "Caler une règle sur des repères connus.",
+   "precis": "Ajustement d’une solution astrométrique polynomiale sur des étoiles de référence Gaia.",
+   "dans_le_projet": "Chapitre 8 : degré 3, erreur médiane sur étoiles tenues à l’écart ; étape « calibrer » du chapitre 6.",
+   "chapitres": [
+    6,
+    8
+   ],
+   "voir_aussi": [
+    "wcs",
+    "polynome",
+    "mouvements-propres"
+   ],
+   "formes": [
+    "calibration",
+    "calibrer",
+    "astrométrique"
+   ]
+  },
+  {
+   "id": "mouvements-propres",
+   "terme": "mouvements propres",
+   "symbole": "",
+   "theme": "images",
+   "court": "Le lent déplacement des étoiles d’une année à l’autre.",
+   "debutant": "Les étoiles bougent un peu avec les années. Pour s’en servir comme repères précis, il faut corriger ce mouvement.",
+   "analogie": "Des bornes qui glissent de quelques millimètres par an.",
+   "precis": "Dérive angulaire annuelle des étoiles, quantifiée par Gaia en mas/an.",
+   "dans_le_projet": "Entre dans le choix des étoiles de calibration.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "gaia",
+    "calibration"
+   ],
+   "formes": [
+    "mouvements propres"
+   ]
+  },
+  {
+   "id": "detecter",
+   "terme": "détection",
+   "symbole": "",
+   "theme": "images",
+   "court": "Trouver l’astre dans l’image.",
+   "debutant": "Avant de mesurer, il faut repérer où sont les taches qui bougent. C’est la détection.",
+   "analogie": "Repérer des visages sur une photo de foule.",
+   "precis": "Étape de segmentation et seuillage du bruit ; peut être suivie d’un test de mobilité.",
+   "dans_le_projet": "Étape 1 du chapitre 6 : 97 objets retrouvés sur 118 éligibles (rappel 82,2 %).",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "completude",
+    "filtre-adapte",
+    "sigma"
+   ],
+   "formes": [
+    "détection",
+    "détecter"
+   ]
+  },
+  {
+   "id": "filtre-adapte",
+   "terme": "filtre adapté",
+   "symbole": "",
+   "theme": "images",
+   "court": "Chercher dans l’image une forme qui ressemble à une étoile floue.",
+   "debutant": "Pour trouver des astres faibles, on balaie l’image avec un petit modèle de tache et on note là où ça correspond.",
+   "analogie": "Chercher une empreinte précise dans du sable.",
+   "precis": "Corrélation de l’image avec la PSF ; maximise le rapport signal sur bruit pour une source ponctuelle.",
+   "dans_le_projet": "Méthode de détection comparée à SEP au chapitre 6.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "psf",
+    "sep",
+    "snr"
+   ],
+   "formes": [
+    "filtre adapté"
+   ]
+  },
+  {
+   "id": "sep",
+   "terme": "SEP",
+   "symbole": "",
+   "theme": "images",
+   "court": "Une bibliothèque de détection d’astres avec réglages par défaut.",
+   "debutant": "SEP est un logiciel existant que l’on prend comme référence simple pour comparer notre méthode.",
+   "analogie": "Un outil prêt à l’emploi du commerce.",
+   "precis": "Python/C : version bibliothèque de SExtractor (Barbary 2016).",
+   "dans_le_projet": "Candidat du tournoi de détection (chapitre 6).",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "filtre-adapte",
+    "detecter"
+   ],
+   "formes": [
+    "SEP"
+   ]
+  },
+  {
+   "id": "completude",
+   "terme": "complétude",
+   "symbole": "",
+   "theme": "images",
+   "court": "La part des astres présents qu’on retrouve.",
+   "debutant": "8 sur 10 retrouvés fait 80 %. Retrouver peu d’astres, c’est biaiser tout le reste.",
+   "analogie": "Compter combien d’œufs de Pâques on retrouve sur ceux cachés.",
+   "precis": "Rappel (sensibilité) = vrais positifs / (vrais positifs + faux négatifs).",
+   "dans_le_projet": "97 trouvés sur 118 éligibles : 0,822.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "detecter"
+   ],
+   "formes": [
+    "complétude",
+    "rappel"
+   ]
+  },
+  {
+   "id": "magnitude",
+   "terme": "magnitude",
+   "symbole": "",
+   "theme": "images",
+   "court": "L’échelle de luminosité d’un astre : plus grand = plus faible.",
+   "debutant": "L’échelle est à l’envers : un astre de magnitude 20 est bien plus faible qu’un astre de magnitude 10. 5 magnitudes d’écart = 100 fois moins de lumière.",
+   "analogie": "Comme un classement au concours : le numéro 1 est le meilleur.",
+   "precis": "m = −2,5 log₁₀(F/F₀) ; 1 mag ≈ facteur 2,512 en flux.",
+   "dans_le_projet": "Colonne V de la liste des objets (V = 17,8 pour Quintenmatsijs).",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "snr"
+   ],
+   "formes": [
+    "magnitude",
+    "magnitudes"
+   ]
+  },
+  {
+   "id": "snr",
+   "terme": "S/N (rapport signal sur bruit)",
+   "symbole": "",
+   "theme": "images",
+   "court": "Force du signal divisée par celle du bruit.",
+   "debutant": "Plus il est grand, plus l’astre ressort nettement de l’arrière-plan.",
+   "analogie": "Entendre une conversation dans un café bruyant : plus on parle fort, plus c’est net.",
+   "precis": "SNR = flux détecté / écart-type du fond.",
+   "dans_le_projet": "Détermine la précision de centrage.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "sigma"
+   ],
+   "formes": [
+    "S/N",
+    "SNR"
+   ]
+  },
+  {
+   "id": "polynome",
+   "terme": "polynôme",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Une courbe lisse définie par une formule.",
+   "debutant": "Degré 1 = droite, degré 2 = parabole, degré 3 = courbe en S. Plus le degré est haut, plus la courbe est souple.",
+   "analogie": "Une règle souple de dessinateur qu’on plie de plus en plus.",
+   "precis": "Fonction P(x) = Σ aₖxᵏ ; degré = plus haut exposant.",
+   "dans_le_projet": "Calibration de degré 3 au chapitre 8.",
+   "chapitres": [
+    6,
+    8
+   ],
+   "voir_aussi": [
+    "calibration"
+   ],
+   "formes": [
+    "polynôme",
+    "polynômes"
+   ]
+  },
+  {
+   "id": "exposant",
+   "terme": "exposant",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Le nombre en petit qui dit comment une grandeur varie.",
+   "debutant": "Si l’erreur varie comme la durée puissance −1,6, un exposant négatif veut dire qu’elle diminue quand la durée augmente.",
+   "analogie": "Plus on cuit longtemps, moins c’est cru : exposant négatif.",
+   "precis": "Dans une loi de puissance y = k·xᵖ, p est l’exposant ; en échelle log-log c’est la pente.",
+   "dans_le_projet": "Les coefficients de la loi v2 en chapitre 5.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "loi-de-puissance",
+    "echelle-log"
+   ],
+   "formes": [
+    "exposant",
+    "exposants"
+   ]
+  },
+  {
+   "id": "loi-de-puissance",
+   "terme": "loi de puissance",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Relation où multiplier x multiplie y par un facteur fixe.",
+   "debutant": "Si doubler la durée divise l’erreur par 3, c’est une loi de puissance.",
+   "analogie": "Un ballon qui se dégonfle de moitié à chaque minute.",
+   "precis": "y = k·xᵖ ; droite en coordonnées log-log.",
+   "dans_le_projet": "Forme de la loi de précision.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "exposant",
+    "echelle-log"
+   ],
+   "formes": [
+    "loi de puissance"
+   ]
+  },
+  {
+   "id": "echelle-log",
+   "terme": "échelle logarithmique",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Un axe où chaque graduation multiplie par un facteur fixe.",
+   "debutant": "Quand les valeurs vont de 0,1 à 1 000, on ne peut pas les poser sur un axe ordinaire : l’échelle logarithmique les étale régulièrement.",
+   "analogie": "Un pas = un zéro de plus.",
+   "precis": "x ↦ log₁₀ x ; les graduations 1, 10, 100… sont équidistantes.",
+   "dans_le_projet": "Axes de la distance (chapitre 3) et de la loi (chapitre 5).",
+   "chapitres": [
+    3,
+    5
+   ],
+   "voir_aussi": [
+    "dex",
+    "facteur"
+   ],
+   "formes": [
+    "échelle logarithmique",
+    "logarithmique"
+   ]
+  },
+  {
+   "id": "dex",
+   "terme": "dex",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Un écart sur une échelle où chaque pas multiplie par 10.",
+   "debutant": "1 dex = facteur 10 ; 0,3 dex ≈ facteur 2 ; 0,43 dex ≈ facteur 2,7.",
+   "analogie": "Chaque dex est un zéro de plus dans un prix.",
+   "precis": "dex = décade : écart en log₁₀ ; facteur = 10^dex.",
+   "dans_le_projet": "La loi v2 figée a un écart médian de 0,4386 dex, soit ×2,75.",
+   "chapitres": [
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "facteur",
+    "echelle-log"
+   ],
+   "formes": [
+    "dex"
+   ]
+  },
+  {
+   "id": "facteur",
+   "terme": "facteur",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Un nombre par lequel on multiplie ou divise.",
+   "debutant": "« Se tromper d’un facteur 3 » veut dire que la vraie valeur est entre le tiers et le triple de la valeur annoncée.",
+   "analogie": "Un prix multiplié par 3.",
+   "precis": "Rapport multiplicatif entre deux grandeurs positives.",
+   "dans_le_projet": "Les écarts en dex sont d’abord traduits en facteur.",
+   "chapitres": [
+    1,
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "dex"
+   ],
+   "formes": [
+    "facteur",
+    "facteurs"
+   ]
+  },
+  {
+   "id": "fibre",
+   "terme": "fibre",
+   "symbole": "",
+   "theme": "maths",
+   "court": "L’ensemble des couples (distance, vitesse) qui expliquent aussi bien les mesures.",
+   "debutant": "Une seule nuit fixe la direction mais pas la distance. Beaucoup de scénarios sont possibles : cet ensemble forme une « fibre ».",
+   "analogie": "Un fil sur lequel tous les points sont aussi bons.",
+   "precis": "Variété de dégénérescence de l’orbite pour un arc court dans l’espace (ρ, ρ̇).",
+   "dans_le_projet": "Chapitre 3 : le nuage de tirages est tiré dans la fibre.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "tirage",
+    "nuage",
+    "rho"
+   ],
+   "formes": [
+    "fibre",
+    "fibres"
+   ]
+  },
+  {
+   "id": "grille",
+   "terme": "balayage de grille",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Quadriller les possibilités puis zoomer là où ça colle.",
+   "debutant": "On teste un quadrillage de couples (distance, vitesse), on garde ceux qui expliquent les mesures, puis on zoome pas à pas.",
+   "analogie": "Chercher un trésor en quadrillant puis en resserrant la zone.",
+   "precis": "Recherche exhaustive à maillage emboîté (coarse-to-fine) pondérée par la vraisemblance.",
+   "dans_le_projet": "Curseur d’étapes du chapitre 3.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "fibre",
+    "tirage"
+   ],
+   "formes": [
+    "balayage de grille",
+    "balayage",
+    "grille"
+   ]
+  },
+  {
+   "id": "ajustement",
+   "terme": "ajustement",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Chercher l’orbite qui colle le mieux à toutes les mesures.",
+   "debutant": "On part d’une orbite approchée et on la corrige pas à pas pour réduire l’écart avec les mesures.",
+   "analogie": "Régler un instrument jusqu’à accorder toutes les notes.",
+   "precis": "Moindres carrés non linéaires (type Gauss-Newton) sur six éléments orbitaux ; l’algorithme précis n’est pas détaillé dans la page.",
+   "dans_le_projet": "Chapitre 4 : le rms passe d’une valeur initiale à une valeur finale en quelques tours.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "moindres-carres",
+    "iteration",
+    "rms"
+   ],
+   "formes": [
+    "ajustement",
+    "ajustements",
+    "ajusté",
+    "ajustée"
+   ]
+  },
+  {
+   "id": "moindres-carres",
+   "terme": "moindres carrés",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Minimiser la somme des carrés des écarts.",
+   "debutant": "On choisit les réglages qui rendent la somme des écarts au carré la plus petite possible.",
+   "analogie": "Tracer la droite qui passe le plus près possible d’un nuage de points.",
+   "precis": "Estimateur du maximum de vraisemblance sous bruit gaussien ; minimise Σ r².",
+   "dans_le_projet": "Non nommé dans la page mais cohérent avec « rms » et « χ² ».",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "ajustement",
+    "chi2",
+    "rms"
+   ],
+   "formes": [
+    "moindres carrés"
+   ]
+  },
+  {
+   "id": "iteration",
+   "terme": "itération",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Un tour de calcul qui corrige un peu l’orbite.",
+   "debutant": "On recommence jusqu’à ce que l’orbite ne bouge plus.",
+   "analogie": "Raboter une planche par passes successives.",
+   "precis": "Pas d’un algorithme itératif ; critère d’arrêt sur le changement de rms.",
+   "dans_le_projet": "Le chapitre 4 donne le nombre de tours.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "ajustement",
+    "convergence"
+   ],
+   "formes": [
+    "itération",
+    "itérations"
+   ]
+  },
+  {
+   "id": "convergence",
+   "terme": "convergence",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Quand les corrections successives n’apportent plus rien.",
+   "debutant": "Un calcul converge quand on s’arrête sur une solution stable. Il peut aussi échouer.",
+   "analogie": "Une bille qui finit par se poser au fond d’une cuvette.",
+   "precis": "Suite itérative dont la limite existe ; l’échec de convergence est un cas d’exclusion d’objet.",
+   "dans_le_projet": "Dans la réplication, 5 objets sur 10 échouent à converger ou à fournir assez de points.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "iteration",
+    "racine-de-gauss"
+   ],
+   "formes": [
+    "convergence",
+    "converge"
+   ]
+  },
+  {
+   "id": "racine-de-gauss",
+   "terme": "méthode de Gauss",
+   "symbole": "",
+   "theme": "maths",
+   "court": "Une première estimation d’orbite à partir de trois positions.",
+   "debutant": "Pour démarrer un ajustement, il faut une orbite approchée. La méthode de Gauss en donne une avec trois observations.",
+   "analogie": "Une première esquisse avant de peindre.",
+   "precis": "Détermination d’orbite préliminaire de Gauss (1809) : polynôme du 8ᵉ degré en ρ, dont on cherche la racine physique.",
+   "dans_le_projet": "Davidvito : « aucune racine de Gauss ne converge ».",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "ajustement",
+    "convergence"
+   ],
+   "formes": [
+    "méthode de Gauss",
+    "racine de Gauss",
+    "Gauss"
+   ]
+  },
+  {
+   "id": "residu",
+   "terme": "résidu",
+   "symbole": "",
+   "theme": "maths",
+   "court": "L’écart entre une mesure et la position de l’orbite.",
+   "debutant": "Un résidu nul veut dire que la mesure tombe pile sur l’orbite.",
+   "analogie": "L’écart entre la prévision météo et le temps réel.",
+   "precis": "r = observé − calculé (O−C).",
+   "dans_le_projet": "Axe vertical du graphique du chapitre 4.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "rms",
+    "ajustement"
+   ],
+   "formes": [
+    "résidu",
+    "résidus"
+   ]
+  },
+  {
+   "id": "rms",
+   "terme": "rms",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La taille typique des écarts entre mesures et modèle.",
+   "debutant": "On élève les écarts au carré, on fait la moyenne, puis la racine carrée. Plus c’est petit, mieux le modèle colle.",
+   "analogie": "L’écart moyen d’un tireur à sa cible.",
+   "precis": "Racine de la moyenne des carrés : √(Σ rᵢ²/n).",
+   "dans_le_projet": "Le chapitre 4 donne le rms au fil des tours.",
+   "chapitres": [
+    4
+   ],
+   "voir_aussi": [
+    "residu",
+    "chi2"
+   ],
+   "formes": [
+    "rms",
+    "RMS"
+   ]
+  },
+  {
+   "id": "chi2",
+   "terme": "χ²",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Une mesure de l’écart entre modèle et mesures, pondérée par le bruit.",
+   "debutant": "Plus il est petit, mieux le modèle colle.",
+   "analogie": "Une note sévère qui tient compte de l’incertitude de chaque mesure.",
+   "precis": "χ² = Σ (rᵢ/σᵢ)².",
+   "dans_le_projet": "Utilisé pour juger la grille du chapitre 3.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "rms",
+    "sigma"
+   ],
+   "formes": [
+    "χ²"
+   ]
+  },
+  {
+   "id": "mediane",
+   "terme": "médiane",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La valeur du milieu : la moitié des cas fait mieux.",
+   "debutant": "On range les valeurs par ordre et on prend celle du centre. Elle ne se laisse pas tirer par quelques cas extrêmes.",
+   "analogie": "Le salaire du milieu d’une file de 101 personnes.",
+   "precis": "Quantile d’ordre 0,5 ; estimateur robuste de position.",
+   "dans_le_projet": "Presque tous les chiffres du labo sont des médianes (erreur 0,0869″, écart 0,4386 dex).",
+   "chapitres": [
+    1,
+    6,
+    8
+   ],
+   "voir_aussi": [
+    "moyenne",
+    "quantile"
+   ],
+   "formes": [
+    "médiane",
+    "médianes"
+   ]
+  },
+  {
+   "id": "moyenne",
+   "terme": "moyenne",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La somme des valeurs divisée par leur nombre.",
+   "debutant": "La moyenne est tirée par les valeurs extrêmes, contrairement à la médiane.",
+   "analogie": "Un voisin très riche fait monter le revenu moyen du quartier.",
+   "precis": "Estimateur du premier moment ; non robuste.",
+   "dans_le_projet": "Peu utilisée : le labo préfère la médiane, qui résiste aux cas extrêmes.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "mediane"
+   ],
+   "formes": [
+    "moyenne",
+    "moyennes"
+   ]
+  },
+  {
+   "id": "quantile",
+   "terme": "quantile",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La valeur sous laquelle se trouve une part donnée des cas.",
+   "debutant": "Le quantile 95 % est la valeur que 95 cas sur 100 ne dépassent pas.",
+   "analogie": "Le 95ᵉ centile du poids à la naissance.",
+   "precis": "q_p tel que P(X ≤ q_p) = p ; quantiles de 5 % et 95 % pour la fourchette du chapitre 3.",
+   "dans_le_projet": "La fourchette de ρ vient des quantiles 5 % et 95 % du nuage.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "mediane"
+   ],
+   "formes": [
+    "quantile",
+    "quantiles",
+    "centile"
+   ]
+  },
+  {
+   "id": "echantillon",
+   "terme": "échantillon",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Un petit groupe tiré d’un ensemble plus grand.",
+   "debutant": "On ne peut pas tout observer. On étudie un échantillon et on espère qu’il représente l’ensemble.",
+   "analogie": "Goûter une cuillère de soupe.",
+   "precis": "Sous-ensemble de la population ; sa représentativité dépend du tirage.",
+   "dans_le_projet": "10 astéroïdes tirés au sort pour la réplication ; 2 seulement exploitables.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "population",
+    "tirage-au-sort",
+    "biais-selection"
+   ],
+   "formes": [
+    "échantillon",
+    "échantillons"
+   ]
+  },
+  {
+   "id": "population",
+   "terme": "population statistique",
+   "symbole": "",
+   "theme": "stats",
+   "court": "L’ensemble complet que l’on voudrait étudier.",
+   "debutant": "L’ensemble de tous les astéroïdes dont on voudrait parler ; on n’en voit qu’une partie.",
+   "analogie": "Tous les habitants d’un pays, dont on n’interroge que quelques-uns.",
+   "precis": "Ensemble de référence d’une inférence ; la page ne la définit pas formellement.",
+   "dans_le_projet": "Non explicitée : jusqu’où les 179 objets représentent l’ensemble est non prouvé.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "echantillon"
+   ],
+   "formes": [
+    "population statistique",
+    "population"
+   ]
+  },
+  {
+   "id": "tirage-au-sort",
+   "terme": "tirage au sort",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Choisir au hasard, sans que personne n’oriente le choix.",
+   "debutant": "Si on choisit soi-même les cas, on choisit les plus faciles. Le hasard évite ce biais.",
+   "analogie": "Tirer un nom dans un chapeau.",
+   "precis": "Échantillonnage aléatoire simple ; la reproductibilité exige une graine fixée.",
+   "dans_le_projet": "Les 10 objets de la réplication sont tirés au sort.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "graine",
+    "echantillon"
+   ],
+   "formes": [
+    "tirage au sort",
+    "tirés au sort"
+   ]
+  },
+  {
+   "id": "tirage",
+   "terme": "tirage (possibilité)",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Une possibilité tirée parmi celles qui expliquent bien les mesures.",
+   "debutant": "Beaucoup de tirages ensemble forment un nuage qui montre l’incertitude.",
+   "analogie": "Plusieurs essais de lancer de dé.",
+   "precis": "Échantillon d’une distribution a posteriori ou de vraisemblance.",
+   "dans_le_projet": "500 tirages sur le nuage du chapitre 3.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "nuage",
+    "fibre"
+   ],
+   "formes": [
+    "tirage",
+    "tirages"
+   ]
+  },
+  {
+   "id": "nuage",
+   "terme": "nuage",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Tous les tirages dessinés d’un coup.",
+   "debutant": "Plus le nuage est étalé, plus on est incertain.",
+   "analogie": "Un essaim de points autour d’une cible.",
+   "precis": "Représentation d’une distribution par un échantillon.",
+   "dans_le_projet": "Chapitre 3 : nuage sur le ciel pour chaque horizon.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "tirage"
+   ],
+   "formes": [
+    "nuage",
+    "nuages"
+   ]
+  },
+  {
+   "id": "distribution",
+   "terme": "distribution",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La façon dont les valeurs possibles se répartissent.",
+   "debutant": "Elle dit quelles valeurs sont fréquentes et lesquelles sont rares.",
+   "analogie": "L’histogramme des tailles dans une classe.",
+   "precis": "Loi de probabilité d’une variable aléatoire.",
+   "dans_le_projet": "Le nuage de tirages est un échantillon d’une distribution sur (ρ, ρ̇).",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "tirage",
+    "aleatoire"
+   ],
+   "formes": [
+    "distribution",
+    "distributions"
+   ]
+  },
+  {
+   "id": "aleatoire",
+   "terme": "aléatoire",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Qui dépend du hasard.",
+   "debutant": "Un résultat aléatoire change à chaque essai, sauf si on fixe la graine du générateur.",
+   "analogie": "Un dé.",
+   "precis": "Variable aléatoire ; un générateur pseudo-aléatoire est déterministe donné sa graine.",
+   "dans_le_projet": "Tirages du chapitre 3, bootstrap, plis de la validation.",
+   "chapitres": [
+    3,
+    8
+   ],
+   "voir_aussi": [
+    "graine",
+    "tirage-au-sort"
+   ],
+   "formes": [
+    "aléatoire",
+    "aléatoires",
+    "hasard"
+   ]
+  },
+  {
+   "id": "graine",
+   "terme": "graine",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Le nombre de départ qui permet de refaire un tirage au hasard.",
+   "debutant": "Un ordinateur ne tire pas vraiment au hasard : il suit une recette lancée par un nombre de départ, la graine. Même graine, même résultat.",
+   "analogie": "Le numéro d’une partie dans un jeu vidéo.",
+   "precis": "Seed d’un générateur pseudo-aléatoire ; garantit la reproductibilité.",
+   "dans_le_projet": "Graine = 2026 dans les tournois de lois et de validation.",
+   "chapitres": [
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "aleatoire",
+    "reproductibilite"
+   ],
+   "formes": [
+    "graine",
+    "seed"
+   ]
+  },
+  {
+   "id": "incertitude",
+   "terme": "incertitude",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Ce dont on n’est pas sûr, chiffré.",
+   "debutant": "Un résultat honnête n’est pas un nombre seul : c’est un nombre plus une idée de sa fiabilité.",
+   "analogie": "La marge d’erreur d’un sondage.",
+   "precis": "Dispersion d’une estimation, exprimée en écart-type ou en intervalle.",
+   "dans_le_projet": "Fourchettes à 95 % partout dans les chapitres 5 à 8.",
+   "chapitres": [
+    3,
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "ic95",
+    "bootstrap"
+   ],
+   "formes": [
+    "incertitude",
+    "incertitudes"
+   ]
+  },
+  {
+   "id": "ic95",
+   "terme": "IC95 (intervalle à 95 %)",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Une fourchette qui contient la vraie valeur 95 fois sur 100.",
+   "debutant": "C’est une fourchette calculée, pas une garantie. Plus elle est étroite, plus on est sûr.",
+   "analogie": "La marge d’erreur d’un sondage.",
+   "precis": "Intervalle de confiance : couvre le paramètre vrai dans 95 % des répétitions de l’expérience.",
+   "dans_le_projet": "Réplication : rapport médian nous/MPC dans [0,51 ; 2,46] (10^−0,29 à 10^0,39) : il contient 1.",
+   "chapitres": [
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "bootstrap",
+    "incertitude"
+   ],
+   "formes": [
+    "IC95",
+    "intervalle à 95 %",
+    "intervalles à 95 %",
+    "IC 95",
+    "fourchette à 95 %"
+   ]
+  },
+  {
+   "id": "bootstrap",
+   "terme": "bootstrap",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Rejouer le calcul sur des tirages au hasard des mêmes données.",
+   "debutant": "On retire plein de fois au hasard dans nos données (avec remise) et on regarde de combien le résultat varie.",
+   "analogie": "Piocher dans un sac en remettant la bille à chaque fois.",
+   "precis": "Rééchantillonnage avec remise (Efron, 1979) pour estimer la distribution d’un estimateur.",
+   "dans_le_projet": "2 000 rééchantillons dans le tournoi des lois ; IC95 bootstrap sur les quadrants au chapitre 6.",
+   "chapitres": [
+    6,
+    8
+   ],
+   "voir_aussi": [
+    "ic95",
+    "aleatoire"
+   ],
+   "formes": [
+    "bootstrap"
+   ]
+  },
+  {
+   "id": "biais",
+   "terme": "biais",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Une erreur qui tire toujours dans le même sens.",
+   "debutant": "Un modèle biaisé se trompe en moyenne vers le haut ou vers le bas, pas au hasard.",
+   "analogie": "Une balance qui affiche toujours 2 kg de trop.",
+   "precis": "Espérance de l’erreur ≠ 0.",
+   "dans_le_projet": "Colonne « biais » des tournois (par ex. −0,007 dex pour la loi v2 figée).",
+   "chapitres": [
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "biais-selection"
+   ],
+   "formes": [
+    "biais"
+   ]
+  },
+  {
+   "id": "biais-selection",
+   "terme": "biais de sélection",
+   "symbole": "",
+   "theme": "stats",
+   "court": "Quand le choix des cas favorise un résultat.",
+   "debutant": "Si on garde les cas faciles, le résultat paraît trop beau.",
+   "analogie": "Ne montrer que ses bonnes photos.",
+   "precis": "Distorsion due à un échantillonnage non représentatif ou à un filtrage dépendant du résultat.",
+   "dans_le_projet": "Dans la réplication, seuls 2 objets sur 10 ont pu être suivis : le tri biaise peut-être.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "echantillon",
+    "biais"
+   ],
+   "formes": [
+    "biais de sélection"
+   ]
+  },
+  {
+   "id": "puissance-statistique",
+   "terme": "puissance statistique",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La chance de détecter un effet qui existe vraiment.",
+   "debutant": "Avec trop peu de cas, on ne peut rien conclure même si une différence existe.",
+   "analogie": "Vouloir juger une pièce de monnaie avec 2 lancers.",
+   "precis": "1 − β : probabilité de rejeter H₀ quand H₁ est vraie.",
+   "dans_le_projet": "Avec 2 objets, le test de Wilcoxon n’est « non calculable » : puissance nulle.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "wilcoxon",
+    "p-valeur"
+   ],
+   "formes": [
+    "puissance statistique",
+    "puissance"
+   ]
+  },
+  {
+   "id": "modele",
+   "terme": "modèle",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Une formule ou un programme qui imite un phénomène.",
+   "debutant": "Un modèle prend des chiffres (durée observée, horizon) et en tire une prédiction (taille de l’erreur).",
+   "analogie": "Une maquette qui reproduit un pont en petit.",
+   "precis": "Fonction paramétrée f(x ; θ) ; ici modèles paramétriques ou non paramétriques.",
+   "dans_le_projet": "Sept modèles comparés au chapitre 8.",
+   "chapitres": [
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "parametre",
+    "regression"
+   ],
+   "formes": [
+    "modèle",
+    "modèles"
+   ]
+  },
+  {
+   "id": "parametre",
+   "terme": "paramètre",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Un réglage du modèle fixé par les données.",
+   "debutant": "La formule a des boutons de réglage ; l’ajustement trouve la bonne position des boutons.",
+   "analogie": "Les curseurs d’une table de mixage.",
+   "precis": "Constante θ estimée d’après les données.",
+   "dans_le_projet": "Coefficients de la loi v2 réajustée : [0,4064 ; −1,6271 ; 1,5633 ; −0,3979].",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "modele",
+    "regression"
+   ],
+   "formes": [
+    "paramètre",
+    "paramètres"
+   ]
+  },
+  {
+   "id": "regression",
+   "terme": "régression",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Trouver une formule qui relie une grandeur à d’autres.",
+   "debutant": "À partir de points, on cherche la courbe qui les approche et qu’on pourra réutiliser pour prédire.",
+   "analogie": "Tracer la droite qui passe au plus près d’un nuage de points.",
+   "precis": "Estimation d’une espérance conditionnelle E[y | x] ; ici linéaire ou par arbres.",
+   "dans_le_projet": "La « régression linéaire complète » (0,4607 dex) est un candidat du tournoi.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "modele",
+    "parametre"
+   ],
+   "formes": [
+    "régression",
+    "régression linéaire",
+    "régressions"
+   ]
+  },
+  {
+   "id": "algorithme",
+   "terme": "algorithme",
+   "symbole": "",
+   "theme": "info",
+   "court": "Une recette précise, étape par étape.",
+   "debutant": "Un ordinateur suit un algorithme : il applique les mêmes étapes sur n’importe quelles données.",
+   "analogie": "Une recette de cuisine.",
+   "precis": "Suite finie d’opérations élémentaires définissant un calcul.",
+   "dans_le_projet": "La page nomme peu ses algorithmes : un manque identifié.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "modele"
+   ],
+   "formes": [
+    "algorithme",
+    "algorithmes"
+   ]
+  },
+  {
+   "id": "horizon",
+   "terme": "horizon",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Combien de temps après la dernière mesure on prédit.",
+   "debutant": "« J+30 » veut dire 30 jours plus tard.",
+   "analogie": "Prévoir la météo à 2 jours ou à 10 jours.",
+   "precis": "Écart temporel entre l’origine de la prédiction et la date cible.",
+   "dans_le_projet": "La loi du chapitre 5 dépend de l’horizon (jusqu’à J+70,9 pour Quintenmatsijs).",
+   "chapitres": [
+    3,
+    5,
+    7
+   ],
+   "voir_aussi": [
+    "arc",
+    "loi-de-precision"
+   ],
+   "formes": [
+    "horizon",
+    "horizons"
+   ]
+  },
+  {
+   "id": "loi-de-precision",
+   "terme": "loi de précision",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Formule qui annonce l’erreur selon durée observée et horizon.",
+   "debutant": "Elle répond à : « combien va-t-on se tromper ? » avant de calculer l’orbite.",
+   "analogie": "Une notice qui dit « jusqu’à 3 m d’écart à 10 m de distance ».",
+   "precis": "Loi de puissance : e = f(durée, horizon), calibrée sur 1 839 cellules.",
+   "dans_le_projet": "v2 figée : médiane 0,4386 dex = ×2,75 ; juste à ×2 près dans 35,8 % des cas.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "plancher",
+    "exposant",
+    "preenregistre"
+   ],
+   "formes": [
+    "loi de précision",
+    "loi v1",
+    "loi v2",
+    "loi v2 figée",
+    "loi"
+   ]
+  },
+  {
+   "id": "plancher",
+   "terme": "plancher",
+   "symbole": "",
+   "theme": "tests",
+   "court": "La valeur sous laquelle l’erreur ne descend jamais.",
+   "debutant": "Même en observant très longtemps, il reste une erreur minimale.",
+   "analogie": "Le bruit de fond qu’on ne peut pas éteindre.",
+   "precis": "Terme constant additif dans la loi, dû au bruit de mesure et aux perturbations.",
+   "dans_le_projet": "Terme f dans la loi du chapitre 5.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "loi-de-precision"
+   ],
+   "formes": [
+    "plancher"
+   ]
+  },
+  {
+   "id": "grand-cercle",
+   "terme": "grand cercle",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Prolonger le trajet déjà observé sur le ciel, tout droit.",
+   "debutant": "C’est la méthode la plus bête possible : elle sert de point de comparaison.",
+   "analogie": "Tracer l’itinéraire d’avion sur une carte, le plus court.",
+   "precis": "Ligne géodésique de la sphère ; extrapolation de mouvement apparent à vitesse constante.",
+   "dans_le_projet": "Référence simple du tournoi.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "extrapolation"
+   ],
+   "formes": [
+    "grand cercle"
+   ]
+  },
+  {
+   "id": "extrapolation",
+   "terme": "extrapolation",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Prolonger une tendance au-delà de ce qu’on a observé.",
+   "debutant": "Prédire plus loin que ce que les données couvrent est risqué.",
+   "analogie": "Prolonger la courbe d’un enfant à 40 ans.",
+   "precis": "Estimation hors du domaine des données d’apprentissage.",
+   "dans_le_projet": "Schéma « extrapolation en durée » : apprendre ≤ 2 j, juger ≥ 4 j.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "interpolation",
+    "gradient-boosting"
+   ],
+   "formes": [
+    "extrapolation",
+    "extrapolations"
+   ]
+  },
+  {
+   "id": "gradient-boosting",
+   "terme": "gradient boosting",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Beaucoup de petits arbres de décision qui se corrigent.",
+   "debutant": "Puissant, mais il ne prolonge pas une tendance au-delà de ce qu’il a vu.",
+   "analogie": "Une équipe où chacun corrige l’erreur du précédent.",
+   "precis": "Algorithme d’ensemble d’arbres (Friedman, 2001) ; ici max_iter=300, learning_rate=0,05, max_leaf_nodes=15, min_samples_leaf=20.",
+   "dans_le_projet": "Meilleur en croisée naïve (0,3552 dex), 0,4414 dans le temps.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "arbre-de-decision",
+    "extrapolation"
+   ],
+   "formes": [
+    "gradient boosting",
+    "boosting"
+   ]
+  },
+  {
+   "id": "arbre-de-decision",
+   "terme": "arbre de décision",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Une suite de questions oui/non qui mène à une prédiction.",
+   "debutant": "Chaque nœud pose une question sur une variable. Le chemin aboutit à une valeur.",
+   "analogie": "Le jeu « 20 questions ».",
+   "precis": "Partition récursive de l’espace des variables ; prédiction constante par feuille.",
+   "dans_le_projet": "Brique du gradient boosting.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "gradient-boosting"
+   ],
+   "formes": [
+    "arbre de décision",
+    "arbres de décision",
+    "arbre",
+    "arbres"
+   ]
+  },
+  {
+   "id": "modele-nul",
+   "terme": "modèle nul",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Le modèle le plus bête : il répond toujours la valeur typique.",
+   "debutant": "Un modèle utile doit au moins le battre.",
+   "analogie": "Toujours parier sur la couleur la plus fréquente.",
+   "precis": "Baseline sans information : médiane par horizon.",
+   "dans_le_projet": "Écart 1,193 dex contre 0,4386 pour la loi v2 figée.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "gradient-boosting"
+   ],
+   "formes": [
+    "modèle nul"
+   ]
+  },
+  {
+   "id": "validation-croisee",
+   "terme": "validation croisée",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Cacher une part des données, apprendre sur le reste, tester dessus.",
+   "debutant": "On recommence en changeant la partie cachée. Piège : si les morceaux se ressemblent, le test est trop facile.",
+   "analogie": "Réviser sur certains chapitres et passer l’examen sur les autres.",
+   "precis": "k-fold CV ; ici 10 plis, par cellules ou par objets.",
+   "dans_le_projet": "Chapitre 8 : « naïve », « par objet », puis des schémas temporels.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "fuite",
+    "ensemble-de-test"
+   ],
+   "formes": [
+    "validation croisée",
+    "validation croisées",
+    "validations croisée",
+    "validations croisées",
+    "croisée naïve",
+    "croisée par objet",
+    "croisée"
+   ]
+  },
+  {
+   "id": "fuite",
+   "terme": "fuite",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Le test révèle au modèle ce qu’il ne devrait pas savoir.",
+   "debutant": "Le résultat paraît alors meilleur qu’il ne l’est.",
+   "analogie": "L’élève qui a vu le corrigé.",
+   "precis": "Data leakage : dépendance entre ensemble d’apprentissage et de test.",
+   "dans_le_projet": "Le gradient boosting passe de 0,3552 dex (croisée naïve) à 0,4414 dex (dans le temps) : il perd un facteur ×1,22.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "validation-croisee",
+    "dans-le-temps"
+   ],
+   "formes": [
+    "fuite"
+   ]
+  },
+  {
+   "id": "dans-le-temps",
+   "terme": "validation dans le temps",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Apprendre sur le passé, juger sur le futur.",
+   "debutant": "Il n’y a que cette façon honnête de juger une prédiction.",
+   "analogie": "Prévoir le résultat d’un match avant qu’il ait lieu.",
+   "precis": "Évaluation prospective (forward chaining).",
+   "dans_le_projet": "« Machine à remonter le temps » et « temps à rebours » du chapitre 8.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "fuite"
+   ],
+   "formes": [
+    "validation dans le temps",
+    "dans le temps"
+   ]
+  },
+  {
+   "id": "ensemble-de-test",
+   "terme": "ensemble de test",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Les données gardées à part pour juger.",
+   "debutant": "Elles ne servent ni à régler ni à choisir : on les ouvre une fois.",
+   "analogie": "L’examen final.",
+   "precis": "Jeu de données held-out.",
+   "dans_le_projet": "Champs « jamais vus » du chapitre 6.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "champ"
+   ],
+   "formes": [
+    "ensemble de test",
+    "jamais vu",
+    "jamais vus"
+   ]
+  },
+  {
+   "id": "cellule",
+   "terme": "cellule",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Un cas de test : un objet et un horizon.",
+   "debutant": "On compare l’erreur annoncée à l’erreur réelle pour chaque cellule.",
+   "analogie": "Une case d’un tableur.",
+   "precis": "Couple (objet, origine/horizon) dans la validation.",
+   "dans_le_projet": "1 839 cellules, 179 objets.",
+   "chapitres": [
+    5,
+    8
+   ],
+   "voir_aussi": [
+    "horizon"
+   ],
+   "formes": [
+    "cellule",
+    "cellules"
+   ]
+  },
+  {
+   "id": "wilcoxon",
+   "terme": "test de Wilcoxon",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Dit si une différence entre deux séries peut venir du hasard.",
+   "debutant": "Compare des paires sans supposer de forme particulière.",
+   "analogie": "Comparer deux élèves sur dix devoirs.",
+   "precis": "Test des rangs signés, apparié, non paramétrique.",
+   "dans_le_projet": "Non calculable sur 2 objets (p = absent).",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "p-valeur",
+    "hypothese-nulle"
+   ],
+   "formes": [
+    "test de Wilcoxon",
+    "Wilcoxon"
+   ]
+  },
+  {
+   "id": "hypothese-nulle",
+   "terme": "hypothèse nulle",
+   "symbole": "H₀",
+   "theme": "tests",
+   "court": "« Aucune différence » : l’hypothèse qu’on cherche à réfuter.",
+   "debutant": "On suppose d’abord qu’il n’y a rien, puis on regarde si les données la rendent invraisemblable.",
+   "analogie": "Présomption d’innocence.",
+   "precis": "Hypothèse H₀ testée contre une alternative H₁.",
+   "dans_le_projet": "H1 : « nos pixels prédisent mieux que le MPC » : non concluante.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "p-valeur"
+   ],
+   "formes": [
+    "hypothèse nulle"
+   ]
+  },
+  {
+   "id": "p-valeur",
+   "terme": "p-valeur",
+   "symbole": "p",
+   "theme": "tests",
+   "court": "Probabilité d’un résultat aussi extrême si seul le hasard agissait.",
+   "debutant": "Une p-valeur faible dit : ce résultat serait surprenant sans effet réel. Elle ne dit pas que l’effet est grand.",
+   "analogie": "Obtenir 9 piles sur 10 : le hasard seul le permet rarement.",
+   "precis": "P(statistique ≥ observée | H₀).",
+   "dans_le_projet": "Non calculable avec 2 objets.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "hypothese-nulle",
+    "wilcoxon"
+   ],
+   "formes": [
+    "p-valeur",
+    "valeur p"
+   ]
+  },
+  {
+   "id": "seuil",
+   "terme": "seuil",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Un nombre au-delà duquel on décide.",
+   "debutant": "Au-delà de 4,5σ on garde ; en dessous on jette.",
+   "analogie": "La note de passage.",
+   "precis": "Valeur critique d’une règle de décision.",
+   "dans_le_projet": "Seuil de détection à 4,5 σ.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "sigma",
+    "snr"
+   ],
+   "formes": [
+    "seuil",
+    "seuils"
+   ]
+  },
+  {
+   "id": "sigma",
+   "terme": "σ (sigma)",
+   "symbole": "σ",
+   "theme": "stats",
+   "court": "L’unité du bruit typique.",
+   "debutant": "Un signal à 4,5 σ dépasse 4,5 fois le bruit.",
+   "analogie": "L’épaisseur du trait d’un crayon.",
+   "precis": "Écart-type.",
+   "dans_le_projet": "Seuil de détection ; écart-type robuste z = 0,67.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "snr",
+    "seuil"
+   ],
+   "formes": [
+    "σ"
+   ]
+  },
+  {
+   "id": "hypotheses-h1-h4",
+   "terme": "hypothèse (H1 à H4)",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Une affirmation écrite d’avance que le test confirme ou réfute.",
+   "debutant": "Ex. « nos positions sont plus justes que ZTF ».",
+   "analogie": "Un pari annoncé avant le match.",
+   "precis": "Hypothèses préenregistrées H1–H4.",
+   "dans_le_projet": "Chapitre 6 : H1, H3, H4 réfutées, H2 tenue ; réplication : H1 non concluante, H2 tenue.",
+   "chapitres": [
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "preenregistre",
+    "hypothese-nulle"
+   ],
+   "formes": [
+    "hypothèse",
+    "hypothèses"
+   ]
+  },
+  {
+   "id": "preenregistre",
+   "terme": "préenregistrement",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Écrire et dater la règle de réussite avant de voir le résultat.",
+   "debutant": "Pour ne pas pouvoir la changer après coup.",
+   "analogie": "Annoncer son pari avant de lancer le dé.",
+   "precis": "Registered report : hypothèses et critères déposés avant analyse.",
+   "dans_le_projet": "Fichier registry/prereg_2026-12-09.json dans le dépôt ; la page n’affiche pas le sceau.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "sceau-sha256",
+    "tag-git"
+   ],
+   "formes": [
+    "préenregistrement",
+    "préenregistré",
+    "préenregistrée",
+    "préenregistrés",
+    "préenregistrées",
+    "préenregistrements"
+   ]
+  },
+  {
+   "id": "sceau-sha256",
+   "terme": "sceau SHA-256",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Une empreinte numérique qui prouve qu’un fichier n’a pas changé.",
+   "debutant": "Si on modifie un seul caractère, l’empreinte change complètement.",
+   "analogie": "Un scellé de cire sur une enveloppe.",
+   "precis": "Hachage cryptographique SHA-256 (256 bits).",
+   "dans_le_projet": "Fichiers scellés dans registry/ ; non affiché dans la page.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "tag-git",
+    "preenregistre"
+   ],
+   "formes": [
+    "sceau SHA-256",
+    "SHA-256",
+    "SHA256",
+    "sceau"
+   ]
+  },
+  {
+   "id": "tag-git",
+   "terme": "tag git",
+   "symbole": "",
+   "theme": "info",
+   "court": "Une étiquette qui fige une version précise du code.",
+   "debutant": "Elle permet de retrouver exactement le code utilisé.",
+   "analogie": "Une photo datée d’une version.",
+   "precis": "Référence nommée vers un commit.",
+   "dans_le_projet": "Non cité dans la page.",
+   "chapitres": [
+    5
+   ],
+   "voir_aussi": [
+    "git",
+    "sceau-sha256"
+   ],
+   "formes": [
+    "tag git"
+   ]
+  },
+  {
+   "id": "git",
+   "terme": "git",
+   "symbole": "",
+   "theme": "info",
+   "court": "Un outil qui garde l’historique de tout changement du code.",
+   "debutant": "On peut revenir à n’importe quelle version.",
+   "analogie": "Un cahier où chaque modification est datée.",
+   "precis": "Système de contrôle de version distribué.",
+   "dans_le_projet": "Le dépôt du projet.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "tag-git"
+   ],
+   "formes": [
+    "git",
+    "dépôt"
+   ]
+  },
+  {
+   "id": "replication",
+   "terme": "réplication",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Refaire l’expérience sur d’autres objets pour voir si ça tient.",
+   "debutant": "C’est la vraie épreuve du résultat.",
+   "analogie": "Un second laboratoire qui refait la même manip.",
+   "precis": "Réplication indépendante sur un échantillon distinct.",
+   "dans_le_projet": "10 objets tirés au sort : 2 suivis.",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "preenregistre"
+   ],
+   "formes": [
+    "réplication",
+    "réplications"
+   ]
+  },
+  {
+   "id": "reproductibilite",
+   "terme": "reproductibilité",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Pouvoir refaire le calcul et trouver le même résultat.",
+   "debutant": "Il faut le code, les données, la graine et la version exacte.",
+   "analogie": "Une recette qui marche chez chacun.",
+   "precis": "Reproductibilité computationnelle : mêmes entrées, même sortie.",
+   "dans_le_projet": "Le code est dans le dépôt ; la page ne donne pas la commande à rejouer : manque.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "graine",
+    "tag-git",
+    "replication"
+   ],
+   "formes": [
+    "reproductibilité",
+    "reproduire"
+   ]
+  },
+  {
+   "id": "exploratoire",
+   "terme": "exploratoire",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Non scellé : on cherche, on ne conclut pas.",
+   "debutant": "Une analyse exploratoire peut donner des idées mais pas de preuve.",
+   "analogie": "Un brouillon.",
+   "precis": "Analyse post hoc sans hypothèse fixée d’avance.",
+   "dans_le_projet": "Tournoi des lois et cross : « exploratoire, non scellé ».",
+   "chapitres": [
+    7,
+    8
+   ],
+   "voir_aussi": [
+    "preenregistre"
+   ],
+   "formes": [
+    "exploratoire",
+    "exploratoires"
+   ]
+  },
+  {
+   "id": "limites-du-modele",
+   "terme": "limites",
+   "symbole": "",
+   "theme": "rigueur",
+   "court": "Ce que le résultat ne prouve pas.",
+   "debutant": "Un résultat honnête dit où il s’arrête.",
+   "analogie": "Le « sous réserve » d’un contrat.",
+   "precis": "Validité interne/externe.",
+   "dans_le_projet": "Le chapitre 7 : « Ce n’est pas concluant ».",
+   "chapitres": [
+    7
+   ],
+   "voir_aussi": [
+    "biais-selection"
+   ],
+   "formes": [
+    "limites",
+    "limite"
+   ]
+  },
+  {
+   "id": "rang",
+   "terme": "rang de la vérité",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Où tombe la vraie position par rapport au nuage.",
+   "debutant": "0 au centre, 1 au bord de la région, plus de 1 en dehors.",
+   "analogie": "Le tir par rapport au centre d’une cible.",
+   "precis": "Distance de Mahalanobis normalisée ou rang radial.",
+   "dans_le_projet": "Rang 0,66 sur l’exemple du chapitre 3.",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "nuage"
+   ],
+   "formes": [
+    "rang de la vérité",
+    "rang"
+   ]
+  },
+  {
+   "id": "json",
+   "terme": "JSON",
+   "symbole": "",
+   "theme": "info",
+   "court": "Un format de fichier texte pour ranger des données.",
+   "debutant": "Les résultats de la page sont stockés dans des fichiers .json lus par le navigateur.",
+   "analogie": "Un tableau Excel écrit en texte brut.",
+   "precis": "JavaScript Object Notation (RFC 8259).",
+   "dans_le_projet": "9 fichiers JSON alimentent la page.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "fichier-donnees"
+   ],
+   "formes": [
+    "JSON"
+   ]
+  },
+  {
+   "id": "fichier-donnees",
+   "terme": "fichier de données",
+   "symbole": "",
+   "theme": "info",
+   "court": "Un fichier qui contient les résultats affichés.",
+   "debutant": "Chaque graphique cite son fichier source.",
+   "analogie": "Le carnet de notes du labo.",
+   "precis": "Artefact de sortie du pipeline.",
+   "dans_le_projet": "labo.json, tournoi_lois.json, etc.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "json"
+   ],
+   "formes": [
+    "fichier de données",
+    "fichiers de données"
+   ]
+  },
+  {
+   "id": "code",
+   "terme": "code",
+   "symbole": "",
+   "theme": "info",
+   "court": "Les instructions écrites pour l’ordinateur.",
+   "debutant": "Le code lit les données et calcule les résultats.",
+   "analogie": "La partition d’un morceau.",
+   "precis": "Source d’un programme.",
+   "dans_le_projet": "Pipeline du projet.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "algorithme"
+   ],
+   "formes": [
+    "code",
+    "code source"
+   ]
+  },
+  {
+   "id": "pipeline",
+   "terme": "pipeline",
+   "symbole": "",
+   "theme": "info",
+   "court": "Une chaîne d’étapes automatiques.",
+   "debutant": "Chaque étape produit un fichier pour la suivante.",
+   "analogie": "Une chaîne de montage.",
+   "precis": "Enchaînement de traitements.",
+   "dans_le_projet": "Images → positions → orbite → prédiction.",
+   "chapitres": [
+    1
+   ],
+   "voir_aussi": [
+    "algorithme"
+   ],
+   "formes": [
+    "pipeline"
+   ]
+  },
+  {
+   "id": "interpolation",
+   "terme": "interpolation",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Estimer entre des points connus, sans sortir de leur plage.",
+   "debutant": "À l’inverse de l’extrapolation, on reste dans ce que les données couvrent. C’est plus sûr.",
+   "analogie": "Deviner la température à 14 h entre une mesure à 13 h et une à 15 h.",
+   "precis": "Estimation à l’intérieur de l’enveloppe convexe des données d’apprentissage.",
+   "dans_le_projet": "La validation croisée naïve teste surtout de l’interpolation : cellules proches de celles vues.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "extrapolation",
+    "validation-croisee"
+   ],
+   "formes": [
+    "interpolation",
+    "interpolations"
+   ]
+  },
+  {
+   "id": "prediction",
+   "terme": "prédiction",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Annoncer la position future d’un astre, avec son erreur.",
+   "debutant": "Une fois l’orbite calculée, on la prolonge dans le temps pour dire où sera l’astéroïde. On compare ensuite à la position réelle.",
+   "analogie": "Prévoir où une balle va retomber.",
+   "precis": "Propagation de l’état orbital à une date ultérieure ; erreur = écart angulaire à la référence.",
+   "dans_le_projet": "Chapitre 7 : erreurs de 117″ (Quintenmatsijs) et 33,5″ (Vaasa) à plusieurs dizaines de jours.",
+   "chapitres": [
+    1,
+    7
+   ],
+   "voir_aussi": [
+    "horizon",
+    "orbite"
+   ],
+   "formes": [
+    "prédiction",
+    "prédictions",
+    "prédire",
+    "prédit",
+    "prédits",
+    "prédite"
+   ]
+  },
+  {
+   "id": "verite-terrain",
+   "terme": "vérité (référence)",
+   "symbole": "",
+   "theme": "tests",
+   "court": "La valeur « juste » à laquelle on compare nos résultats.",
+   "debutant": "Pour dire qu’une mesure est bonne, il faut une référence. Ici c’est la position calculée par JPL Horizons.",
+   "analogie": "Le corrigé d’un exercice.",
+   "precis": "Ground truth ; ici une éphéméride, elle-même un modèle, donc pas une vérité absolue.",
+   "dans_le_projet": "Les erreurs sont des écarts à Horizons ; son incertitude n’est pas chiffrée dans la page.",
+   "chapitres": [
+    6,
+    7
+   ],
+   "voir_aussi": [
+    "horizons",
+    "ephemeride"
+   ],
+   "formes": [
+    "la vérité",
+    "vraie position",
+    "vérité"
+   ]
+  },
+  {
+   "id": "ecart-type",
+   "terme": "écart-type",
+   "symbole": "",
+   "theme": "stats",
+   "court": "La dispersion typique des valeurs autour de leur moyenne.",
+   "debutant": "Plus il est grand, plus les valeurs sont étalées.",
+   "analogie": "La largeur d’une cloche de Gauss.",
+   "precis": "σ = √(E[(X−μ)²]).",
+   "dans_le_projet": "Écart-type robuste des z : 0,67 ; gonflé : 2,873.",
+   "chapitres": [
+    6
+   ],
+   "voir_aussi": [
+    "sigma"
+   ],
+   "formes": [
+    "écart-type",
+    "écarts-types"
+   ]
+  },
+  {
+   "id": "tournoi",
+   "terme": "tournoi (de modèles)",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Mettre plusieurs méthodes en concurrence sur les mêmes données.",
+   "debutant": "On garde celle qui gagne, selon des règles écrites avant.",
+   "analogie": "Un championnat.",
+   "precis": "Comparaison de candidats sous un protocole fixe.",
+   "dans_le_projet": "Tournoi des lois (7 modèles, 1 839 cellules) et tournoi de détection.",
+   "chapitres": [
+    5,
+    6
+   ],
+   "voir_aussi": [
+    "modele"
+   ],
+   "formes": [
+    "tournoi",
+    "tournois"
+   ]
+  },
+  {
+   "id": "apprentissage-automatique",
+   "terme": "apprentissage automatique",
+   "symbole": "",
+   "theme": "tests",
+   "court": "Faire apprendre à un programme à partir d’exemples.",
+   "debutant": "Au lieu d’écrire la formule, on laisse le programme la déduire de beaucoup de cas.",
+   "analogie": "Apprendre à reconnaître un chien en voyant mille photos.",
+   "precis": "Machine learning : estimation de fonctions à partir de données.",
+   "dans_le_projet": "Gradient boosting et régression sont des méthodes d’apprentissage.",
+   "chapitres": [
+    8
+   ],
+   "voir_aussi": [
+    "gradient-boosting",
+    "regression"
+   ],
+   "formes": [
+    "apprentissage automatique",
+    "apprentissage"
+   ]
+  },
+  {
+   "id": "nuit",
+   "terme": "nuit d’observation",
+   "symbole": "",
+   "theme": "mesures",
+   "court": "Une séquence de mesures prises la même nuit.",
+   "debutant": "Un astéroïde est mesuré plusieurs fois par nuit ; des nuits différentes précisent l’orbite.",
+   "analogie": "Plusieurs photos prises le même soir.",
+   "precis": "Groupe d’observations séparées de moins de 0,4 j (critère du code de la page).",
+   "dans_le_projet": "Le chapitre 2 compte les nuits gardées.",
+   "chapitres": [
+    2,
+    3,
+    4
+   ],
+   "voir_aussi": [
+    "arc"
+   ],
+   "formes": [
+    "nuit d’observation",
+    "nuit",
+    "nuits"
+   ]
+  },
+  {
+   "id": "poids",
+   "terme": "vraisemblance",
+   "symbole": "",
+   "theme": "stats",
+   "court": "À quel point un scénario explique les mesures.",
+   "debutant": "On donne un poids fort aux scénarios qui collent aux mesures.",
+   "analogie": "Un juge qui note chaque scénario.",
+   "precis": "Vraisemblance L(θ) = p(données | θ).",
+   "dans_le_projet": "Carte de chaleur des poids de la grille (chapitre 3).",
+   "chapitres": [
+    3
+   ],
+   "voir_aussi": [
+    "grille",
+    "chi2"
+   ],
+   "formes": [
+    "vraisemblance",
+    "poids"
+   ]
+  }
+ ]
+}

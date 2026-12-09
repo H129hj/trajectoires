@@ -53,6 +53,7 @@ Chaque ligne donne le rôle du script, ce qu'il produit, la cible `make` qui le 
 | `33_croissance_chaos.py` | croissance de l'erreur : puissance ou exponentielle | `results/croissance_chaos.json` | `chaos` | exploratoire |
 | `40_tournoi_orbites.py` | tournoi : 8 candidats sur une nuit, 5 estimateurs d'incertitude sur plusieurs nuits, mêmes cas, ablation (`docs/tournoi.md`) | `results/tournoi_orbites*.json`, `results/tournoi_orbites_resume.md` | — | actif |
 | `44_cross_contre_temps.py` | les modèles du tournoi des lois sous 5 schémas : croisée naïve, par objet, dans le temps, à rebours, extrapolation en durée (`docs/cross-contre-temps.md`) | `results/cross_contre_temps.json` | `validation` | exploratoire |
+| `47_dossier_jury.py` | rend lisibles les 134 fiches de preuve, le glossaire par thèmes et les écarts (`docs/dossier-jury/`) | `docs/dossier-jury/*.md` | `jury` | actif |
 
 ## 4 bis. Chaîne image : nos propres positions sur des pixels ZTF
 
