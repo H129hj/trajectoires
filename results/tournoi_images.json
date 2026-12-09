@@ -1,0 +1,707 @@
+{
+ "champ": "ZTF 520 c11 q4 (développement)",
+ "poses": [
+  {
+   "pose": "20251219524051",
+   "filtre": "zg",
+   "asteroides": [
+    "Hoshitori",
+    "Cindygraber",
+    "DeMuth",
+    "Estrada",
+    "Astaf'ev",
+    "1991 AB"
+   ],
+   "detection": {
+    "SEP noyau 3×3, 5σ (réglage par défaut)": {
+     "detections": 1013,
+     "faux_image_inversee": 3,
+     "secondes": 1.52,
+     "completude": {
+      "G 17-18": 0.923,
+      "G 18-19": 0.442,
+      "G 19-20": 0.068,
+      "G 20-21": 0.057
+     },
+     "asteroides_trouves": "5/6"
+    },
+    "SEP noyau 3×3, 3σ": {
+     "detections": 1377,
+     "faux_image_inversee": 3,
+     "secondes": 1.18,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.679,
+      "G 19-20": 0.242,
+      "G 20-21": 0.093
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "SEP noyau PSF, 5σ": {
+     "detections": 975,
+     "faux_image_inversee": 3,
+     "secondes": 1.04,
+     "completude": {
+      "G 17-18": 0.915,
+      "G 18-19": 0.406,
+      "G 19-20": 0.052,
+      "G 20-21": 0.05
+     },
+     "asteroides_trouves": "4/6"
+    },
+    "filtre adapté, maxima, 4,5σ (retenu)": {
+     "detections": 3339,
+     "faux_image_inversee": 16,
+     "secondes": 2.98,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.955,
+      "G 19-20": 0.736,
+      "G 20-21": 0.381
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "filtre adapté, maxima, 3,5σ": {
+     "detections": 5542,
+     "faux_image_inversee": 755,
+     "secondes": 3.81,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.958,
+      "G 19-20": 0.855,
+      "G 20-21": 0.483
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "catalogue ZTF (ajustement de PSF, base)": {
+     "detections": 4665,
+     "faux_image_inversee": null,
+     "completude": {
+      "G 17-18": 0.983,
+      "G 18-19": 0.933,
+      "G 19-20": 0.709,
+      "G 20-21": 0.378
+     },
+     "asteroides_trouves": "6/6"
+    }
+   },
+   "centroide": {
+    "pixel le plus brillant (naïf)": {
+     "etoiles_mediane": 0.4109,
+     "asteroides": [
+      0.4466,
+      0.391,
+      0.4707,
+      0.3657,
+      0.299,
+      0.3532
+     ],
+     "asteroides_mediane": 0.3784
+    },
+    "barycentre 5×5": {
+     "etoiles_mediane": 0.0811,
+     "asteroides": [
+      0.2471,
+      0.0395,
+      0.0743,
+      0.1165,
+      0.058,
+      0.106
+     ],
+     "asteroides_mediane": 0.0902
+    },
+    "fenêtré gaussien (retenu)": {
+     "etoiles_mediane": 0.0493,
+     "asteroides": [
+      0.1291,
+      0.0329,
+      0.0728,
+      0.1434,
+      0.0269,
+      0.0373
+     ],
+     "asteroides_mediane": 0.0551
+    },
+    "ajustement gaussien 2D": {
+     "etoiles_mediane": 0.0496,
+     "asteroides": [
+      0.1344,
+      0.0279,
+      0.0791,
+      0.1504,
+      0.0247,
+      0.0307
+     ],
+     "asteroides_mediane": 0.0549
+    }
+   },
+   "calibration": {
+    "WCS livré par ZTF (base)": {
+     "etoiles_mediane": 0.4128,
+     "asteroides": [
+      0.1467,
+      0.131,
+      0.2176,
+      0.1854,
+      0.0656,
+      0.1146
+     ],
+     "asteroides_mediane": 0.1389
+    },
+    "polynôme degré 1": {
+     "etoiles_mediane": 0.1034,
+     "asteroides": [
+      0.1774,
+      0.1113,
+      0.1449,
+      0.1495,
+      0.1131,
+      0.1699
+     ],
+     "asteroides_mediane": 0.1472
+    },
+    "polynôme degré 2": {
+     "etoiles_mediane": 0.0502,
+     "asteroides": [
+      0.1175,
+      0.0427,
+      0.0681,
+      0.1336,
+      0.0358,
+      0.0431
+     ],
+     "asteroides_mediane": 0.0556
+    },
+    "polynôme degré 3": {
+     "etoiles_mediane": 0.0493,
+     "asteroides": [
+      0.1291,
+      0.0329,
+      0.0728,
+      0.1434,
+      0.0269,
+      0.0373
+     ],
+     "asteroides_mediane": 0.0551
+    },
+    "polynôme degré 4": {
+     "etoiles_mediane": 0.0494,
+     "asteroides": [
+      0.1296,
+      0.0383,
+      0.0776,
+      0.1328,
+      0.0264,
+      0.0464
+     ],
+     "asteroides_mediane": 0.062
+    },
+    "polynôme degré 5": {
+     "etoiles_mediane": 0.0505,
+     "asteroides": [
+      0.1273,
+      0.0407,
+      0.0778,
+      0.1272,
+      0.0297,
+      0.0467
+     ],
+     "asteroides_mediane": 0.0622
+    },
+    "degré 3 sans mouvements propres (ablation)": {
+     "etoiles_mediane": 0.1116,
+     "asteroides": [
+      0.1621,
+      0.1329,
+      0.1744,
+      0.1147,
+      0.0766,
+      0.0515
+     ],
+     "asteroides_mediane": 0.1238
+    },
+    "degré 3, étoiles G < 16,5 seulement (ablation)": {
+     "etoiles_mediane": 0.0475,
+     "asteroides": [
+      0.1423,
+      0.0391,
+      0.038,
+      0.1828,
+      0.0356,
+      0.0557
+     ],
+     "n_etoiles": 314,
+     "asteroides_mediane": 0.0474
+    }
+   }
+  },
+  {
+   "pose": "20251221442778",
+   "filtre": "zg",
+   "asteroides": [
+    "Astaf'ev",
+    "Estrada",
+    "Hoshitori",
+    "1998 YQ15",
+    "1991 AB",
+    "Cindygraber"
+   ],
+   "detection": {
+    "SEP noyau 3×3, 5σ (réglage par défaut)": {
+     "detections": 803,
+     "faux_image_inversee": 8,
+     "secondes": 0.87,
+     "completude": {
+      "G 17-18": 0.806,
+      "G 18-19": 0.223,
+      "G 19-20": 0.023,
+      "G 20-21": 0.022
+     },
+     "asteroides_trouves": "4/6"
+    },
+    "SEP noyau 3×3, 3σ": {
+     "detections": 1076,
+     "faux_image_inversee": 8,
+     "secondes": 1.11,
+     "completude": {
+      "G 17-18": 0.954,
+      "G 18-19": 0.464,
+      "G 19-20": 0.089,
+      "G 20-21": 0.06
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "SEP noyau PSF, 5σ": {
+     "detections": 764,
+     "faux_image_inversee": 6,
+     "secondes": 0.91,
+     "completude": {
+      "G 17-18": 0.776,
+      "G 18-19": 0.181,
+      "G 19-20": 0.019,
+      "G 20-21": 0.015
+     },
+     "asteroides_trouves": "3/6"
+    },
+    "filtre adapté, maxima, 4,5σ (retenu)": {
+     "detections": 2499,
+     "faux_image_inversee": 15,
+     "secondes": 2.51,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.919,
+      "G 19-20": 0.521,
+      "G 20-21": 0.248
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "filtre adapté, maxima, 3,5σ": {
+     "detections": 4106,
+     "faux_image_inversee": 616,
+     "secondes": 2.59,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.949,
+      "G 19-20": 0.667,
+      "G 20-21": 0.338
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "catalogue ZTF (ajustement de PSF, base)": {
+     "detections": 3462,
+     "faux_image_inversee": null,
+     "completude": {
+      "G 17-18": 0.987,
+      "G 18-19": 0.873,
+      "G 19-20": 0.492,
+      "G 20-21": 0.222
+     },
+     "asteroides_trouves": "6/6"
+    }
+   },
+   "centroide": {
+    "pixel le plus brillant (naïf)": {
+     "etoiles_mediane": 0.414,
+     "asteroides": [
+      0.2487,
+      0.2743,
+      0.0707,
+      0.2315,
+      0.3061,
+      0.0588
+     ],
+     "asteroides_mediane": 0.2401
+    },
+    "barycentre 5×5": {
+     "etoiles_mediane": 0.0988,
+     "asteroides": [
+      0.0907,
+      0.0725,
+      0.0588,
+      0.1079,
+      0.0771,
+      0.011
+     ],
+     "asteroides_mediane": 0.0748
+    },
+    "fenêtré gaussien (retenu)": {
+     "etoiles_mediane": 0.0553,
+     "asteroides": [
+      0.0858,
+      0.1789,
+      0.0206,
+      0.0347,
+      0.0234,
+      0.0211
+     ],
+     "asteroides_mediane": 0.029
+    },
+    "ajustement gaussien 2D": {
+     "etoiles_mediane": 0.0555,
+     "asteroides": [
+      0.0928,
+      0.1695,
+      0.0186,
+      0.0324,
+      0.0294,
+      0.0213
+     ],
+     "asteroides_mediane": 0.0309
+    }
+   },
+   "calibration": {
+    "WCS livré par ZTF (base)": {
+     "etoiles_mediane": 0.4182,
+     "asteroides": [
+      0.0236,
+      0.14,
+      0.041,
+      0.0791,
+      0.0743,
+      0.093
+     ],
+     "asteroides_mediane": 0.0767
+    },
+    "polynôme degré 1": {
+     "etoiles_mediane": 0.1132,
+     "asteroides": [
+      0.1396,
+      0.1096,
+      0.0355,
+      0.0487,
+      0.2325,
+      0.0593
+     ],
+     "asteroides_mediane": 0.0844
+    },
+    "polynôme degré 2": {
+     "etoiles_mediane": 0.0578,
+     "asteroides": [
+      0.0862,
+      0.173,
+      0.0194,
+      0.0432,
+      0.0156,
+      0.0201
+     ],
+     "asteroides_mediane": 0.0316
+    },
+    "polynôme degré 3": {
+     "etoiles_mediane": 0.0553,
+     "asteroides": [
+      0.0858,
+      0.1789,
+      0.0206,
+      0.0347,
+      0.0234,
+      0.0211
+     ],
+     "asteroides_mediane": 0.029
+    },
+    "polynôme degré 4": {
+     "etoiles_mediane": 0.0552,
+     "asteroides": [
+      0.0958,
+      0.1807,
+      0.0171,
+      0.0422,
+      0.0293,
+      0.0071
+     ],
+     "asteroides_mediane": 0.0358
+    },
+    "polynôme degré 5": {
+     "etoiles_mediane": 0.0549,
+     "asteroides": [
+      0.0933,
+      0.1866,
+      0.0172,
+      0.0401,
+      0.0253,
+      0.0153
+     ],
+     "asteroides_mediane": 0.0327
+    },
+    "degré 3 sans mouvements propres (ablation)": {
+     "etoiles_mediane": 0.1195,
+     "asteroides": [
+      0.0137,
+      0.0867,
+      0.084,
+      0.055,
+      0.0834,
+      0.0983
+     ],
+     "asteroides_mediane": 0.0837
+    },
+    "degré 3, étoiles G < 16,5 seulement (ablation)": {
+     "etoiles_mediane": 0.0549,
+     "asteroides": [
+      0.1153,
+      0.2075,
+      0.0234,
+      0.0711,
+      0.0436,
+      0.0418
+     ],
+     "n_etoiles": 329,
+     "asteroides_mediane": 0.0573
+    }
+   }
+  },
+  {
+   "pose": "20251221505232",
+   "filtre": "zr",
+   "asteroides": [
+    "Astaf'ev",
+    "Estrada",
+    "Hoshitori",
+    "1998 YQ15",
+    "1991 AB",
+    "Cindygraber"
+   ],
+   "detection": {
+    "SEP noyau 3×3, 5σ (réglage par défaut)": {
+     "detections": 1624,
+     "faux_image_inversee": 7,
+     "secondes": 0.87,
+     "completude": {
+      "G 17-18": 0.983,
+      "G 18-19": 0.948,
+      "G 19-20": 0.34,
+      "G 20-21": 0.097
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "SEP noyau 3×3, 3σ": {
+     "detections": 2320,
+     "faux_image_inversee": 7,
+     "secondes": 0.87,
+     "completude": {
+      "G 17-18": 0.983,
+      "G 18-19": 0.961,
+      "G 19-20": 0.785,
+      "G 20-21": 0.161
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "SEP noyau PSF, 5σ": {
+     "detections": 1548,
+     "faux_image_inversee": 6,
+     "secondes": 0.86,
+     "completude": {
+      "G 17-18": 0.983,
+      "G 18-19": 0.939,
+      "G 19-20": 0.267,
+      "G 20-21": 0.097
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "filtre adapté, maxima, 4,5σ (retenu)": {
+     "detections": 5704,
+     "faux_image_inversee": 13,
+     "secondes": 2.66,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.964,
+      "G 19-20": 0.969,
+      "G 20-21": 0.89
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "filtre adapté, maxima, 3,5σ": {
+     "detections": 8297,
+     "faux_image_inversee": 504,
+     "secondes": 2.93,
+     "completude": {
+      "G 17-18": 0.979,
+      "G 18-19": 0.964,
+      "G 19-20": 0.971,
+      "G 20-21": 0.934
+     },
+     "asteroides_trouves": "6/6"
+    },
+    "catalogue ZTF (ajustement de PSF, base)": {
+     "detections": 6431,
+     "faux_image_inversee": null,
+     "completude": {
+      "G 17-18": 0.987,
+      "G 18-19": 0.976,
+      "G 19-20": 0.957,
+      "G 20-21": 0.787
+     },
+     "asteroides_trouves": "6/6"
+    }
+   },
+   "centroide": {
+    "pixel le plus brillant (naïf)": {
+     "etoiles_mediane": 0.4019,
+     "asteroides": [
+      0.374,
+      0.7093,
+      0.1311,
+      0.1541,
+      0.3311,
+      0.4134
+     ],
+     "asteroides_mediane": 0.3526
+    },
+    "barycentre 5×5": {
+     "etoiles_mediane": 0.0669,
+     "asteroides": [
+      0.0695,
+      0.7303,
+      0.097,
+      0.0414,
+      0.0588,
+      0.0481
+     ],
+     "asteroides_mediane": 0.0641
+    },
+    "fenêtré gaussien (retenu)": {
+     "etoiles_mediane": 0.0333,
+     "asteroides": [
+      0.0491,
+      0.3544,
+      0.1349,
+      0.0383,
+      0.0361,
+      0.0229
+     ],
+     "asteroides_mediane": 0.0437
+    },
+    "ajustement gaussien 2D": {
+     "etoiles_mediane": 0.0324,
+     "asteroides": [
+      0.0518,
+      0.7438,
+      0.1396,
+      0.0381,
+      0.0375,
+      0.0203
+     ],
+     "asteroides_mediane": 0.045
+    }
+   },
+   "calibration": {
+    "WCS livré par ZTF (base)": {
+     "etoiles_mediane": 0.3882,
+     "asteroides": [
+      0.0978,
+      0.252,
+      0.1634,
+      0.1468,
+      0.1596,
+      0.1143
+     ],
+     "asteroides_mediane": 0.1532
+    },
+    "polynôme degré 1": {
+     "etoiles_mediane": 0.0988,
+     "asteroides": [
+      0.0793,
+      0.2904,
+      0.1686,
+      0.0891,
+      0.179,
+      0.0457
+     ],
+     "asteroides_mediane": 0.1288
+    },
+    "polynôme degré 2": {
+     "etoiles_mediane": 0.0382,
+     "asteroides": [
+      0.0415,
+      0.3452,
+      0.135,
+      0.0423,
+      0.0446,
+      0.0249
+     ],
+     "asteroides_mediane": 0.0435
+    },
+    "polynôme degré 3": {
+     "etoiles_mediane": 0.0333,
+     "asteroides": [
+      0.0491,
+      0.3544,
+      0.1349,
+      0.0383,
+      0.0361,
+      0.0229
+     ],
+     "asteroides_mediane": 0.0437
+    },
+    "polynôme degré 4": {
+     "etoiles_mediane": 0.0335,
+     "asteroides": [
+      0.0522,
+      0.3543,
+      0.1354,
+      0.0402,
+      0.0378,
+      0.026
+     ],
+     "asteroides_mediane": 0.0462
+    },
+    "polynôme degré 5": {
+     "etoiles_mediane": 0.0336,
+     "asteroides": [
+      0.0486,
+      0.3623,
+      0.129,
+      0.0345,
+      0.0361,
+      0.0347
+     ],
+     "asteroides_mediane": 0.0423
+    },
+    "degré 3 sans mouvements propres (ablation)": {
+     "etoiles_mediane": 0.0934,
+     "asteroides": [
+      0.089,
+      0.3217,
+      0.1544,
+      0.0811,
+      0.1002,
+      0.1053
+     ],
+     "asteroides_mediane": 0.1028
+    },
+    "degré 3, étoiles G < 16,5 seulement (ablation)": {
+     "etoiles_mediane": 0.0324,
+     "asteroides": [
+      0.0717,
+      0.3479,
+      0.149,
+      0.0683,
+      0.0567,
+      0.0384
+     ],
+     "n_etoiles": 306,
+     "asteroides_mediane": 0.07
+    }
+   }
+  }
+ ]
+}
