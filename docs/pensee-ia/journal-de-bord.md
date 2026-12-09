@@ -36,6 +36,7 @@ résultat est dans `docs/decouvertes.md` et dans `registry/`.
 | Intégrateur (14:40) | erreur numérique négligeable | 1,7 km de biais sur 2029 à rtol 1e-11 | critère préécrit réfuté et publié |
 | T2, honnêteté (15:55) | le sandwich corrige l'ellipse formelle | formelle 72-80 %, sandwich 46-66 %, pire. Honnête seulement à partir de 20 blocs | le remède usuel est faux sur les arcs courts (biais connu des petits nombres de blocs) |
 | Réplication (16:33) | la loi v2 se réplique | réfutée : 65,4 % des cellules contre 70 % exigés. Biais +0,11 dex | ordre de grandeur oui, facteur 2 non. Le premier verdict « à la limite » annonçait ce risque (probabilité 0,32) |
+| Tournoi des lois (16:45) | un modèle plus riche ou du gradient boosting battrait la v2 | aucun gain prouvé ; la moitié de la variance est propre à l'objet et instable dans la durée | la v3 passera par la géométrie de l'objet, pas par plus de variables d'observation |
 | Image, développement (16:13) | notre chaîne fait aussi bien que ZTF | 0,040″ contre 0,145″, 18 objets sur 18 | les mouvements propres de Gaia et le filtre adapté font l'écart |
 
 ## 3. Les comparaisons d'algorithmes faites
@@ -95,7 +96,7 @@ tester chaque étape par au moins deux chemins.
 | Conception de la chaîne image | sources d'images, état de l'art, plan, protocole, avec sources | rapport sourcé, chaque fait marqué « lu », « mesuré » ou « estimé » | `docs/chaine-images.md`. Ses estimations de volume ont été vérifiées par nous (38 Mo par pose) |
 | Architecture de configuration (copie isolée) | sortir les paramètres en dur vers `configs/`, sans toucher au scellé | en cours | à relire avant fusion |
 | Tournoi des orbites (copie isolée) | 8 candidats pour une nuit, 5 incertitudes, mêmes cas | en cours | à relire avant fusion |
-| Frontend du labo des images | une page à partir des données du labo image | en cours | à vérifier au rendu |
+| Frontend du labo des images | une page à partir des données du labo image | page de 5 sections ; l'agent a relevé une erreur dans `docs/tournoi-images.md` (degrés choisis par la validation croisée) | page publiée après vérification du rendu ; le document est corrigé |
 
 Règle tenue pour tous : un agent n'écrit ni dans le registre, ni sur un fichier scellé, ni dans le dépôt partagé.
 L'orchestratrice relit, et seule elle commite dans `main`.
