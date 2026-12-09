@@ -1,0 +1,132 @@
+{
+ "verdict": {
+  "eligibles": 118,
+  "trouves": 97,
+  "rappel": 0.822,
+  "erreur_mediane_nous": 0.0869,
+  "erreur_mediane_ztf": 0.1764,
+  "paires": 93,
+  "part_paires_gagnees": 0.817,
+  "ecart_type_z_gonfle": 2.873,
+  "hypotheses": {
+   "H1": "réfutée",
+   "H2": "tenue",
+   "H3": "réfutée",
+   "H4": "réfutée"
+  },
+  "ic95_bootstrap_quadrants": {
+   "erreur_mediane": [
+    0.0758,
+    0.1111
+   ],
+   "part_gagnees": [
+    0.756,
+    0.859
+   ]
+  }
+ },
+ "z_ecart_type_robuste": 0.67,
+ "rappel_objets_assez_brillants": {
+  "eligibles": 95,
+  "trouves_nous": 94,
+  "trouves_ztf": 91
+ },
+ "quadrants": [
+  {
+   "quadrant": "610-1-3",
+   "nuit": "20251217",
+   "poses": 0,
+   "eligibles": 0,
+   "trouves_nous": 0,
+   "trouves_ztf": 0,
+   "err_med_nous": null,
+   "err_med_ztf": null,
+   "profondeur_min": null,
+   "echec": "HTTP Error 408: 408"
+  },
+  {
+   "quadrant": "471-7-2",
+   "nuit": "20260129",
+   "poses": 2,
+   "eligibles": 8,
+   "trouves_nous": 8,
+   "trouves_ztf": 8,
+   "err_med_nous": 0.0786,
+   "err_med_ztf": 0.1794,
+   "profondeur_min": 20.25,
+   "echec": null
+  },
+  {
+   "quadrant": "568-6-4",
+   "nuit": "20260130",
+   "poses": 2,
+   "eligibles": 26,
+   "trouves_nous": 26,
+   "trouves_ztf": 23,
+   "err_med_nous": 0.0806,
+   "err_med_ztf": 0.1386,
+   "profondeur_min": 19.42,
+   "echec": null
+  },
+  {
+   "quadrant": "613-1-3",
+   "nuit": "20260205",
+   "poses": 0,
+   "eligibles": 0,
+   "trouves_nous": 0,
+   "trouves_ztf": 0,
+   "err_med_nous": null,
+   "err_med_ztf": null,
+   "profondeur_min": null,
+   "echec": "HTTP Error 408: 408"
+  },
+  {
+   "quadrant": "612-3-2",
+   "nuit": "20260208",
+   "poses": 2,
+   "eligibles": 8,
+   "trouves_nous": 8,
+   "trouves_ztf": 8,
+   "err_med_nous": 0.2034,
+   "err_med_ztf": 0.1656,
+   "profondeur_min": 20.62,
+   "echec": null
+  },
+  {
+   "quadrant": "567-11-2",
+   "nuit": "20260210",
+   "poses": 3,
+   "eligibles": 33,
+   "trouves_nous": 12,
+   "trouves_ztf": 14,
+   "err_med_nous": 0.1276,
+   "err_med_ztf": 0.1898,
+   "profondeur_min": 16.65,
+   "echec": null
+  },
+  {
+   "quadrant": "565-14-1",
+   "nuit": "20260223",
+   "poses": 3,
+   "eligibles": 20,
+   "trouves_nous": 20,
+   "trouves_ztf": 20,
+   "err_med_nous": 0.0898,
+   "err_med_ztf": 0.1679,
+   "profondeur_min": 20.11,
+   "echec": null
+  },
+  {
+   "quadrant": "469-13-1",
+   "nuit": "20260226",
+   "poses": 2,
+   "eligibles": 23,
+   "trouves_nous": 23,
+   "trouves_ztf": 23,
+   "err_med_nous": 0.0805,
+   "err_med_ztf": 0.2063,
+   "profondeur_min": 19.92,
+   "echec": null
+  }
+ ]
+}
