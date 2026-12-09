@@ -1,0 +1,18 @@
+{
+ "changements": [
+  "σ = max(0,5″, √(χ²min/ddl)) avec le χ²min de la grille la plus fine (la version 3 prenait la grille grossière)",
+  "σ = 0,5″ quand ddl < 4 (au lieu de 0,8″)",
+  "zoom adaptatif : jusqu'à 6 raffinements tant que la taille d'échantillon effective 1/Σw² < 30",
+  "6 pas de Gauss-Newton par nœud au lieu de 4"
+ ],
+ "criteres_O1": "inchangés (registry/prereg_2026-12-09.json), méthode gelée par les empreintes ci-dessous si O3 passe",
+ "criteres_O3": "inchangés : région à 50 % dans [40 ; 60] %, à 95 % dans [88 ; 99] %, mêmes 32 cas, même graine (pipeline/14 = pipeline/06 avec la nouvelle méthode)",
+ "date_utc": "2026-12-09T10:51:37+00:00",
+ "empreintes": {
+  "pipeline/14_banc_synthetique_grille4.py": "a96253e5c48b2f02ec0def018e41e9589833fdd1373f96a2b178804951f0cdbc",
+  "src/trajectoires/corps_neuf.py": "ffe88832cb0cf9c958868e111c28ffbc6e6349e82ad9c1db1d3a6774a53ef5f5",
+  "src/trajectoires/orbite.py": "7294318b5502b1ec4660c9846254d6dc218cbff6d2833d43a9768a65dee828bf"
+ },
+ "objet": "Itération 4 de la méthode corps neuf (grille_adaptative), décision D-15, après la porte O3 réfutée",
+ "transparence": "avant ce scellé, la méthode a été essayée sur 2 cas synthétiques (2025 UT12, 2025 SW, 3 h et 24 h) pour vérifier qu'elle tourne ; leurs rangs ont été vus. Aucun objet d'O1 n'a été touché."
+}
