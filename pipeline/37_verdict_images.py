@@ -3,11 +3,13 @@
 import json, math, sys
 import numpy as np
 from scipy.stats import wilcoxon
-from trajectoires.chemins import RESULTS, REGISTRY
+from trajectoires import config
+from trajectoires.chemins import RESULTS
 
-P = json.load(open(REGISTRY / 'prereg_test_images_2026-12-09.json'))
+CFG = config.charge('images_test')            # seuils et inflation : configs/images_test.json (scellés par le préenregistrement)
+HYP, VERD = CFG['hypotheses'], CFG['verdict']
 D = json.load(open(sys.argv[1] if len(sys.argv) > 1 else RESULTS / 'test_images.json'))
-INF = P['inflation_incertitude']
+INF = CFG['inflation_incertitude']
 poses = [p for p in D if 'objets' in p]
 elig = [(p['quadrant'], p['pose'], o) for p in poses for o in p['objets'] if not o.get('hors_cadre') and 'erreur' not in o]
 
@@ -24,13 +26,14 @@ def stats(sel):
 
 S = stats(elig)
 a, b = np.array([x for x, _ in S['paires']]), np.array([y for _, y in S['paires']])
-p_w = float(wilcoxon(a, b, alternative='less').pvalue) if len(a) >= 6 else math.nan
+p_w = float(wilcoxon(a, b, alternative='less').pvalue) if len(a) >= VERD['paires_min_wilcoxon'] else math.nan
 rappel = S['trouves'] / S['eligibles'] if S['eligibles'] else math.nan
-H = dict(H1=S['err_med'] <= 0.08, H2=p_w < 0.05, H3=rappel >= 0.90, H4=0.8 <= S['z_sd'] <= 1.25)
+H = dict(H1=S['err_med'] <= HYP['erreur_med_max_arcsec'], H2=p_w < HYP['p_wilcoxon_max'], H3=rappel >= HYP['rappel_min'],
+         H4=HYP['z_sd_plage'][0] <= S['z_sd'] <= HYP['z_sd_plage'][1])
 
 # compléments : bootstrap par quadrant-nuit (les poses d'une même nuit partagent seeing, calibration et objets)
-groupes = sorted({tuple(q) for q, _, _ in elig}); rng = np.random.default_rng(0); bm, bg = [], []
-for _ in range(4000):
+groupes = sorted({tuple(q) for q, _, _ in elig}); rng = np.random.default_rng(VERD['graine_bootstrap']); bm, bg = [], []
+for _ in range(VERD['bootstrap']):
     tire = [groupes[i] for i in rng.integers(0, len(groupes), len(groupes))]
     sel = [e for g in tire for e in elig if tuple(e[0]) == g]
     s = stats(sel)

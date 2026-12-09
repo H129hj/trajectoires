@@ -3,12 +3,15 @@
 # Sortie : console (puis registry/verdict_loi_precision_2026-12-09.json par l'équipe).
 import json, math
 import numpy as np
+from trajectoires import config
 from trajectoires.chemins import RESULTS, REGISTRY
 
+LOI = config.charge('loi_precision')          # facteur de tolérance et plafond : configs/loi_precision.json
 P = json.load(open(REGISTRY / 'prereg_loi_precision_2026-12-09.json'))
 S1 = json.load(open(REGISTRY / 'loi_precision_scellee_2026-12-09.json'))
 S2 = json.load(open(REGISTRY / 'loi_precision_v2_scellee_2026-12-09.json'))
-PLAF = math.log10(648000.0)
+PLAF = math.log10(LOI['plafond_erreur_arcsec'])
+TOL = math.log10(LOI['facteur_tolerance'])      # « à un facteur 2 près »
 
 
 def v1(la, lh):
@@ -27,7 +30,7 @@ def juge(points, loi):
     for des, L, hb, la, lh, le in points:
         cell.setdefault((L, hb), []).append((le - loi(la, lh), le - S1['modele_nul_median_par_horizon'][str(hb)]))
     elig = {k: v for k, v in cell.items() if len({1 for _ in v}) and len(v) >= P['criteres']['objets_min_par_cellule']}
-    ok = {f'L={k[0]} H={k[1]}': abs(float(np.median([r for r, _ in v]))) <= math.log10(2) for k, v in elig.items()}
+    ok = {f'L={k[0]} H={k[1]}': abs(float(np.median([r for r, _ in v]))) <= TOL for k, v in elig.items()}
     part = sum(ok.values()) / max(len(ok), 1)
     e_loi = float(np.median([abs(r) for v in cell.values() for r, _ in v]))
     e_nul = float(np.median([abs(n) for v in cell.values() for _, n in v]))

@@ -1,0 +1,64 @@
+{
+  "source": "pipeline/27_figure_loi.py (présentation de la figure de la loi de précision)",
+  "classes": [
+    {
+      "h_lo": 0.5,
+      "h_repr": 1,
+      "nom": "horizon 0,5-2 j",
+      "couleur": "#2a78d6"
+    },
+    {
+      "h_lo": 2,
+      "h_repr": 4,
+      "nom": "2-7 j",
+      "couleur": "#1fc16b"
+    },
+    {
+      "h_lo": 7,
+      "h_repr": 15,
+      "nom": "7-30 j",
+      "couleur": "#fa7319"
+    },
+    {
+      "h_lo": 30,
+      "h_repr": 60,
+      "nom": "30-100 j",
+      "couleur": "#d92036"
+    },
+    {
+      "h_lo": 100,
+      "h_repr": 200,
+      "nom": "> 100 j",
+      "couleur": "#7a4fd6"
+    }
+  ],
+  "arc_j": {
+    "min": 0.01,
+    "max": 35,
+    "n": 200
+  },
+  "x_reperes_j": 0.011,
+  "reperes": [
+    {
+      "valeur": 648000,
+      "texte": "180°"
+    },
+    {
+      "valeur": 3600,
+      "texte": "1°"
+    },
+    {
+      "valeur": 60,
+      "texte": "1′"
+    },
+    {
+      "valeur": 1,
+      "texte": "1″"
+    }
+  ],
+  "figure": {
+    "largeur": 9,
+    "hauteur": 6,
+    "dpi": 150
+  }
+}

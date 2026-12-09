@@ -1,0 +1,9 @@
+{
+  "source": "pipeline/18_aveugle_O1.py, 20_aveugle_O1bis.py et 29_verite_independante.py (même règle de choix des cibles, vérifiée par le contrôle de 29) ; relue par 34_labo_donnees.py",
+  "fenetres_j": [0.125, 1.0],
+  "horizons_cibles_j": [1, 3, 7, 30],
+  "marge_apres_fenetre_j": 0.5,
+  "facteur_horizon_max": 1.5,
+  "marge_horizon_max_j": 1,
+  "tolerance_jours": 0.011
+}

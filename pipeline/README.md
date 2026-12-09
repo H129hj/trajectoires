@@ -87,3 +87,5 @@ Chaque ligne donne le rôle du script, ce qu'il produit, la cible `make` qui le 
 2. Un résultat qui sert un verdict garde son empreinte dans le verdict (`sha256_resultats`).
 3. Les trois modules du cœur (`corps_neuf.py`, `orbite.py`, `yarkovsky.py`) n'ont qu'une version scellée.
    Une amélioration va dans un module neuf, par exemple `src/trajectoires/initial.py`.
+4. Un paramètre d'expérience (liste d'objets, champ, seuil, graine, durée, classe d'horizon, rayon) vit dans
+   `configs/<expérience>.json`, lu par `config.charge(...)` : jamais en dur dans un script neuf (voir `configs/README.md`).

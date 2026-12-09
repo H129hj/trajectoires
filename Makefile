@@ -3,7 +3,7 @@ PY ?= .venv/bin/python
 P := pipeline
 BSP := data/external/de440s.bsp
 
-.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit horizon loi honnetete verite integrateur replication chaos labo images agnostique tout
+.PHONY: help install data test test-rapide eda apophis bancs synthetique calibration maths sceau visuels porte4 yarkovsky aveugle biais aveugle-bis verdicts audit horizon loi honnetete verite integrateur replication chaos labo images agnostique tout configs
 
 help:
 	@grep -E '^[a-z0-9-]+:.*## ' Makefile | awk -F':.*## ' '{printf "  %-13s %s\n", $$1, $$2}'
@@ -117,6 +117,9 @@ images: ## chaîne image ZTF : essai de développement, test préenregistré, ve
 	$(PY) -u $(P)/35_essai_images.py
 	$(PY) -u $(P)/36_test_images.py > results/test_images.log
 	$(PY) $(P)/37_verdict_images.py
+
+configs: ## empreintes sha256 des configs/*.json, à sceller dans un préenregistrement
+	$(PY) -m trajectoires.config
 
 agnostique: loi honnetete verite replication ## toute la partie agnostique (plusieurs heures)
 

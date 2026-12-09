@@ -1,0 +1,33 @@
+{
+  "source": "registry/prereg_test_images_2026-12-09.json (règle de tirage, inflation 1,56, seuils des hypothèses H1 à H4) ; pipeline/36_test_images.py (pose, rayons, quadrant exclu) ; pipeline/37_verdict_images.py (verdict : bootstrap, graine, paires minimales)",
+  "regle": {
+    "longitudes_ecliptiques": [80, 90, 100, 110, 120, 130, 140, 150, 160, 170],
+    "jd_min": 2461010.0,
+    "jd_max": 2461100.0,
+    "seeing_max": 3.0,
+    "poses_max_par_nuit": 3,
+    "quadrants_nuits": 8,
+    "objets_min": 3,
+    "v_max": 19.5,
+    "graine": 20261209
+  },
+  "inflation_incertitude": 1.56,
+  "hypotheses": {
+    "erreur_med_max_arcsec": 0.08,
+    "p_wilcoxon_max": 0.05,
+    "rappel_min": 0.9,
+    "z_sd_plage": [0.8, 1.25]
+  },
+  "pose": {
+    "exptime_s": 30.0,
+    "centre_px": [1536.5, 1540.5],
+    "rayon_skybot_tirage_deg": 0.6,
+    "rayon_skybot_deg": 0.62
+  },
+  "quadrant_developpement_exclu": ["520", "11", "4"],
+  "verdict": {
+    "bootstrap": 4000,
+    "graine_bootstrap": 0,
+    "paires_min_wilcoxon": 6
+  }
+}

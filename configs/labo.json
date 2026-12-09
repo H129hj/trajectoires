@@ -1,0 +1,35 @@
+{
+  "source": "pipeline/34_labo_donnees.py ; la règle des cibles (fenêtres, horizons) vient de cibles_aveugle (pipeline/18, 20)",
+  "objets": ["2025 UV", "2025 UQ4", "2025 SE4", "2025 RS5", "2025 SW"],
+  "eps_grille": 2e-05,
+  "nettoyage": {
+    "doublon_s": 60.0,
+    "doublon_arcsec": 5.0
+  },
+  "fenetre": {
+    "mesures_min": 3,
+    "echantillon_fibre": 600,
+    "echantillon_ciel": 500,
+    "graine_fibre": 0,
+    "graine_ciel": 1,
+    "rtol": 1e-09
+  },
+  "balayage": {
+    "sigma0": 0.5,
+    "grille1": [36, 31],
+    "grille2": [30, 30],
+    "iters": 6,
+    "ess_min": 30,
+    "zooms_max": 6,
+    "rho_min": 0.001,
+    "rho_max": 5.0,
+    "rdot_max": 0.03,
+    "seuil_logw": -25.0
+  },
+  "ajustement": {
+    "L_j": 8,
+    "mesures_min": 6,
+    "arc_min_j": 2.0,
+    "seuil_chi_sigma": 3.0
+  }
+}

@@ -4,13 +4,15 @@
 # Sortie : results/croissance_chaos.json
 import json
 import numpy as np
+from trajectoires import config
 from trajectoires.chemins import RESULTS
-PLANCHER = 0.42
+CFG = config.charge('croissance_chaos')       # paramètres : configs/croissance_chaos.json
+PLANCHER = CFG['plancher_bruit_arcsec']
 series = []
-for ph in ('apprentissage', 'test'):
+for ph in CFG['phases']:
     for l in json.load(open(RESULTS / f'loi_precision_{ph}.json')):
-        cs = [c for c in l.get('cellules', []) if c['err_med_arcsec'] > 2 * PLANCHER]
-        if l.get('methode') != 'moindres carres' or len(cs) < 3:
+        cs = [c for c in l.get('cellules', []) if c['err_med_arcsec'] > CFG['facteur_plancher'] * PLANCHER]
+        if l.get('methode') != CFG['methode'] or len(cs) < CFG['classes_min']:
             continue
         H = np.array([c['h_med'] for c in cs]); E = np.array([c['err_med_arcsec'] for c in cs])
         Ec = np.log10(np.sqrt(E ** 2 - PLANCHER ** 2))
