@@ -1,0 +1,29 @@
+{
+ "T5a": {
+  "c95_24h": [
+   0.824,
+   51
+  ],
+  "c95_3h": [
+   0.909,
+   44
+  ],
+  "erreurs": 1,
+  "n_cas": 31,
+  "verdict": "prédiction tenue : sur banc biaisé, l'itération 4 couvre 82,4 % à 95 % à 24 h (< 85 %) et 90,9 % à 3 h (≥ 85 %). Des biais de station de 0,206″ suffisent en principe à faire échouer la strate 24 h."
+ },
+ "T5b": {
+  "c50": 0.5,
+  "c95": 0.959,
+  "n_cas": 32,
+  "n_cibles": 98,
+  "verdict": "passée : 50,0 % à 50 % et 95,9 % à 95 %"
+ },
+ "date_utc": "2026-12-09T12:16:40+00:00",
+ "note_avant_O1bis": "écrit avant le lancement d'O1-bis : l'analyse rétrospective (aveugle_O1_retro_iter5.json) et le diagnostic exploratoire M12 suggèrent que l'échec réel à 24 h vient d'une erreur sur ρ̇ et non des biais de station ; l'auteur s'attend donc à un échec d'O1-bis à 24 h.",
+ "objet": "Itération 5 : test du mécanisme T5a et porte T5b (registry/prereg_iter5_2026-12-09.json)",
+ "sha256_sources": {
+  "synth_biais_grille4_resultats.json": "40b6657dece1edb8cb36654e634545302ec5466a33b2f5c28a84314381c6f833",
+  "synth_biais_grille5_resultats.json": "42a373ff9cff6f05f144069a5b9e060af9b93f77a6a0e4d2809ca1f005a5f73f"
+ }
+}

@@ -1,0 +1,1226 @@
+[
+ {
+  "des": "2025 SJ15",
+  "fenetre_j": 1.0,
+  "n_nuit": 4,
+  "arc_h": 23.49,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.67,
+  "zooms": 6,
+  "ess": 21.8,
+  "n_ech": 1200,
+  "zoom": [
+   0.005577688844824643,
+   0.006727994992285222,
+   0.012580261593341262,
+   0.01690844233055886
+  ],
+  "rho_med": 0.006079160598213781,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 7.0,
+    "rang": 0.155,
+    "rayon95_arcmin": 3.222
+   },
+   {
+    "jours": 33.63,
+    "rang": 0.371,
+    "rayon95_arcmin": 4.568
+   }
+  ]
+ },
+ {
+  "des": "2025 UO6",
+  "fenetre_j": 1.0,
+  "n_nuit": 8,
+  "arc_h": 19.47,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.665,
+  "ddl": 10,
+  "chi2_min": 4.43,
+  "zooms": 2,
+  "ess": 33.0,
+  "n_ech": 1200,
+  "zoom": [
+   0.07657833221307184,
+   0.10101083998973734,
+   -0.009862068965517239,
+   -0.004896551724137926
+  ],
+  "rho_med": 0.08776801249524986,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 2.0,
+    "rang": 0.168,
+    "rayon95_arcmin": 0.99
+   },
+   {
+    "jours": 4.19,
+    "rang": 0.163,
+    "rayon95_arcmin": 9.441
+   },
+   {
+    "jours": 30.87,
+    "rang": 0.018,
+    "rayon95_arcmin": 132.378
+   }
+  ]
+ },
+ {
+  "des": "2025 TO8",
+  "fenetre_j": 1.0,
+  "n_nuit": 15,
+  "arc_h": 20.76,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 24,
+  "chi2_min": 5.54,
+  "zooms": 6,
+  "ess": 8.9,
+  "n_ech": 1200,
+  "zoom": [
+   0.16197232430588193,
+   0.2011768595896696,
+   -0.03,
+   -0.02431333661512575
+  ],
+  "rho_med": 0.19196454094575552,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.76,
+    "rang": 0.203,
+    "rayon95_arcmin": 1.069
+   },
+   {
+    "jours": 3.18,
+    "rang": 0.249,
+    "rayon95_arcmin": 6.651
+   },
+   {
+    "jours": 7.68,
+    "rang": 0.172,
+    "rayon95_arcmin": 51.359
+   },
+   {
+    "jours": 31.04,
+    "rang": 0.298,
+    "rayon95_arcmin": 14.881
+   }
+  ]
+ },
+ {
+  "des": "2025 VU2",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 0.88,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.2,
+  "zooms": 1,
+  "ess": 364.7,
+  "n_ech": 1171,
+  "zoom": [
+   0.003376169843250776,
+   0.5595079850092319,
+   -0.022,
+   0.014000000000000005
+  ],
+  "rho_med": 0.12176031559930511,
+  "part_admissible": 0.976,
+  "cibles": [
+   {
+    "jours": 10.94,
+    "rang": 0.827,
+    "rayon95_arcmin": 9707.9
+   },
+   {
+    "jours": 38.95,
+    "rang": 0.632,
+    "rayon95_arcmin": 6596.59
+   }
+  ]
+ },
+ {
+  "des": "2025 SN3",
+  "fenetre_j": 1.0,
+  "n_nuit": 22,
+  "arc_h": 18.14,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.561,
+  "ddl": 38,
+  "chi2_min": 11.97,
+  "zooms": 3,
+  "ess": 42.0,
+  "n_ech": 1200,
+  "zoom": [
+   0.00432257759179771,
+   0.004405921288443151,
+   0.012211652794292514,
+   0.012411414982164094
+  ],
+  "rho_med": 0.004361400655519664,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.53,
+    "rang": 0.691,
+    "rayon95_arcmin": 0.05
+   },
+   {
+    "jours": 8.72,
+    "rang": 0.859,
+    "rayon95_arcmin": 0.093
+   },
+   {
+    "jours": 37.75,
+    "rang": 0.893,
+    "rayon95_arcmin": 0.111
+   }
+  ]
+ },
+ {
+  "des": "2025 VB7",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 0.27,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.12,
+  "zooms": 1,
+  "ess": 597.2,
+  "n_ech": 1185,
+  "zoom": [
+   0.0010000000000000002,
+   0.5595079850092319,
+   -0.016,
+   0.020000000000000004
+  ],
+  "rho_med": 0.02711869320475915,
+  "part_admissible": 0.988,
+  "cibles": [
+   {
+    "jours": 35.88,
+    "rang": 0.825,
+    "rayon95_arcmin": 9430.253
+   }
+  ]
+ },
+ {
+  "des": "2025 RH2",
+  "fenetre_j": 1.0,
+  "n_nuit": 11,
+  "arc_h": 21.0,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 16,
+  "chi2_min": 2.97,
+  "zooms": 3,
+  "ess": 30.5,
+  "n_ech": 1200,
+  "zoom": [
+   0.20931204745957968,
+   0.24899673274965203,
+   0.0064613555291319884,
+   0.008872770511296077
+  ],
+  "rho_med": 0.2273506214834886,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.997,
+    "rayon95_arcmin": 0.099
+   },
+   {
+    "jours": 9.92,
+    "rang": 0.96,
+    "rayon95_arcmin": 3.646
+   },
+   {
+    "jours": 40.85,
+    "rang": 0.964,
+    "rayon95_arcmin": 16.42
+   }
+  ]
+ },
+ {
+  "des": "2025 SX14",
+  "fenetre_j": 1.0,
+  "n_nuit": 7,
+  "arc_h": 13.27,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 56512.667,
+  "ddl": 8,
+  "chi2_min": 25549451909.92,
+  "zooms": 2,
+  "ess": 33.3,
+  "n_ech": 1200,
+  "zoom": [
+   0.0010000000000000002,
+   0.0011152596005712682,
+   -0.007586206896551725,
+   -0.005517241379310343
+  ],
+  "rho_med": 0.0010051553435874462,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 3.68,
+    "rang": 0.659,
+    "rayon95_arcmin": 1855.14
+   },
+   {
+    "jours": 10.84,
+    "rang": 0.671,
+    "rayon95_arcmin": 1843.782
+   },
+   {
+    "jours": 30.88,
+    "rang": 0.67,
+    "rayon95_arcmin": 1851.971
+   }
+  ]
+ },
+ {
+  "des": "2025 VA4",
+  "fenetre_j": 1.0,
+  "n_nuit": 4,
+  "arc_h": 0.41,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 2.13,
+  "zooms": 1,
+  "ess": 420.7,
+  "n_ech": 1173,
+  "zoom": [
+   0.0010000000000000002,
+   0.43865333106187016,
+   -0.008,
+   0.03
+  ],
+  "rho_med": 0.04575771163670324,
+  "part_admissible": 0.978,
+  "cibles": [
+   {
+    "jours": 5.0,
+    "rang": 0.812,
+    "rayon95_arcmin": 9777.684
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.668,
+    "rayon95_arcmin": 8546.978
+   }
+  ]
+ },
+ {
+  "des": "2025 SV",
+  "fenetre_j": 1.0,
+  "n_nuit": 10,
+  "arc_h": 18.08,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 14,
+  "chi2_min": 1.41,
+  "zooms": 6,
+  "ess": 12.9,
+  "n_ech": 1200,
+  "zoom": [
+   0.026015797874409337,
+   0.033008569434184,
+   0.007208430302953772,
+   0.012791569697046232
+  ],
+  "rho_med": 0.028032522770221953,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 2.0,
+    "rang": 0.293,
+    "rayon95_arcmin": 1.464
+   },
+   {
+    "jours": 4.04,
+    "rang": 0.245,
+    "rayon95_arcmin": 3.638
+   },
+   {
+    "jours": 8.99,
+    "rang": 0.213,
+    "rayon95_arcmin": 6.169
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.133,
+    "rayon95_arcmin": 8.426
+   }
+  ]
+ },
+ {
+  "des": "2025 RK1",
+  "fenetre_j": 1.0,
+  "n_nuit": 8,
+  "arc_h": 20.72,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.662,
+  "ddl": 10,
+  "chi2_min": 4.38,
+  "zooms": 6,
+  "ess": 28.6,
+  "n_ech": 1200,
+  "zoom": [
+   0.03962461861012284,
+   0.04397488867168395,
+   0.0024823485997785893,
+   0.007131985731272295
+  ],
+  "rho_med": 0.041701168362223456,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 3.01,
+    "rang": 0.536,
+    "rayon95_arcmin": 1.111
+   },
+   {
+    "jours": 10.8,
+    "rang": 0.502,
+    "rayon95_arcmin": 5.329
+   },
+   {
+    "jours": 31.77,
+    "rang": 0.203,
+    "rayon95_arcmin": 2.57
+   }
+  ]
+ },
+ {
+  "des": "2025 UT12",
+  "fenetre_j": 1.0,
+  "n_nuit": 15,
+  "arc_h": 22.34,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 24,
+  "chi2_min": 4.85,
+  "zooms": 1,
+  "ess": 33.3,
+  "n_ech": 1200,
+  "zoom": [
+   0.9102821015130391,
+   1.8889939860461757,
+   0.0040000000000000036,
+   0.014000000000000005
+  ],
+  "rho_med": 1.2456242788866625,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.792,
+    "rayon95_arcmin": 0.108
+   },
+   {
+    "jours": 9.58,
+    "rang": 0.647,
+    "rayon95_arcmin": 5.726
+   },
+   {
+    "jours": 31.68,
+    "rang": 0.627,
+    "rayon95_arcmin": 40.614
+   }
+  ]
+ },
+ {
+  "des": "2025 UE12",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 23.09,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 1150612.95,
+  "zooms": 6,
+  "ess": 3.8,
+  "n_ech": 1200,
+  "zoom": [
+   0.0055784385235256445,
+   0.005582524348270171,
+   -0.015791189562320472,
+   -0.015780705508014206
+  ],
+  "rho_med": 0.0055788235375938315,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 2.01,
+    "rang": 1.0,
+    "rayon95_arcmin": 0.034
+   },
+   {
+    "jours": 10.14,
+    "rang": 1.0,
+    "rayon95_arcmin": 0.029
+   },
+   {
+    "jours": 39.44,
+    "rang": 1.0,
+    "rayon95_arcmin": 0.034
+   }
+  ]
+ },
+ {
+  "des": "2025 TZ2",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 0.92,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.14,
+  "zooms": 1,
+  "ess": 60.9,
+  "n_ech": 1167,
+  "zoom": [
+   0.001626933173255821,
+   0.7136596558637244,
+   -0.022,
+   0.014000000000000005
+  ],
+  "rho_med": 0.006099773392893925,
+  "part_admissible": 0.973,
+  "cibles": [
+   {
+    "jours": 1.65,
+    "rang": 0.211,
+    "rayon95_arcmin": 9700.77
+   },
+   {
+    "jours": 4.92,
+    "rang": 0.228,
+    "rayon95_arcmin": 10318.218
+   },
+   {
+    "jours": 38.8,
+    "rang": 0.253,
+    "rayon95_arcmin": 10302.156
+   }
+  ]
+ },
+ {
+  "des": "2025 UG5",
+  "fenetre_j": 1.0,
+  "n_nuit": 13,
+  "arc_h": 23.33,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 611.067,
+  "ddl": 20,
+  "chi2_min": 7468050.44,
+  "zooms": 6,
+  "ess": 11.6,
+  "n_ech": 1200,
+  "zoom": [
+   0.002337938997880177,
+   0.010135106035903861,
+   -0.03,
+   -0.01578334153781438
+  ],
+  "rho_med": 0.008934515533803672,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.85,
+    "rang": 0.994,
+    "rayon95_arcmin": 29.547
+   },
+   {
+    "jours": 3.81,
+    "rang": 0.998,
+    "rayon95_arcmin": 40.228
+   },
+   {
+    "jours": 7.86,
+    "rang": 0.997,
+    "rayon95_arcmin": 44.656
+   },
+   {
+    "jours": 34.87,
+    "rang": 0.772,
+    "rayon95_arcmin": 156.636
+   }
+  ]
+ },
+ {
+  "des": "2025 UF4",
+  "fenetre_j": 1.0,
+  "n_nuit": 20,
+  "arc_h": 23.67,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 34,
+  "chi2_min": 5.8,
+  "zooms": 6,
+  "ess": 22.4,
+  "n_ech": 1200,
+  "zoom": [
+   0.023262347192601,
+   0.023811867411708116,
+   0.005096285634705304,
+   0.005210299725285992
+  ],
+  "rho_med": 0.023533203485146384,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.58,
+    "rang": 0.788,
+    "rayon95_arcmin": 0.055
+   },
+   {
+    "jours": 3.61,
+    "rang": 0.75,
+    "rayon95_arcmin": 0.211
+   },
+   {
+    "jours": 9.88,
+    "rang": 0.591,
+    "rayon95_arcmin": 0.558
+   },
+   {
+    "jours": 37.27,
+    "rang": 0.376,
+    "rayon95_arcmin": 1.137
+   }
+  ]
+ },
+ {
+  "des": "2025 SW",
+  "fenetre_j": 1.0,
+  "n_nuit": 34,
+  "arc_h": 23.27,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.529,
+  "ddl": 62,
+  "chi2_min": 17.33,
+  "zooms": 6,
+  "ess": 12.3,
+  "n_ech": 1200,
+  "zoom": [
+   0.049272788069278706,
+   0.050853901038468784,
+   0.025243134453364856,
+   0.02603207124086515
+  ],
+  "rho_med": 0.05017003082168205,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.51,
+    "rang": 0.921,
+    "rayon95_arcmin": 0.052
+   },
+   {
+    "jours": 3.34,
+    "rang": 0.605,
+    "rayon95_arcmin": 0.118
+   },
+   {
+    "jours": 7.03,
+    "rang": 0.612,
+    "rayon95_arcmin": 0.189
+   },
+   {
+    "jours": 30.08,
+    "rang": 0.834,
+    "rayon95_arcmin": 0.319
+   }
+  ]
+ },
+ {
+  "des": "2025 UO6",
+  "fenetre_j": 0.125,
+  "erreur": "zero-size array to reduction operation minimum which has no identity"
+ },
+ {
+  "des": "2025 TO8",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 1.02,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.12,
+  "zooms": 1,
+  "ess": 279.6,
+  "n_ech": 1194,
+  "zoom": [
+   0.003376169843250776,
+   0.43865333106187016,
+   -0.03,
+   0.012000000000000004
+  ],
+  "rho_med": 0.14381066940346815,
+  "part_admissible": 0.995,
+  "cibles": [
+   {
+    "jours": 1.04,
+    "rang": 0.404,
+    "rayon95_arcmin": 53.289
+   },
+   {
+    "jours": 3.18,
+    "rang": 0.332,
+    "rayon95_arcmin": 650.637
+   },
+   {
+    "jours": 7.68,
+    "rang": 0.007,
+    "rayon95_arcmin": 3759.103
+   },
+   {
+    "jours": 31.04,
+    "rang": 0.625,
+    "rayon95_arcmin": 3808.695
+   }
+  ]
+ },
+ {
+  "des": "2025 VU2",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.88,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.07,
+  "zooms": 1,
+  "ess": 471.7,
+  "n_ech": 1181,
+  "zoom": [
+   0.0026469115502402527,
+   0.5595079850092319,
+   -0.022,
+   0.014000000000000005
+  ],
+  "rho_med": 0.0594043883119326,
+  "part_admissible": 0.984,
+  "cibles": [
+   {
+    "jours": 10.94,
+    "rang": 0.131,
+    "rayon95_arcmin": 8845.581
+   },
+   {
+    "jours": 38.95,
+    "rang": 0.852,
+    "rayon95_arcmin": 7790.561
+   }
+  ]
+ },
+ {
+  "des": "2025 SN3",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.64,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.0,
+  "zooms": 1,
+  "ess": 70.6,
+  "n_ech": 1200,
+  "zoom": [
+   0.0010000000000000002,
+   0.018544634886476504,
+   0.0,
+   0.03
+  ],
+  "rho_med": 0.0020119318459226676,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.53,
+    "rang": 0.557,
+    "rayon95_arcmin": 153.692
+   },
+   {
+    "jours": 8.72,
+    "rang": 0.557,
+    "rayon95_arcmin": 203.734
+   },
+   {
+    "jours": 37.75,
+    "rang": 0.487,
+    "rayon95_arcmin": 243.546
+   }
+  ]
+ },
+ {
+  "des": "2025 VB7",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.27,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.07,
+  "zooms": 1,
+  "ess": 552.3,
+  "n_ech": 1178,
+  "zoom": [
+   0.0010000000000000002,
+   0.5595079850092319,
+   -0.016,
+   0.020000000000000004
+  ],
+  "rho_med": 0.03036803297275957,
+  "part_admissible": 0.982,
+  "cibles": [
+   {
+    "jours": 35.88,
+    "rang": 0.452,
+    "rayon95_arcmin": 9138.855
+   }
+  ]
+ },
+ {
+  "des": "2025 RH2",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.6,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.0,
+  "zooms": 6,
+  "ess": 19.8,
+  "n_ech": 1193,
+  "zoom": [
+   0.0010000000000000002,
+   0.43865333106187054,
+   -0.014758620689655172,
+   0.020000000000000007
+  ],
+  "rho_med": 0.0017864310829762706,
+  "part_admissible": 0.994,
+  "cibles": [
+   {
+    "jours": 1.08,
+    "rang": 0.109,
+    "rayon95_arcmin": 1091.254
+   },
+   {
+    "jours": 9.92,
+    "rang": 0.109,
+    "rayon95_arcmin": 1097.39
+   },
+   {
+    "jours": 40.85,
+    "rang": 0.06,
+    "rayon95_arcmin": 765.734
+   }
+  ]
+ },
+ {
+  "des": "2025 SX14",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.86,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.0,
+  "zooms": 6,
+  "ess": 26.5,
+  "n_ech": 1200,
+  "zoom": [
+   0.0010000000000000002,
+   0.9102821015130392,
+   -0.010000000000000002,
+   0.03
+  ],
+  "rho_med": 0.0022743924423293147,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.03,
+    "rang": 0.96,
+    "rayon95_arcmin": 10.696
+   },
+   {
+    "jours": 3.68,
+    "rang": 0.965,
+    "rayon95_arcmin": 11.234
+   },
+   {
+    "jours": 10.84,
+    "rang": 0.963,
+    "rayon95_arcmin": 11.877
+   },
+   {
+    "jours": 30.88,
+    "rang": 0.91,
+    "rayon95_arcmin": 18.715
+   }
+  ]
+ },
+ {
+  "des": "2025 VA4",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.41,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.9,
+  "zooms": 1,
+  "ess": 516.0,
+  "n_ech": 1198,
+  "zoom": [
+   0.0010000000000000002,
+   0.43865333106187016,
+   -0.008,
+   0.03
+  ],
+  "rho_med": 0.03076615100280279,
+  "part_admissible": 0.998,
+  "cibles": [
+   {
+    "jours": 5.0,
+    "rang": 0.729,
+    "rayon95_arcmin": 428.613
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.74,
+    "rayon95_arcmin": 3442.222
+   }
+  ]
+ },
+ {
+  "des": "2025 SV",
+  "fenetre_j": 0.125,
+  "n_nuit": 7,
+  "arc_h": 2.49,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 8,
+  "chi2_min": 1.0,
+  "zooms": 1,
+  "ess": 277.6,
+  "n_ech": 1184,
+  "zoom": [
+   0.011398522810475967,
+   0.43865333106187016,
+   -0.022,
+   0.014000000000000005
+  ],
+  "rho_med": 0.06554880567099365,
+  "part_admissible": 0.987,
+  "cibles": [
+   {
+    "jours": 2.0,
+    "rang": 0.451,
+    "rayon95_arcmin": 218.836
+   },
+   {
+    "jours": 4.04,
+    "rang": 0.969,
+    "rayon95_arcmin": 9510.681
+   },
+   {
+    "jours": 8.99,
+    "rang": 0.0,
+    "rayon95_arcmin": 5716.513
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.34,
+    "rayon95_arcmin": 9163.81
+   }
+  ]
+ },
+ {
+  "des": "2025 RK1",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.92,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.1,
+  "zooms": 1,
+  "ess": 102.6,
+  "n_ech": 1192,
+  "zoom": [
+   0.0020751742596128784,
+   0.049086008276002985,
+   -0.03,
+   0.010000000000000002
+  ],
+  "rho_med": 0.0048886019813947825,
+  "part_admissible": 0.993,
+  "cibles": [
+   {
+    "jours": 3.01,
+    "rang": 0.424,
+    "rayon95_arcmin": 10614.326
+   },
+   {
+    "jours": 10.8,
+    "rang": 0.42,
+    "rayon95_arcmin": 10485.746
+   },
+   {
+    "jours": 31.77,
+    "rang": 0.318,
+    "rayon95_arcmin": 10636.604
+   }
+  ]
+ },
+ {
+  "des": "2025 UT12",
+  "fenetre_j": 0.125,
+  "n_nuit": 8,
+  "arc_h": 2.34,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 10,
+  "chi2_min": 1.81,
+  "zooms": 6,
+  "ess": 8.8,
+  "n_ech": 1200,
+  "zoom": [
+   0.0048711787558305035,
+   0.005264168825418804,
+   0.0027918776271382948,
+   0.007326991676575507
+  ],
+  "rho_med": 0.005061124995839513,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.001,
+    "rayon95_arcmin": 10.783
+   },
+   {
+    "jours": 9.58,
+    "rang": 0.075,
+    "rayon95_arcmin": 22.81
+   },
+   {
+    "jours": 31.68,
+    "rang": 0.088,
+    "rayon95_arcmin": 24.534
+   }
+  ]
+ },
+ {
+  "des": "2025 TZ2",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.92,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 0,
+  "chi2_min": 0.11,
+  "zooms": 1,
+  "ess": 502.5,
+  "n_ech": 1178,
+  "zoom": [
+   0.0020751742596128784,
+   0.7136596558637244,
+   -0.022,
+   0.014000000000000005
+  ],
+  "rho_med": 0.061089029287090174,
+  "part_admissible": 0.982,
+  "cibles": [
+   {
+    "jours": 1.12,
+    "rang": 0.177,
+    "rayon95_arcmin": 10635.109
+   },
+   {
+    "jours": 4.92,
+    "rang": 0.861,
+    "rayon95_arcmin": 10183.889
+   },
+   {
+    "jours": 38.8,
+    "rang": 0.091,
+    "rayon95_arcmin": 8618.641
+   }
+  ]
+ },
+ {
+  "des": "2025 UG5",
+  "fenetre_j": 0.125,
+  "n_nuit": 8,
+  "arc_h": 2.18,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.697,
+  "ddl": 10,
+  "chi2_min": 4.86,
+  "zooms": 1,
+  "ess": 142.0,
+  "n_ech": 1188,
+  "zoom": [
+   0.0089364229536733,
+   4.999999999999999,
+   -0.03,
+   0.010000000000000002
+  ],
+  "rho_med": 0.03557694664280575,
+  "part_admissible": 0.99,
+  "cibles": [
+   {
+    "jours": 1.85,
+    "rang": 0.742,
+    "rayon95_arcmin": 10556.075
+   },
+   {
+    "jours": 3.81,
+    "rang": 0.088,
+    "rayon95_arcmin": 9497.436
+   },
+   {
+    "jours": 7.86,
+    "rang": 0.0,
+    "rayon95_arcmin": 10761.497
+   },
+   {
+    "jours": 34.87,
+    "rang": 0.313,
+    "rayon95_arcmin": 10629.156
+   }
+  ]
+ },
+ {
+  "des": "2025 UF4",
+  "fenetre_j": 0.125,
+  "n_nuit": 9,
+  "arc_h": 2.51,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.633,
+  "ddl": 12,
+  "chi2_min": 4.81,
+  "zooms": 1,
+  "ess": 57.2,
+  "n_ech": 1200,
+  "zoom": [
+   0.049086008276002985,
+   0.1299263222609409,
+   -0.012,
+   0.020000000000000004
+  ],
+  "rho_med": 0.0760006792041116,
+  "part_admissible": 1.0,
+  "cibles": [
+   {
+    "jours": 1.58,
+    "rang": 0.472,
+    "rayon95_arcmin": 26.535
+   },
+   {
+    "jours": 3.61,
+    "rang": 0.338,
+    "rayon95_arcmin": 116.288
+   },
+   {
+    "jours": 9.88,
+    "rang": 0.208,
+    "rayon95_arcmin": 561.782
+   },
+   {
+    "jours": 37.27,
+    "rang": 0.128,
+    "rayon95_arcmin": 2042.65
+   }
+  ]
+ },
+ {
+  "des": "2025 SW",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.48,
+  "synthetique": true,
+  "methode": "grille4",
+  "sigma": 0.5,
+  "ddl": 2,
+  "chi2_min": 0.58,
+  "zooms": 1,
+  "ess": 610.4,
+  "n_ech": 1185,
+  "zoom": [
+   0.0010000000000000002,
+   0.9102821015130391,
+   -0.008,
+   0.03
+  ],
+  "rho_med": 0.05176418864877366,
+  "part_admissible": 0.988,
+  "cibles": [
+   {
+    "jours": 1.51,
+    "rang": 0.148,
+    "rayon95_arcmin": 89.743
+   },
+   {
+    "jours": 3.34,
+    "rang": 0.135,
+    "rayon95_arcmin": 245.924
+   },
+   {
+    "jours": 7.03,
+    "rang": 0.125,
+    "rayon95_arcmin": 1548.062
+   },
+   {
+    "jours": 30.08,
+    "rang": 0.538,
+    "rayon95_arcmin": 8208.28
+   }
+  ]
+ }
+]
