@@ -61,7 +61,7 @@ fenêtré : même justesse, environ 20 fois moins de calcul, et aucun échec de 
 
 **Pourquoi le degré 3.** Le degré 1 (affine) ne suit pas la distorsion optique : il vaut à peine le WCS livré. Du
 degré 2 au degré 5, l'erreur sur les étoiles tenues à l'écart ne bouge presque plus. Le degré 3 est le meilleur sur
-les astéroïdes, et la validation croisée le choisit sur deux poses sur trois.
+les astéroïdes. La validation croisée, elle, désigne les degrés 3, 4 et 5 selon la pose, car sa courbe est plate au-delà de 2 : le degré 3 est un choix de simplicité justifié par les astéroïdes, pas une sortie de la validation croisée.
 
 **Le facteur qui pèse le plus : les mouvements propres.** Gaia DR3 donne les positions à l'époque 2016,0. Sans les
 propager à décembre 2025, soit environ 10 ans de mouvement propre, l'erreur est multipliée par 2,5 (0,094″ contre
