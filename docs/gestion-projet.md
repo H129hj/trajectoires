@@ -63,9 +63,10 @@ Une ligne par tâche. Statuts : à faire, en cours, en revue, fait. Une tâche n
 | T06 | Porte synthétique O3 (32 cas) | Programmeur | 1 h de calcul | T04 | fait : réfutée (50 % à 65,3 %) |
 | T07 | Lecture critique de l'EDA, trois constats pour l'oral | Analyste | 45 min | EDA | à faire |
 | T08 | Vérifier chaque chiffre du deck contre `results/` et `registry/` | Analyste | 45 min | deck | à faire |
-| T09 | Empreinte de `corps_neuf.py` ajoutée au registre, lancement d'O1 | Chef de projet + Programmeur | 15 min + 1 h de calcul | T06 passé | bloquée : porte O3 réfutée |
-| T15 | Décider en équipe : itération 4 (σ annoncé par station, convergence à 24 h) ou arrêt et présentation du diagnostic | Toute l'équipe, le chef de projet tranche | 15 min | T06 | à faire |
-| T10 | Calibration O1, verdict « réfuté » ou « corroboré » | Programmeur, lu par l'Analyste | 30 min | T09 | à faire |
+| T09 | Empreinte de `corps_neuf.py` ajoutée au registre, lancement d'O1 | Chef de projet + Programmeur | 15 min + 1 h de calcul | T06 passé | fait : porte de l'itération 4 passée, O1 lancé et scellé |
+| T15 | Décider en équipe : itération 4 ou arrêt | Toute l'équipe, le chef de projet tranche | 15 min | T06 | fait : itération 4 (go d'Hugo), porte passée |
+| T16 | Décider en équipe : itération 5 (σ par station, terme systématique, banc avec biais, nouveau tirage) ou arrêt au 16/12 | Toute l'équipe, le chef de projet tranche | 15 min | T10 | à faire |
+| T10 | Calibration O1, verdict « réfuté » ou « corroboré » | Programmeur, lu par l'Analyste | 30 min | T09 | fait : 3 h corroboré, 24 h réfuté |
 | T11 | Relire le journal des décisions et la structure (relecture croisée) | Programmeur | 20 min | T04 | à faire |
 | T12 | Répartir l'oral : qui dit quelle partie | Chef de projet | 20 min | deck | à faire |
 | T13 | Répétition chronométrée de l'oral | Toute l'équipe | 30 min | T08, T12 | à faire |
