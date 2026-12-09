@@ -1,0 +1,3057 @@
+{
+ "stations_obscodes": {
+  "codes": 2743,
+  "avec_parallaxe": 2712,
+  "sans_parallaxe": 31
+ },
+ "apophis_schema": {
+  "ADES_DF": null,
+  "OBS80": "str, 882171 caractères",
+  "OBS_DF": null,
+  "XML": null
+ },
+ "apophis_lignes": {
+  "total": 10891,
+  "lues": 8162,
+  "exclues": {
+   "type S": 1364,
+   "type s": 1364,
+   "type X": 1
+  },
+  "note2": {
+   "C": 8162,
+   "S": 1364,
+   "s": 1364,
+   "X": 1
+  },
+  "stations_satellite": {
+   "C57": 1322,
+   "C51": 18,
+   "C53": 17,
+   "275": 7
+  },
+  "note1": {
+   " ": 5558,
+   "K": 956,
+   "2": 703,
+   "1": 474,
+   "5": 211,
+   "8": 49,
+   "3": 41,
+   "7": 32,
+   "[": 24,
+   "H": 18,
+   "'": 15,
+   ".": 13,
+   "d": 13,
+   "|": 12,
+   "4": 6,
+   "0": 6,
+   "b": 5,
+   "Q": 4,
+   "*": 4,
+   "`": 4,
+   "I": 3,
+   "%": 3,
+   "G": 3,
+   "\\": 2,
+   "+": 2,
+   "F": 1
+  },
+  "cols57_65_non_vides": 1398
+ },
+ "apophis_doublons": {
+  "lignes_identiques": 0,
+  "meme_station_meme_instant": 1,
+  "quasi_doublons_moins_1s": 2,
+  "quasi_doublons": [
+   {
+    "st": "B67",
+    "dt_s": 0.0,
+    "sep_arcsec": 0.178,
+    "date": "2021-04-01"
+   },
+   {
+    "st": "B72",
+    "dt_s": 0.864,
+    "sep_arcsec": 0.499,
+    "date": "2021-03-06"
+   }
+  ]
+ },
+ "apophis_precision": {
+  "decimales_temps": {
+   "5": 6150,
+   "6": 2012
+  },
+  "decimales_ra": {
+   "2": 7038,
+   "3": 1124
+  },
+  "decimales_dec": {
+   "1": 7038,
+   "2": 1124
+  },
+  "par_annee": [
+   {
+    "annee": 2004,
+    "n": 329,
+    "t6": 0.04,
+    "ra3": 0.036,
+    "de2": 0.036
+   },
+   {
+    "annee": 2005,
+    "n": 644,
+    "t6": 0.022,
+    "ra3": 0.022,
+    "de2": 0.022
+   },
+   {
+    "annee": 2006,
+    "n": 273,
+    "t6": 0.949,
+    "ra3": 0.949,
+    "de2": 0.949
+   },
+   {
+    "annee": 2007,
+    "n": 133,
+    "t6": 1.0,
+    "ra3": 1.0,
+    "de2": 1.0
+   },
+   {
+    "annee": 2008,
+    "n": 24,
+    "t6": 1.0,
+    "ra3": 1.0,
+    "de2": 1.0
+   },
+   {
+    "annee": 2011,
+    "n": 99,
+    "t6": 0.0,
+    "ra3": 0.0,
+    "de2": 0.0
+   },
+   {
+    "annee": 2012,
+    "n": 257,
+    "t6": 0.051,
+    "ra3": 0.078,
+    "de2": 0.078
+   },
+   {
+    "annee": 2013,
+    "n": 2691,
+    "t6": 0.259,
+    "ra3": 0.213,
+    "de2": 0.213
+   },
+   {
+    "annee": 2014,
+    "n": 7,
+    "t6": 0.0,
+    "ra3": 0.571,
+    "de2": 0.571
+   },
+   {
+    "annee": 2015,
+    "n": 6,
+    "t6": 0.0,
+    "ra3": 0.0,
+    "de2": 0.0
+   },
+   {
+    "annee": 2019,
+    "n": 2,
+    "t6": 1.0,
+    "ra3": 1.0,
+    "de2": 1.0
+   },
+   {
+    "annee": 2020,
+    "n": 186,
+    "t6": 0.43,
+    "ra3": 0.113,
+    "de2": 0.113
+   },
+   {
+    "annee": 2021,
+    "n": 3511,
+    "t6": 0.221,
+    "ra3": 0.017,
+    "de2": 0.017
+   }
+  ],
+  "ra_fine_par_station": {
+   "568": 421,
+   "O44": 298,
+   "C20": 244,
+   "F51": 33,
+   "Z84": 30,
+   "F65": 28
+  },
+  "ra_fine_part_top3": 0.857
+ },
+ "apophis_catalogues": {
+  "Gaia DR2": 2122,
+  "UCAC-4": 1481,
+  "UCAC-3": 974,
+  "USNO-B1.0": 854,
+  "UCAC-2": 716,
+  "(vide)": 512,
+  "2MASS": 448,
+  "USNO-A2.0": 437,
+  "PPMXL": 266,
+  "UCAC-5": 104,
+  "GSC-ACT": 56,
+  "Gaia DR1": 51,
+  "USNO-A1.0": 41,
+  "NOMAD": 25,
+  "USNO-SA2.0": 18,
+  "GSC-1.1": 13,
+  "CMC-14": 12,
+  "URAT-1": 12,
+  "Gaia (E)DR3 [X]": 11,
+  "ATLAS-2": 9
+ },
+ "apophis_part_gaia_par_annee": {
+  "2004": 0.0,
+  "2005": 0.0,
+  "2006": 0.0,
+  "2007": 0.0,
+  "2008": 0.0,
+  "2011": 0.0,
+  "2012": 0.0,
+  "2013": 0.0,
+  "2014": 0.0,
+  "2015": 0.0,
+  "2019": 1.0,
+  "2020": 0.887,
+  "2021": 0.574
+ },
+ "apophis_magnitudes": {
+  "avec_mag": 7125,
+  "bandes": {
+   "R": 3414,
+   "G": 1522,
+   "V": 1472,
+   " ": 1335,
+   "r": 127,
+   "o": 98,
+   "c": 83,
+   "L": 65,
+   "w": 32,
+   "I": 5,
+   "B": 4,
+   "z": 4,
+   "g": 1
+  },
+  "quantiles": {
+   "0.0": 13.9,
+   "0.05": 14.9,
+   "0.5": 15.9,
+   "0.95": 18.9,
+   "1.0": 21.7
+  }
+ },
+ "apophis_couverture": {
+  "par_annee": {
+   "2004": 329,
+   "2005": 644,
+   "2006": 273,
+   "2007": 133,
+   "2008": 24,
+   "2011": 99,
+   "2012": 257,
+   "2013": 2691,
+   "2014": 7,
+   "2015": 6,
+   "2019": 2,
+   "2020": 186,
+   "2021": 3511
+  },
+  "par_mois": {
+   "1": 2335,
+   "2": 2126,
+   "3": 2360,
+   "4": 399,
+   "5": 67,
+   "6": 38,
+   "7": 16,
+   "8": 5,
+   "9": 13,
+   "10": 23,
+   "11": 32,
+   "12": 748
+  },
+  "n_stations": 237,
+  "top15": [
+   {
+    "code": "C40",
+    "nom": "Kuban State University Astrophysical Observatory",
+    "n": 448,
+    "part": 0.0549,
+    "cumul": 0.0549
+   },
+   {
+    "code": "568",
+    "nom": "Maunakea",
+    "n": 445,
+    "part": 0.0545,
+    "cumul": 0.1094
+   },
+   {
+    "code": "A84",
+    "nom": "TUBITAK National Observatory",
+    "n": 411,
+    "part": 0.0504,
+    "cumul": 0.1598
+   },
+   {
+    "code": "N42",
+    "nom": "Tien-Shan Astronomical Observatory",
+    "n": 405,
+    "part": 0.0496,
+    "cumul": 0.2094
+   },
+   {
+    "code": "D20",
+    "nom": "Zadko Observatory, Wallingup Plain",
+    "n": 391,
+    "part": 0.0479,
+    "cumul": 0.2573
+   },
+   {
+    "code": "071",
+    "nom": "NAO Rozhen, Smolyan",
+    "n": 382,
+    "part": 0.0468,
+    "cumul": 0.3041
+   },
+   {
+    "code": "O44",
+    "nom": "Lijiang Station, Yunnan Observatories",
+    "n": 298,
+    "part": 0.0365,
+    "cumul": 0.3406
+   },
+   {
+    "code": "C20",
+    "nom": "Kislovodsk Mtn. Astronomical Stn., Pulkovo Obs.",
+    "n": 244,
+    "part": 0.0299,
+    "cumul": 0.3705
+   },
+   {
+    "code": "I22",
+    "nom": "Abbey Ridge Observatory, Stillwater Lake",
+    "n": 154,
+    "part": 0.0189,
+    "cumul": 0.3894
+   },
+   {
+    "code": "H45",
+    "nom": "Arkansas Sky Obs., Petit Jean Mountain South",
+    "n": 138,
+    "part": 0.0169,
+    "cumul": 0.4063
+   },
+   {
+    "code": "089",
+    "nom": "Mykolaiv",
+    "n": 138,
+    "part": 0.0169,
+    "cumul": 0.4232
+   },
+   {
+    "code": "T08",
+    "nom": "ATLAS-MLO, Mauna Loa",
+    "n": 126,
+    "part": 0.0154,
+    "cumul": 0.4386
+   },
+   {
+    "code": "221",
+    "nom": "IAS Observatory, Hakos",
+    "n": 126,
+    "part": 0.0154,
+    "cumul": 0.4541
+   },
+   {
+    "code": "P66",
+    "nom": "Deokheung Optical Astronomy Observatory",
+    "n": 123,
+    "part": 0.0151,
+    "cumul": 0.4691
+   },
+   {
+    "code": "217",
+    "nom": "Assah",
+    "n": 122,
+    "part": 0.0149,
+    "cumul": 0.4841
+   }
+  ],
+  "stations_pour_50pc": 17,
+  "stations_pour_90pc": 107,
+  "gini": 0.689,
+  "hhi": 0.0223,
+  "premiere": "2004-03-15 02:35:21.696008743",
+  "derniere": "2021-05-20 18:59:26.592000423"
+ },
+ "apophis_hemispheres": {
+  "obs_nord": 7360,
+  "obs_sud": 802,
+  "stations_nord": 214,
+  "stations_sud": 23
+ },
+ "apophis_sessions": {
+  "n_sessions": 1076,
+  "obs_par_session": {
+   "0.1": 2.0,
+   "0.25": 3.0,
+   "0.5": 4.0,
+   "0.75": 6.0,
+   "0.9": 15.0
+  },
+  "duree_h": {
+   "0.1": 0.082,
+   "0.25": 0.179,
+   "0.5": 0.393,
+   "0.75": 0.852,
+   "0.9": 1.934
+  },
+  "sessions_1_obs": 5,
+  "ecart_intra_min": {
+   "0.05": 0.49,
+   "0.25": 1.25,
+   "0.5": 2.35,
+   "0.75": 6.05,
+   "0.95": 30.14
+  },
+  "ecarts_moins_1min": 0.16
+ },
+ "apophis_trous_30j": [
+  {
+   "de": "2004-03-15",
+   "a": "2004-06-19",
+   "jours": 96.0
+  },
+  {
+   "de": "2004-06-20",
+   "a": "2004-12-18",
+   "jours": 181.3
+  },
+  {
+   "de": "2005-07-11",
+   "a": "2005-09-04",
+   "jours": 55.5
+  },
+  {
+   "de": "2005-09-04",
+   "a": "2005-10-07",
+   "jours": 32.9
+  },
+  {
+   "de": "2005-10-29",
+   "a": "2005-12-07",
+   "jours": 38.9
+  },
+  {
+   "de": "2006-01-27",
+   "a": "2006-03-05",
+   "jours": 37.0
+  },
+  {
+   "de": "2006-03-26",
+   "a": "2006-05-01",
+   "jours": 36.1
+  },
+  {
+   "de": "2006-05-01",
+   "a": "2006-06-01",
+   "jours": 31.0
+  },
+  {
+   "de": "2006-06-02",
+   "a": "2006-07-27",
+   "jours": 55.0
+  },
+  {
+   "de": "2006-09-04",
+   "a": "2006-10-25",
+   "jours": 51.0
+  },
+  {
+   "de": "2006-10-25",
+   "a": "2006-11-28",
+   "jours": 34.0
+  },
+  {
+   "de": "2007-01-25",
+   "a": "2007-03-09",
+   "jours": 43.0
+  },
+  {
+   "de": "2007-03-09",
+   "a": "2007-12-13",
+   "jours": 279.0
+  },
+  {
+   "de": "2008-01-09",
+   "a": "2011-03-04",
+   "jours": 1150.2
+  },
+  {
+   "de": "2011-03-14",
+   "a": "2011-05-30",
+   "jours": 77.1
+  },
+  {
+   "de": "2011-06-01",
+   "a": "2011-07-02",
+   "jours": 31.0
+  },
+  {
+   "de": "2011-07-02",
+   "a": "2011-12-17",
+   "jours": 168.6
+  },
+  {
+   "de": "2012-01-11",
+   "a": "2012-02-16",
+   "jours": 36.0
+  },
+  {
+   "de": "2012-05-08",
+   "a": "2012-12-03",
+   "jours": 208.8
+  },
+  {
+   "de": "2013-05-27",
+   "a": "2014-01-13",
+   "jours": 231.1
+  },
+  {
+   "de": "2014-01-13",
+   "a": "2014-02-26",
+   "jours": 44.3
+  },
+  {
+   "de": "2014-02-26",
+   "a": "2015-01-03",
+   "jours": 310.6
+  },
+  {
+   "de": "2015-01-03",
+   "a": "2019-02-04",
+   "jours": 1493.6
+  },
+  {
+   "de": "2019-02-04",
+   "a": "2020-01-08",
+   "jours": 337.9
+  },
+  {
+   "de": "2020-02-22",
+   "a": "2020-06-08",
+   "jours": 106.4
+  },
+  {
+   "de": "2020-06-08",
+   "a": "2020-10-31",
+   "jours": 145.0
+  }
+ ],
+ "apophis_ciel": {
+  "elong_soleil_quantiles": {
+   "0.0": 39.0,
+   "0.01": 49.0,
+   "0.05": 65.3,
+   "0.5": 133.6,
+   "0.95": 154.0
+  },
+  "sep_lune_quantiles": {
+   "0.0": 6.7,
+   "0.05": 33.3,
+   "0.5": 107.8
+  },
+  "sessions_lune_plus_90pc": 0.15,
+  "attendu_plus_90pc": 0.205,
+  "sessions_lune_moins_10pc": 0.239,
+  "attendu_moins_10pc": 0.205,
+  "khi2_lune": {
+   "quartiles": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "observe": [
+    417,
+    189,
+    196,
+    274
+   ],
+   "attendu": [
+    358.7,
+    179.3,
+    179.3,
+    358.7
+   ],
+   "p": 6.530390217897244e-07
+  }
+ },
+ "apophis_residus": {
+  "etat": "etat_2462000.json (6 paramètres, sans Yarkovsky)",
+  "rms_annonce": 0.37827861878584984,
+  "n_annonce": 8118,
+  "rms_recalcule": 0.3783,
+  "gardees": 8118,
+  "rejetees": 44,
+  "rejetees_par_station": {
+   "L28": 24,
+   "B04": 5,
+   "M47": 2,
+   "726": 2,
+   "L47": 2,
+   "704": 1,
+   "434": 1,
+   "F60": 1,
+   "A48": 1,
+   "J84": 1,
+   "C40": 1,
+   "056": 1,
+   "073": 1,
+   "L54": 1
+  },
+  "max_arcsec": 7.71,
+  "sup_5arcsec": 2,
+  "rms_ra": 0.4256,
+  "rms_dec": 0.3241,
+  "incertitudes_annoncees": "aucune : ADES_DF, OBS_DF et XML valent null ; le format 80 colonnes ne porte pas rmsRA/rmsDec",
+  "stations_n30": 61,
+  "rms_station_min": 0.061,
+  "rms_station_max": 1.018,
+  "rms_station_mediane": 0.302,
+  "rapport_rms_station_max_min": 16.68,
+  "stations_biais_z_sup_5": 31,
+  "station_pire_biais": "217",
+  "gaia_dr2_sans_pire": {
+   "n": 1997.0,
+   "rms_ra": 0.317,
+   "rms_dec": 0.28,
+   "biais_ra": 0.112,
+   "biais_dec": -0.061,
+   "z_ra": 16.969,
+   "z_dec": -9.911
+  },
+  "annee_2021_sans_pire": {
+   "autres": {
+    "n": 1463.0,
+    "rms_ra": 0.466,
+    "rms_dec": 0.412,
+    "biais_ra": -0.044,
+    "biais_dec": 0.017,
+    "z_ra": -3.656,
+    "z_dec": 1.599
+   },
+   "Gaia": {
+    "n": 1892.0,
+    "rms_ra": 0.307,
+    "rms_dec": 0.272,
+    "biais_ra": 0.119,
+    "biais_dec": -0.068,
+    "z_ra": 18.323,
+    "z_dec": -11.241
+   }
+  },
+  "annee_2021_par_mois": [
+   {
+    "mois": 1,
+    "n": 177.0,
+    "rms_ra": 0.286,
+    "rms_dec": 0.343,
+    "biais_ra": 0.062,
+    "biais_dec": -0.056,
+    "z_ra": 2.968,
+    "z_dec": -2.187
+   },
+   {
+    "mois": 2,
+    "n": 942.0,
+    "rms_ra": 0.391,
+    "rms_dec": 0.332,
+    "biais_ra": 0.012,
+    "biais_dec": -0.009,
+    "z_ra": 0.965,
+    "z_dec": -0.831
+   },
+   {
+    "mois": 3,
+    "n": 1882.0,
+    "rms_ra": 0.371,
+    "rms_dec": 0.334,
+    "biais_ra": 0.03,
+    "biais_dec": -0.023,
+    "z_ra": 3.511,
+    "z_dec": -2.973
+   },
+   {
+    "mois": 4,
+    "n": 333.0,
+    "rms_ra": 0.46,
+    "rms_dec": 0.382,
+    "biais_ra": 0.218,
+    "biais_dec": -0.109,
+    "z_ra": 9.817,
+    "z_dec": -5.43
+   },
+   {
+    "mois": 5,
+    "n": 21.0,
+    "rms_ra": 0.593,
+    "rms_dec": 0.529,
+    "biais_ra": 0.435,
+    "biais_dec": -0.284,
+    "z_ra": 4.822,
+    "z_dec": -2.846
+   }
+  ],
+  "par_station": [
+   {
+    "st": "C40",
+    "n": 447.0,
+    "rms_ra": 0.324,
+    "rms_dec": 0.259,
+    "biais_ra": -0.048,
+    "biais_dec": 0.081,
+    "z_ra": -3.177,
+    "z_dec": 6.981,
+    "nom": "Kuban State University Astrophysical Observatory"
+   },
+   {
+    "st": "568",
+    "n": 445.0,
+    "rms_ra": 0.157,
+    "rms_dec": 0.097,
+    "biais_ra": -0.018,
+    "biais_dec": 0.019,
+    "z_ra": -2.399,
+    "z_dec": 4.279,
+    "nom": "Maunakea"
+   },
+   {
+    "st": "A84",
+    "n": 411.0,
+    "rms_ra": 0.387,
+    "rms_dec": 0.17,
+    "biais_ra": -0.25,
+    "biais_dec": -0.003,
+    "z_ra": -17.132,
+    "z_dec": -0.38,
+    "nom": "TUBITAK National Observatory"
+   },
+   {
+    "st": "N42",
+    "n": 405.0,
+    "rms_ra": 0.292,
+    "rms_dec": 0.166,
+    "biais_ra": -0.114,
+    "biais_dec": 0.061,
+    "z_ra": -8.541,
+    "z_dec": 7.884,
+    "nom": "Tien-Shan Astronomical Observatory"
+   },
+   {
+    "st": "D20",
+    "n": 391.0,
+    "rms_ra": 0.134,
+    "rms_dec": 0.11,
+    "biais_ra": -0.064,
+    "biais_dec": 0.015,
+    "z_ra": -10.714,
+    "z_dec": 2.694,
+    "nom": "Zadko Observatory, Wallingup Plain"
+   },
+   {
+    "st": "071",
+    "n": 382.0,
+    "rms_ra": 0.572,
+    "rms_dec": 0.33,
+    "biais_ra": 0.062,
+    "biais_dec": 0.017,
+    "z_ra": 2.119,
+    "z_dec": 0.986,
+    "nom": "NAO Rozhen, Smolyan"
+   },
+   {
+    "st": "O44",
+    "n": 298.0,
+    "rms_ra": 0.063,
+    "rms_dec": 0.06,
+    "biais_ra": -0.02,
+    "biais_dec": 0.027,
+    "z_ra": -5.892,
+    "z_dec": 8.939,
+    "nom": "Lijiang Station, Yunnan Observatories"
+   },
+   {
+    "st": "C20",
+    "n": 244.0,
+    "rms_ra": 0.148,
+    "rms_dec": 0.131,
+    "biais_ra": -0.096,
+    "biais_dec": 0.029,
+    "z_ra": -13.37,
+    "z_dec": 3.497,
+    "nom": "Kislovodsk Mtn. Astronomical Stn., Pulkovo Obs."
+   },
+   {
+    "st": "I22",
+    "n": 154.0,
+    "rms_ra": 0.29,
+    "rms_dec": 0.242,
+    "biais_ra": 0.141,
+    "biais_dec": -0.144,
+    "z_ra": 6.839,
+    "z_dec": -9.161,
+    "nom": "Abbey Ridge Observatory, Stillwater Lake"
+   },
+   {
+    "st": "089",
+    "n": 138.0,
+    "rms_ra": 0.127,
+    "rms_dec": 0.218,
+    "biais_ra": -0.053,
+    "biais_dec": -0.037,
+    "z_ra": -5.377,
+    "z_dec": -2.009,
+    "nom": "Mykolaiv"
+   },
+   {
+    "st": "H45",
+    "n": 138.0,
+    "rms_ra": 0.289,
+    "rms_dec": 0.228,
+    "biais_ra": -0.005,
+    "biais_dec": -0.015,
+    "z_ra": -0.202,
+    "z_dec": -0.772,
+    "nom": "Arkansas Sky Obs., Petit Jean Mountain South"
+   },
+   {
+    "st": "T08",
+    "n": 126.0,
+    "rms_ra": 0.205,
+    "rms_dec": 0.19,
+    "biais_ra": 0.125,
+    "biais_dec": -0.036,
+    "z_ra": 8.607,
+    "z_dec": -2.18,
+    "nom": "ATLAS-MLO, Mauna Loa"
+   },
+   {
+    "st": "221",
+    "n": 126.0,
+    "rms_ra": 0.114,
+    "rms_dec": 0.074,
+    "biais_ra": 0.059,
+    "biais_dec": -0.034,
+    "z_ra": 6.802,
+    "z_dec": -5.849,
+    "nom": "IAS Observatory, Hakos"
+   },
+   {
+    "st": "P66",
+    "n": 123.0,
+    "rms_ra": 0.612,
+    "rms_dec": 0.481,
+    "biais_ra": -0.227,
+    "biais_dec": 0.119,
+    "z_ra": -4.411,
+    "z_dec": 2.807,
+    "nom": "Deokheung Optical Astronomy Observatory"
+   },
+   {
+    "st": "217",
+    "n": 122.0,
+    "rms_ra": 1.393,
+    "rms_dec": 0.367,
+    "biais_ra": 1.39,
+    "biais_dec": 0.364,
+    "z_ra": 176.58,
+    "z_dec": 75.452,
+    "nom": "Assah"
+   },
+   {
+    "st": "Z80",
+    "n": 120.0,
+    "rms_ra": 0.381,
+    "rms_dec": 0.33,
+    "biais_ra": 0.153,
+    "biais_dec": -0.124,
+    "z_ra": 4.792,
+    "z_dec": -4.42,
+    "nom": "Northolt Branch Observatory"
+   },
+   {
+    "st": "168",
+    "n": 119.0,
+    "rms_ra": 0.332,
+    "rms_dec": 0.336,
+    "biais_ra": -0.15,
+    "biais_dec": 0.044,
+    "z_ra": -5.496,
+    "z_dec": 1.427,
+    "nom": "Kourovskaya"
+   },
+   {
+    "st": "586",
+    "n": 98.0,
+    "rms_ra": 0.423,
+    "rms_dec": 0.29,
+    "biais_ra": -0.182,
+    "biais_dec": 0.154,
+    "z_ra": -4.7,
+    "z_dec": 6.15,
+    "nom": "Pic du Midi"
+   },
+   {
+    "st": "A62",
+    "n": 90.0,
+    "rms_ra": 0.329,
+    "rms_dec": 0.231,
+    "biais_ra": 0.24,
+    "biais_dec": 0.092,
+    "z_ra": 10.051,
+    "z_dec": 4.101,
+    "nom": "Aichtal"
+   },
+   {
+    "st": "B17",
+    "n": 83.0,
+    "rms_ra": 0.198,
+    "rms_dec": 0.193,
+    "biais_ra": 0.058,
+    "biais_dec": 0.093,
+    "z_ra": 2.782,
+    "z_dec": 4.985,
+    "nom": "AZT-8 Yevpatoriya"
+   },
+   {
+    "st": "056",
+    "n": 81.0,
+    "rms_ra": 0.397,
+    "rms_dec": 0.515,
+    "biais_ra": 0.132,
+    "biais_dec": 0.228,
+    "z_ra": 3.154,
+    "z_dec": 4.415,
+    "nom": "Skalnate Pleso"
+   },
+   {
+    "st": "703",
+    "n": 81.0,
+    "rms_ra": 0.573,
+    "rms_dec": 0.482,
+    "biais_ra": 0.123,
+    "biais_dec": -0.053,
+    "z_ra": 1.973,
+    "z_dec": -0.982,
+    "nom": "University of Arizona Catalina Sky Survey"
+   },
+   {
+    "st": "Q21",
+    "n": 80.0,
+    "rms_ra": 0.491,
+    "rms_dec": 0.551,
+    "biais_ra": 0.169,
+    "biais_dec": -0.08,
+    "z_ra": 3.258,
+    "z_dec": -1.311,
+    "nom": "Southern Utsunomiya"
+   },
+   {
+    "st": "691",
+    "n": 78.0,
+    "rms_ra": 0.249,
+    "rms_dec": 0.144,
+    "biais_ra": 0.033,
+    "biais_dec": -0.047,
+    "z_ra": 1.158,
+    "z_dec": -3.011,
+    "nom": "Steward Observatory, Kitt Peak-Spacewatch"
+   },
+   {
+    "st": "H06",
+    "n": 66.0,
+    "rms_ra": 0.677,
+    "rms_dec": 0.48,
+    "biais_ra": -0.065,
+    "biais_dec": -0.116,
+    "z_ra": -0.782,
+    "z_dec": -2.019,
+    "nom": "iTelescope Observatory, Mayhill"
+   },
+   {
+    "st": "095",
+    "n": 65.0,
+    "rms_ra": 0.64,
+    "rms_dec": 0.5,
+    "biais_ra": 0.228,
+    "biais_dec": -0.16,
+    "z_ra": 3.05,
+    "z_dec": -2.709,
+    "nom": "Crimea-Nauchnyi"
+   },
+   {
+    "st": "L54",
+    "n": 64.0,
+    "rms_ra": 0.269,
+    "rms_dec": 0.222,
+    "biais_ra": 0.137,
+    "biais_dec": 0.008,
+    "z_ra": 4.715,
+    "z_dec": 0.287,
+    "nom": "Berthelot Observatory, Hunedoara"
+   },
+   {
+    "st": "300",
+    "n": 62.0,
+    "rms_ra": 0.403,
+    "rms_dec": 0.295,
+    "biais_ra": 0.237,
+    "biais_dec": -0.094,
+    "z_ra": 5.698,
+    "z_dec": -2.626,
+    "nom": "Bisei Spaceguard Center-BATTeRS"
+   },
+   {
+    "st": "941",
+    "n": 59.0,
+    "rms_ra": 0.508,
+    "rms_dec": 0.302,
+    "biais_ra": 0.285,
+    "biais_dec": -0.119,
+    "z_ra": 5.161,
+    "z_dec": -3.262,
+    "nom": "Observatorio Pla D'Arguines"
+   },
+   {
+    "st": "188",
+    "n": 58.0,
+    "rms_ra": 0.312,
+    "rms_dec": 0.112,
+    "biais_ra": 0.234,
+    "biais_dec": -0.067,
+    "z_ra": 8.549,
+    "z_dec": -5.623,
+    "nom": "Maidanak"
+   },
+   {
+    "st": "C73",
+    "n": 58.0,
+    "rms_ra": 0.501,
+    "rms_dec": 0.491,
+    "biais_ra": -0.111,
+    "biais_dec": 0.085,
+    "z_ra": -1.71,
+    "z_dec": 1.324,
+    "nom": "Galati Observatory"
+   },
+   {
+    "st": "097",
+    "n": 56.0,
+    "rms_ra": 0.693,
+    "rms_dec": 0.413,
+    "biais_ra": 0.527,
+    "biais_dec": -0.28,
+    "z_ra": 8.667,
+    "z_dec": -6.815,
+    "nom": "Wise Observatory, Mitzpeh Ramon"
+   },
+   {
+    "st": "T05",
+    "n": 55.0,
+    "rms_ra": 0.262,
+    "rms_dec": 0.31,
+    "biais_ra": 0.151,
+    "biais_dec": -0.07,
+    "z_ra": 5.195,
+    "z_dec": -1.693,
+    "nom": "ATLAS-HKO, Haleakala"
+   },
+   {
+    "st": "F65",
+    "n": 54.0,
+    "rms_ra": 0.175,
+    "rms_dec": 0.215,
+    "biais_ra": 0.021,
+    "biais_dec": 0.044,
+    "z_ra": 0.891,
+    "z_dec": 1.537,
+    "nom": "Haleakala-Faulkes Telescope North"
+   },
+   {
+    "st": "H21",
+    "n": 51.0,
+    "rms_ra": 0.172,
+    "rms_dec": 0.165,
+    "biais_ra": -0.019,
+    "biais_dec": 0.028,
+    "z_ra": -0.772,
+    "z_dec": 1.227,
+    "nom": "Astronomical Research Observatory, Westfield"
+   },
+   {
+    "st": "M44",
+    "n": 48.0,
+    "rms_ra": 0.728,
+    "rms_dec": 0.672,
+    "biais_ra": 0.148,
+    "biais_dec": -0.139,
+    "z_ra": 1.428,
+    "z_dec": -1.451,
+    "nom": "Al-Khatim Observatory, Abu Dhabi"
+   },
+   {
+    "st": "160",
+    "n": 47.0,
+    "rms_ra": 0.314,
+    "rms_dec": 0.273,
+    "biais_ra": 0.179,
+    "biais_dec": -0.165,
+    "z_ra": 4.696,
+    "z_dec": -5.109,
+    "nom": "Castelmartini"
+   },
+   {
+    "st": "683",
+    "n": 47.0,
+    "rms_ra": 0.52,
+    "rms_dec": 0.682,
+    "biais_ra": -0.153,
+    "biais_dec": -0.424,
+    "z_ra": -2.094,
+    "z_dec": -5.39,
+    "nom": "Goodricke-Pigott Observatory, Tucson"
+   },
+   {
+    "st": "204",
+    "n": 46.0,
+    "rms_ra": 0.294,
+    "rms_dec": 0.18,
+    "biais_ra": 0.103,
+    "biais_dec": 0.009,
+    "z_ra": 2.527,
+    "z_dec": 0.346,
+    "nom": "Schiaparelli Observatory"
+   },
+   {
+    "st": "L47",
+    "n": 44.0,
+    "rms_ra": 1.018,
+    "rms_dec": 0.906,
+    "biais_ra": -0.113,
+    "biais_dec": -0.15,
+    "z_ra": -0.734,
+    "z_dec": -1.103,
+    "nom": "Osservatorio Astronomico, Piobbico"
+   },
+   {
+    "st": "L28",
+    "n": 44.0,
+    "rms_ra": 0.906,
+    "rms_dec": 0.764,
+    "biais_ra": -0.87,
+    "biais_dec": -0.096,
+    "z_ra": -22.861,
+    "z_dec": -0.827,
+    "nom": "ISON-Castelgrande Observatory"
+   },
+   {
+    "st": "152",
+    "n": 42.0,
+    "rms_ra": 0.166,
+    "rms_dec": 0.193,
+    "biais_ra": 0.064,
+    "biais_dec": 0.012,
+    "z_ra": 2.665,
+    "z_dec": 0.384,
+    "nom": "Moletai Astronomical Observatory"
+   },
+   {
+    "st": "233",
+    "n": 41.0,
+    "rms_ra": 0.446,
+    "rms_dec": 0.617,
+    "biais_ra": -0.04,
+    "biais_dec": -0.078,
+    "z_ra": -0.564,
+    "z_dec": -0.805,
+    "nom": "Sauro Donati Astronomical Observatory, San Vito"
+   },
+   {
+    "st": "W50",
+    "n": 40.0,
+    "rms_ra": 0.251,
+    "rms_dec": 0.107,
+    "biais_ra": 0.032,
+    "biais_dec": -0.054,
+    "z_ra": 0.794,
+    "z_dec": -3.621,
+    "nom": "Apex"
+   },
+   {
+    "st": "G96",
+    "n": 40.0,
+    "rms_ra": 0.287,
+    "rms_dec": 0.31,
+    "biais_ra": 0.015,
+    "biais_dec": 0.002,
+    "z_ra": 0.33,
+    "z_dec": 0.047,
+    "nom": "University of Arizona Mt. Lemmon Survey"
+   },
+   {
+    "st": "E12",
+    "n": 40.0,
+    "rms_ra": 0.37,
+    "rms_dec": 0.479,
+    "biais_ra": 0.073,
+    "biais_dec": -0.368,
+    "z_ra": 1.262,
+    "z_dec": -7.473,
+    "nom": "Siding Spring Survey"
+   },
+   {
+    "st": "511",
+    "n": 38.0,
+    "rms_ra": 0.338,
+    "rms_dec": 0.332,
+    "biais_ra": -0.054,
+    "biais_dec": -0.009,
+    "z_ra": -0.981,
+    "z_dec": -0.168,
+    "nom": "Haute Provence"
+   },
+   {
+    "st": "198",
+    "n": 38.0,
+    "rms_ra": 0.225,
+    "rms_dec": 0.397,
+    "biais_ra": 0.08,
+    "biais_dec": 0.055,
+    "z_ra": 2.305,
+    "z_dec": 0.855,
+    "nom": "Wildberg"
+   },
+   {
+    "st": "G34",
+    "n": 36.0,
+    "rms_ra": 0.309,
+    "rms_dec": 0.399,
+    "biais_ra": 0.093,
+    "biais_dec": -0.048,
+    "z_ra": 1.859,
+    "z_dec": -0.713,
+    "nom": "Oberfrauendorf"
+   },
+   {
+    "st": "952",
+    "n": 36.0,
+    "rms_ra": 0.464,
+    "rms_dec": 0.5,
+    "biais_ra": 0.347,
+    "biais_dec": -0.241,
+    "z_ra": 6.677,
+    "z_dec": -3.26,
+    "nom": "Marxuquera"
+   },
+   {
+    "st": "734",
+    "n": 36.0,
+    "rms_ra": 0.407,
+    "rms_dec": 0.307,
+    "biais_ra": 0.201,
+    "biais_dec": -0.003,
+    "z_ra": 3.373,
+    "z_dec": -0.066,
+    "nom": "Farpoint Observatory, Eskridge"
+   },
+   {
+    "st": "Q62",
+    "n": 36.0,
+    "rms_ra": 0.177,
+    "rms_dec": 0.129,
+    "biais_ra": 0.048,
+    "biais_dec": -0.063,
+    "z_ra": 1.658,
+    "z_dec": -3.341,
+    "nom": "iTelescope Observatory, Siding Spring"
+   },
+   {
+    "st": "186",
+    "n": 36.0,
+    "rms_ra": 0.378,
+    "rms_dec": 0.198,
+    "biais_ra": 0.158,
+    "biais_dec": -0.01,
+    "z_ra": 2.715,
+    "z_dec": -0.294,
+    "nom": "Kitab"
+   },
+   {
+    "st": "F51",
+    "n": 33.0,
+    "rms_ra": 0.195,
+    "rms_dec": 0.131,
+    "biais_ra": 0.147,
+    "biais_dec": -0.016,
+    "z_ra": 6.491,
+    "z_dec": -0.692,
+    "nom": "Pan-STARRS 1, Haleakala"
+   },
+   {
+    "st": "585",
+    "n": 33.0,
+    "rms_ra": 0.186,
+    "rms_dec": 0.166,
+    "biais_ra": 0.033,
+    "biais_dec": 0.021,
+    "z_ra": 1.008,
+    "z_dec": 0.708,
+    "nom": "Kyiv comet station"
+   },
+   {
+    "st": "B18",
+    "n": 33.0,
+    "rms_ra": 0.365,
+    "rms_dec": 0.391,
+    "biais_ra": 0.238,
+    "biais_dec": -0.242,
+    "z_ra": 4.857,
+    "z_dec": -4.444,
+    "nom": "Terskol"
+   },
+   {
+    "st": "I47",
+    "n": 32.0,
+    "rms_ra": 0.102,
+    "rms_dec": 0.108,
+    "biais_ra": -0.027,
+    "biais_dec": -0.03,
+    "z_ra": -1.543,
+    "z_dec": -1.587,
+    "nom": "Pierre Auger Observatory, Malargue"
+   },
+   {
+    "st": "C97",
+    "n": 32.0,
+    "rms_ra": 0.227,
+    "rms_dec": 0.484,
+    "biais_ra": 0.066,
+    "biais_dec": 0.139,
+    "z_ra": 1.701,
+    "z_dec": 1.671,
+    "nom": "Al-Fulaij Observatory, Oman"
+   },
+   {
+    "st": "G33",
+    "n": 31.0,
+    "rms_ra": 0.406,
+    "rms_dec": 0.67,
+    "biais_ra": 0.238,
+    "biais_dec": 0.032,
+    "z_ra": 3.965,
+    "z_dec": 0.265,
+    "nom": "Wickede"
+   },
+   {
+    "st": "B72",
+    "n": 30.0,
+    "rms_ra": 0.354,
+    "rms_dec": 0.244,
+    "biais_ra": 0.118,
+    "biais_dec": -0.082,
+    "z_ra": 1.905,
+    "z_dec": -1.924,
+    "nom": "Soerth Observatory"
+   },
+   {
+    "st": "Z84",
+    "n": 30.0,
+    "rms_ra": 0.112,
+    "rms_dec": 0.072,
+    "biais_ra": 0.088,
+    "biais_dec": 0.048,
+    "z_ra": 6.99,
+    "z_dec": 4.887,
+    "nom": "Calar Alto-Schmidt"
+   }
+  ],
+  "par_annee": [
+   {
+    "annee": 2004,
+    "n": 327.0,
+    "rms_ra": 0.646,
+    "rms_dec": 0.532,
+    "biais_ra": 0.085,
+    "biais_dec": -0.282,
+    "z_ra": 2.392,
+    "z_dec": -11.307
+   },
+   {
+    "annee": 2005,
+    "n": 642.0,
+    "rms_ra": 0.524,
+    "rms_dec": 0.458,
+    "biais_ra": 0.257,
+    "biais_dec": 0.025,
+    "z_ra": 14.248,
+    "z_dec": 1.388
+   },
+   {
+    "annee": 2006,
+    "n": 273.0,
+    "rms_ra": 0.176,
+    "rms_dec": 0.089,
+    "biais_ra": -0.01,
+    "biais_dec": 0.016,
+    "z_ra": -0.932,
+    "z_dec": 3.053
+   },
+   {
+    "annee": 2007,
+    "n": 133.0,
+    "rms_ra": 0.138,
+    "rms_dec": 0.076,
+    "biais_ra": -0.032,
+    "biais_dec": -0.003,
+    "z_ra": -2.79,
+    "z_dec": -0.401
+   },
+   {
+    "annee": 2008,
+    "n": 24.0,
+    "rms_ra": 0.233,
+    "rms_dec": 0.116,
+    "biais_ra": -0.066,
+    "biais_dec": 0.063,
+    "z_ra": -1.423,
+    "z_dec": 3.057
+   },
+   {
+    "annee": 2011,
+    "n": 99.0,
+    "rms_ra": 0.411,
+    "rms_dec": 0.292,
+    "biais_ra": -0.222,
+    "biais_dec": 0.175,
+    "z_ra": -6.346,
+    "z_dec": 7.401
+   },
+   {
+    "annee": 2012,
+    "n": 257.0,
+    "rms_ra": 0.572,
+    "rms_dec": 0.264,
+    "biais_ra": 0.228,
+    "biais_dec": -0.026,
+    "z_ra": 6.965,
+    "z_dec": -1.589
+   },
+   {
+    "annee": 2013,
+    "n": 2685.0,
+    "rms_ra": 0.322,
+    "rms_dec": 0.246,
+    "biais_ra": -0.091,
+    "biais_dec": 0.041,
+    "z_ra": -15.283,
+    "z_dec": 8.791
+   },
+   {
+    "annee": 2014,
+    "n": 7.0,
+    "rms_ra": 0.087,
+    "rms_dec": 0.093,
+    "biais_ra": -0.013,
+    "biais_dec": 0.049,
+    "z_ra": -0.384,
+    "z_dec": 1.492
+   },
+   {
+    "annee": 2015,
+    "n": 6.0,
+    "rms_ra": 0.104,
+    "rms_dec": 0.153,
+    "biais_ra": -0.006,
+    "biais_dec": -0.012,
+    "z_ra": -0.135,
+    "z_dec": -0.173
+   },
+   {
+    "annee": 2019,
+    "n": 2.0,
+    "rms_ra": 0.269,
+    "rms_dec": 0.081,
+    "biais_ra": -0.22,
+    "biais_dec": -0.073,
+    "z_ra": NaN,
+    "z_dec": NaN
+   },
+   {
+    "annee": 2020,
+    "n": 186.0,
+    "rms_ra": 0.432,
+    "rms_dec": 0.384,
+    "biais_ra": 0.055,
+    "biais_dec": 0.049,
+    "z_ra": 1.754,
+    "z_dec": 1.734
+   },
+   {
+    "annee": 2021,
+    "n": 3477.0,
+    "rms_ra": 0.459,
+    "rms_dec": 0.341,
+    "biais_ra": 0.095,
+    "biais_dec": -0.017,
+    "z_ra": 12.479,
+    "z_dec": -2.948
+   }
+  ],
+  "par_catalogue": [
+   {
+    "catn": "Gaia DR2",
+    "n": 2119.0,
+    "rms_ra": 0.454,
+    "rms_dec": 0.285,
+    "biais_ra": 0.186,
+    "biais_dec": -0.036,
+    "z_ra": 20.664,
+    "z_dec": -5.875
+   },
+   {
+    "catn": "UCAC-4",
+    "n": 1473.0,
+    "rms_ra": 0.354,
+    "rms_dec": 0.351,
+    "biais_ra": -0.022,
+    "biais_dec": 0.036,
+    "z_ra": -2.412,
+    "z_dec": 3.913
+   },
+   {
+    "catn": "UCAC-3",
+    "n": 969.0,
+    "rms_ra": 0.294,
+    "rms_dec": 0.239,
+    "biais_ra": -0.08,
+    "biais_dec": 0.043,
+    "z_ra": -8.832,
+    "z_dec": 5.668
+   },
+   {
+    "catn": "USNO-B1.0",
+    "n": 854.0,
+    "rms_ra": 0.484,
+    "rms_dec": 0.331,
+    "biais_ra": 0.024,
+    "biais_dec": 0.001,
+    "z_ra": 1.422,
+    "z_dec": 0.1
+   },
+   {
+    "catn": "UCAC-2",
+    "n": 715.0,
+    "rms_ra": 0.524,
+    "rms_dec": 0.345,
+    "biais_ra": 0.006,
+    "biais_dec": -0.051,
+    "z_ra": 0.287,
+    "z_dec": -4.01
+   },
+   {
+    "catn": "(vide)",
+    "n": 488.0,
+    "rms_ra": 0.438,
+    "rms_dec": 0.312,
+    "biais_ra": -0.13,
+    "biais_dec": 0.031,
+    "z_ra": -6.855,
+    "z_dec": 2.232
+   },
+   {
+    "catn": "2MASS",
+    "n": 448.0,
+    "rms_ra": 0.162,
+    "rms_dec": 0.085,
+    "biais_ra": -0.006,
+    "biais_dec": 0.005,
+    "z_ra": -0.787,
+    "z_dec": 1.227
+   },
+   {
+    "catn": "USNO-A2.0",
+    "n": 434.0,
+    "rms_ra": 0.6,
+    "rms_dec": 0.507,
+    "biais_ra": 0.226,
+    "biais_dec": 0.006,
+    "z_ra": 8.444,
+    "z_dec": 0.234
+   },
+   {
+    "catn": "PPMXL",
+    "n": 266.0,
+    "rms_ra": 0.453,
+    "rms_dec": 0.377,
+    "biais_ra": -0.085,
+    "biais_dec": 0.065,
+    "z_ra": -3.106,
+    "z_dec": 2.868
+   },
+   {
+    "catn": "UCAC-5",
+    "n": 104.0,
+    "rms_ra": 0.191,
+    "rms_dec": 0.153,
+    "biais_ra": -0.071,
+    "biais_dec": 0.039,
+    "z_ra": -4.039,
+    "z_dec": 2.703
+   },
+   {
+    "catn": "GSC-ACT",
+    "n": 56.0,
+    "rms_ra": 0.552,
+    "rms_dec": 0.665,
+    "biais_ra": -0.047,
+    "biais_dec": -0.391,
+    "z_ra": -0.63,
+    "z_dec": -5.396
+   },
+   {
+    "catn": "Gaia DR1",
+    "n": 51.0,
+    "rms_ra": 0.245,
+    "rms_dec": 0.268,
+    "biais_ra": 0.091,
+    "biais_dec": 0.031,
+    "z_ra": 2.836,
+    "z_dec": 0.82
+   },
+   {
+    "catn": "USNO-A1.0",
+    "n": 41.0,
+    "rms_ra": 0.446,
+    "rms_dec": 0.617,
+    "biais_ra": -0.04,
+    "biais_dec": -0.078,
+    "z_ra": -0.564,
+    "z_dec": -0.805
+   }
+  ],
+  "par_decimales_ra": [
+   {
+    "nra": 2,
+    "n": 6994.0,
+    "rms_ra": 0.454,
+    "rms_dec": 0.347,
+    "biais_ra": 0.048,
+    "biais_dec": -0.002,
+    "z_ra": 8.793,
+    "z_dec": -0.481
+   },
+   {
+    "nra": 3,
+    "n": 1124.0,
+    "rms_ra": 0.154,
+    "rms_dec": 0.097,
+    "biais_ra": -0.014,
+    "biais_dec": 0.013,
+    "z_ra": -3.119,
+    "z_dec": 4.468
+   }
+  ]
+ },
+ "aveugle_retraits": {
+  "fichiers_obs": 0,
+  "lignes_obs": 0,
+  "lignes_neo_recents": 20
+ },
+ "corps_neufs": {
+  "n_objets": 20,
+  "lignes_totales": 1966,
+  "lues": 1918,
+  "exclusions": {
+   "type V": 24,
+   "type v": 24
+  },
+  "exclusions_par_objet": {
+   "2025 SW": {
+    "type V": 24,
+    "type v": 24
+   }
+  },
+  "stations_decouverte": {
+   "F51": {
+    "n": 6,
+    "nom": "Pan-STARRS 1, Haleakala"
+   },
+   "G96": {
+    "n": 4,
+    "nom": "University of Arizona Mt. Lemmon Survey"
+   },
+   "F52": {
+    "n": 3,
+    "nom": "Pan-STARRS 2, Haleakala"
+   },
+   "V00": {
+    "n": 2,
+    "nom": "Kitt Peak-Bok"
+   },
+   "W94": {
+    "n": 1,
+    "nom": "MAPS, San Pedro de Atacama"
+   },
+   "W68": {
+    "n": 1,
+    "nom": "ATLAS Chile, Rio Hurtado"
+   },
+   "R17": {
+    "n": 1,
+    "nom": "ATLAS-TDO"
+   },
+   "N94": {
+    "n": 1,
+    "nom": "Altay Astronomical Observatory"
+   },
+   "W16": {
+    "n": 1,
+    "nom": "Pleasant Groves Observatory"
+   }
+  },
+  "resume": {
+   "n_3h": {
+    "count": 20.0,
+    "mean": 4.1,
+    "std": 2.222,
+    "min": 2.0,
+    "25%": 3.0,
+    "50%": 3.0,
+    "75%": 4.5,
+    "max": 9.0
+   },
+   "arc_h_3h": {
+    "count": 20.0,
+    "mean": 1.013,
+    "std": 0.863,
+    "min": 0.012,
+    "25%": 0.42,
+    "50%": 0.75,
+    "75%": 1.309,
+    "max": 2.51
+   },
+   "stations_3h": {
+    "count": 20.0,
+    "mean": 1.3,
+    "std": 0.571,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 1.0,
+    "75%": 1.25,
+    "max": 3.0
+   },
+   "mvt_deg_j_3h": {
+    "count": 20.0,
+    "mean": 1.497,
+    "std": 1.306,
+    "min": 0.159,
+    "25%": 0.493,
+    "50%": 1.132,
+    "75%": 2.205,
+    "max": 4.552
+   },
+   "n_24h": {
+    "count": 20.0,
+    "mean": 9.5,
+    "std": 8.389,
+    "min": 2.0,
+    "25%": 3.0,
+    "50%": 7.5,
+    "75%": 13.5,
+    "max": 34.0
+   },
+   "arc_h_24h": {
+    "count": 20.0,
+    "mean": 13.708,
+    "std": 10.225,
+    "min": 0.164,
+    "25%": 0.781,
+    "50%": 18.806,
+    "75%": 22.53,
+    "max": 23.667
+   },
+   "stations_24h": {
+    "count": 20.0,
+    "mean": 2.75,
+    "std": 2.149,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 2.5,
+    "75%": 4.0,
+    "max": 9.0
+   },
+   "mvt_deg_j_24h": {
+    "count": 20.0,
+    "mean": 1.539,
+    "std": 1.315,
+    "min": 0.15,
+    "25%": 0.541,
+    "50%": 1.198,
+    "75%": 2.205,
+    "max": 4.884
+   },
+   "lues": {
+    "count": 20.0,
+    "mean": 95.9,
+    "std": 70.879,
+    "min": 41.0,
+    "25%": 54.25,
+    "50%": 64.5,
+    "75%": 106.75,
+    "max": 290.0
+   },
+   "arc_total_j": {
+    "count": 20.0,
+    "mean": 76.846,
+    "std": 52.073,
+    "min": 30.88,
+    "25%": 41.2,
+    "50%": 56.305,
+    "75%": 95.128,
+    "max": 219.82
+   }
+  },
+  "moins_3_obs_en_3h": [
+   "2025 SJ15",
+   "2025 UE12",
+   "2025 UG2",
+   "2025 VP"
+  ],
+  "sans_cible_3h": [
+   "2025 XH3"
+  ],
+  "hors_strate_3h": [
+   "2025 SJ15",
+   "2025 UE12",
+   "2025 UG2",
+   "2025 VP",
+   "2025 XH3"
+  ],
+  "hors_strate_24h": [
+   "2025 TZ2",
+   "2025 UG2",
+   "2025 VA4",
+   "2025 VB7",
+   "2025 VP",
+   "2025 VU2",
+   "2025 XH3"
+  ],
+  "moins_12h_dans_24h": [
+   "2025 TZ2",
+   "2025 UG2",
+   "2025 VA4",
+   "2025 VB7",
+   "2025 VP",
+   "2025 VU2",
+   "2025 XH3"
+  ],
+  "premiere_nuit_avant_decouverte": [
+   {
+    "des": "2025 SJ15",
+    "decouverte_moins_premiere_j": 5.92
+   },
+   {
+    "des": "2025 UE12",
+    "decouverte_moins_premiere_j": 10.14
+   },
+   {
+    "des": "2025 UG2",
+    "decouverte_moins_premiere_j": 10.9
+   },
+   {
+    "des": "2025 VA4",
+    "decouverte_moins_premiere_j": 5.0
+   },
+   {
+    "des": "2025 VB7",
+    "decouverte_moins_premiere_j": 20.85
+   },
+   {
+    "des": "2025 VP",
+    "decouverte_moins_premiere_j": 6.99
+   },
+   {
+    "des": "2025 VU2",
+    "decouverte_moins_premiere_j": 22.93
+   },
+   {
+    "des": "2025 XH3",
+    "decouverte_moins_premiere_j": 84.02
+   }
+  ],
+  "spearman_n24_arc24": 0.676,
+  "precision": {
+   "temps_6dec": 0.826,
+   "ra_3dec": 0.78
+  },
+  "catalogues": {
+   "Gaia DR2": 1104,
+   "Gaia (E)DR3 [X]": 407,
+   "Gaia (E)DR3 [W]": 259,
+   "ATLAS-2": 126,
+   "UCAC-4": 13,
+   "USNO-B1.0": 5,
+   "Gaia DR1": 4
+  },
+  "doublons": {
+   "lignes_identiques": 0,
+   "quasi_moins_1s": 0
+  },
+  "objets": [
+   {
+    "des": "2025 RH2",
+    "lignes": 51,
+    "lues": 51,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 62.94,
+    "station_decouverte": "F51",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.87,
+    "premiere": "2025-09-13",
+    "mag_med_24h": 20.18,
+    "n_3h": 3,
+    "arc_h_3h": 0.605,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 1.05,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     1.1,
+     9.9,
+     40.8
+    ],
+    "n_24h": 11,
+    "arc_h_24h": 21.0,
+    "stations_24h": 4,
+    "mvt_deg_j_24h": 1.226,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     1.7,
+     9.9,
+     40.8
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 RK1",
+    "lignes": 279,
+    "lues": 279,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 219.82,
+    "station_decouverte": "F52",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.86,
+    "premiere": "2025-09-02",
+    "mag_med_24h": 22.17,
+    "n_3h": 3,
+    "arc_h_3h": 0.919,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 0.297,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     3.0,
+     10.8,
+     31.8
+    ],
+    "n_24h": 8,
+    "arc_h_24h": 20.72,
+    "stations_24h": 3,
+    "mvt_deg_j_24h": 0.307,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     3.0,
+     10.8,
+     31.8
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 SJ15",
+    "lignes": 105,
+    "lues": 105,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 33.64,
+    "station_decouverte": "W94",
+    "decouverte_moins_premiere_j": 5.92,
+    "jours_avant_suite": 0.95,
+    "premiere": "2025-09-21",
+    "mag_med_24h": 20.36,
+    "n_3h": 2,
+    "arc_h_3h": 0.012,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 4.481,
+    "cibles_3h": 2,
+    "cibles_jours_3h": [
+     7.0,
+     33.6
+    ],
+    "n_24h": 4,
+    "arc_h_24h": 23.491,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 4.884,
+    "cibles_24h": 2,
+    "cibles_jours_24h": [
+     7.0,
+     33.6
+    ],
+    "strate_3h": false,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 SN3",
+    "lignes": 60,
+    "lues": 60,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 63.86,
+    "station_decouverte": "F51",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.53,
+    "premiere": "2025-09-19",
+    "mag_med_24h": 20.4,
+    "n_3h": 3,
+    "arc_h_3h": 0.64,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 1.612,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     1.5,
+     8.7,
+     37.7
+    ],
+    "n_24h": 22,
+    "arc_h_24h": 18.143,
+    "stations_24h": 6,
+    "mvt_deg_j_24h": 1.644,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     1.5,
+     8.7,
+     37.7
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 SV",
+    "lignes": 86,
+    "lues": 86,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 89.85,
+    "station_decouverte": "F51",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.74,
+    "premiere": "2025-09-16",
+    "mag_med_24h": 21.01,
+    "n_3h": 7,
+    "arc_h_3h": 2.495,
+    "stations_3h": 2,
+    "mvt_deg_j_3h": 0.523,
+    "cibles_3h": 4,
+    "cibles_jours_3h": [
+     2.0,
+     4.0,
+     9.0,
+     30.0
+    ],
+    "n_24h": 10,
+    "arc_h_24h": 18.076,
+    "stations_24h": 3,
+    "mvt_deg_j_24h": 0.587,
+    "cibles_24h": 4,
+    "cibles_jours_24h": [
+     2.0,
+     4.0,
+     9.0,
+     30.0
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 SW",
+    "lignes": 338,
+    "lues": 290,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 47.24,
+    "station_decouverte": "W68",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.73,
+    "premiere": "2025-09-17",
+    "mag_med_24h": 18.2,
+    "n_3h": 4,
+    "arc_h_3h": 0.477,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 1.474,
+    "cibles_3h": 4,
+    "cibles_jours_3h": [
+     1.5,
+     3.3,
+     7.0,
+     30.1
+    ],
+    "n_24h": 34,
+    "arc_h_24h": 23.27,
+    "stations_24h": 9,
+    "mvt_deg_j_24h": 1.8,
+    "cibles_24h": 4,
+    "cibles_jours_24h": [
+     1.5,
+     3.3,
+     7.0,
+     30.1
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 SX14",
+    "lignes": 62,
+    "lues": 62,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 50.73,
+    "station_decouverte": "F51",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.54,
+    "premiere": "2025-09-25",
+    "mag_med_24h": 20.63,
+    "n_3h": 3,
+    "arc_h_3h": 0.861,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 1.078,
+    "cibles_3h": 4,
+    "cibles_jours_3h": [
+     1.0,
+     3.7,
+     10.8,
+     30.9
+    ],
+    "n_24h": 7,
+    "arc_h_24h": 13.267,
+    "stations_24h": 2,
+    "mvt_deg_j_24h": 1.072,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     3.7,
+     10.8,
+     30.9
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 TO8",
+    "lignes": 125,
+    "lues": 125,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 31.05,
+    "station_decouverte": "R17",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.77,
+    "premiere": "2025-10-14",
+    "mag_med_24h": 18.65,
+    "n_3h": 4,
+    "arc_h_3h": 1.019,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 4.552,
+    "cibles_3h": 4,
+    "cibles_jours_3h": [
+     1.0,
+     3.2,
+     7.7,
+     31.0
+    ],
+    "n_24h": 15,
+    "arc_h_24h": 20.764,
+    "stations_24h": 4,
+    "mvt_deg_j_24h": 4.032,
+    "cibles_24h": 4,
+    "cibles_jours_24h": [
+     1.8,
+     3.2,
+     7.7,
+     31.0
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 TZ2",
+    "lignes": 148,
+    "lues": 148,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 137.74,
+    "station_decouverte": "F51",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 1.12,
+    "premiere": "2025-10-01",
+    "mag_med_24h": 22.08,
+    "n_3h": 3,
+    "arc_h_3h": 0.915,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 0.345,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     1.1,
+     4.9,
+     38.8
+    ],
+    "n_24h": 3,
+    "arc_h_24h": 0.915,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 0.345,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     1.6,
+     4.9,
+     38.8
+    ],
+    "strate_3h": true,
+    "strate_24h": false
+   },
+   {
+    "des": "2025 UE12",
+    "lignes": 43,
+    "lues": 43,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 57.6,
+    "station_decouverte": "N94",
+    "decouverte_moins_premiere_j": 10.14,
+    "jours_avant_suite": 0.96,
+    "premiere": "2025-10-19",
+    "mag_med_24h": 22.53,
+    "n_3h": 2,
+    "arc_h_3h": 0.22,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 0.175,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     1.1,
+     10.1,
+     39.4
+    ],
+    "n_24h": 3,
+    "arc_h_24h": 23.092,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 0.192,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     2.0,
+     10.1,
+     39.4
+    ],
+    "strate_3h": false,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 UF4",
+    "lignes": 102,
+    "lues": 102,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 38.29,
+    "station_decouverte": "G96",
+    "decouverte_moins_premiere_j": 0.01,
+    "jours_avant_suite": 0.63,
+    "premiere": "2025-10-21",
+    "mag_med_24h": 20.240000000000002,
+    "n_3h": 9,
+    "arc_h_3h": 2.51,
+    "stations_3h": 3,
+    "mvt_deg_j_3h": 2.7,
+    "cibles_3h": 4,
+    "cibles_jours_3h": [
+     1.6,
+     3.6,
+     9.9,
+     37.3
+    ],
+    "n_24h": 20,
+    "arc_h_24h": 23.667,
+    "stations_24h": 5,
+    "mvt_deg_j_24h": 3.059,
+    "cibles_24h": 4,
+    "cibles_jours_24h": [
+     1.6,
+     3.6,
+     9.9,
+     37.3
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 UG2",
+    "lignes": 59,
+    "lues": 59,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 42.44,
+    "station_decouverte": "G96",
+    "decouverte_moins_premiere_j": 10.9,
+    "jours_avant_suite": 10.9,
+    "premiere": "2025-10-08",
+    "mag_med_24h": 20.64,
+    "n_3h": 2,
+    "arc_h_3h": 0.472,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 2.744,
+    "cibles_3h": 2,
+    "cibles_jours_3h": [
+     10.9,
+     32.4
+    ],
+    "n_24h": 2,
+    "arc_h_24h": 0.472,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 2.744,
+    "cibles_24h": 2,
+    "cibles_jours_24h": [
+     10.9,
+     32.4
+    ],
+    "strate_3h": false,
+    "strate_24h": false
+   },
+   {
+    "des": "2025 UG5",
+    "lignes": 57,
+    "lues": 57,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 55.01,
+    "station_decouverte": "V00",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.92,
+    "premiere": "2025-10-20",
+    "mag_med_24h": 21.869999999999997,
+    "n_3h": 8,
+    "arc_h_3h": 2.18,
+    "stations_3h": 2,
+    "mvt_deg_j_3h": 0.159,
+    "cibles_3h": 4,
+    "cibles_jours_3h": [
+     1.9,
+     3.8,
+     7.9,
+     34.9
+    ],
+    "n_24h": 13,
+    "arc_h_24h": 23.33,
+    "stations_24h": 3,
+    "mvt_deg_j_24h": 0.15,
+    "cibles_24h": 4,
+    "cibles_jours_24h": [
+     1.9,
+     3.8,
+     7.9,
+     34.9
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 UO6",
+    "lignes": 49,
+    "lues": 49,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 30.88,
+    "station_decouverte": "G96",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.79,
+    "premiere": "2025-10-24",
+    "mag_med_24h": 21.259999999999998,
+    "n_3h": 6,
+    "arc_h_3h": 2.438,
+    "stations_3h": 2,
+    "mvt_deg_j_3h": 0.778,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     1.0,
+     4.2,
+     30.9
+    ],
+    "n_24h": 8,
+    "arc_h_24h": 19.469,
+    "stations_24h": 3,
+    "mvt_deg_j_24h": 0.779,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     2.0,
+     4.2,
+     30.9
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 UT12",
+    "lignes": 52,
+    "lues": 52,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 31.69,
+    "station_decouverte": "F51",
+    "decouverte_moins_premiere_j": 0.0,
+    "jours_avant_suite": 0.64,
+    "premiere": "2025-10-29",
+    "mag_med_24h": 20.74,
+    "n_3h": 8,
+    "arc_h_3h": 2.34,
+    "stations_3h": 2,
+    "mvt_deg_j_3h": 1.187,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     1.7,
+     9.6,
+     31.7
+    ],
+    "n_24h": 15,
+    "arc_h_24h": 22.343,
+    "stations_24h": 4,
+    "mvt_deg_j_24h": 1.171,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     1.7,
+     9.6,
+     31.7
+    ],
+    "strate_3h": true,
+    "strate_24h": true
+   },
+   {
+    "des": "2025 VA4",
+    "lignes": 41,
+    "lues": 41,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 42.17,
+    "station_decouverte": "V00",
+    "decouverte_moins_premiere_j": 5.0,
+    "jours_avant_suite": 5.0,
+    "premiere": "2025-11-09",
+    "mag_med_24h": 21.095,
+    "n_3h": 4,
+    "arc_h_3h": 0.405,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 2.248,
+    "cibles_3h": 2,
+    "cibles_jours_3h": [
+     5.0,
+     30.0
+    ],
+    "n_24h": 4,
+    "arc_h_24h": 0.405,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 2.248,
+    "cibles_24h": 2,
+    "cibles_jours_24h": [
+     5.0,
+     30.0
+    ],
+    "strate_3h": true,
+    "strate_24h": false
+   },
+   {
+    "des": "2025 VB7",
+    "lignes": 75,
+    "lues": 75,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 110.96,
+    "station_decouverte": "W16",
+    "decouverte_moins_premiere_j": 20.85,
+    "jours_avant_suite": 20.85,
+    "premiere": "2025-10-25",
+    "mag_med_24h": 21.64,
+    "n_3h": 3,
+    "arc_h_3h": 0.272,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 0.718,
+    "cibles_3h": 1,
+    "cibles_jours_3h": [
+     35.9
+    ],
+    "n_24h": 3,
+    "arc_h_24h": 0.272,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 0.718,
+    "cibles_24h": 1,
+    "cibles_jours_24h": [
+     35.9
+    ],
+    "strate_3h": true,
+    "strate_24h": false
+   },
+   {
+    "des": "2025 VP",
+    "lignes": 112,
+    "lues": 112,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 151.27,
+    "station_decouverte": "G96",
+    "decouverte_moins_premiere_j": 6.99,
+    "jours_avant_suite": 4.98,
+    "premiere": "2025-10-27",
+    "mag_med_24h": 19.905,
+    "n_3h": 2,
+    "arc_h_3h": 0.164,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 2.191,
+    "cibles_3h": 3,
+    "cibles_jours_3h": [
+     5.0,
+     7.0,
+     41.9
+    ],
+    "n_24h": 2,
+    "arc_h_24h": 0.164,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 2.191,
+    "cibles_24h": 3,
+    "cibles_jours_24h": [
+     5.0,
+     7.0,
+     41.9
+    ],
+    "strate_3h": false,
+    "strate_24h": false
+   },
+   {
+    "des": "2025 VU2",
+    "lignes": 55,
+    "lues": 55,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 87.95,
+    "station_decouverte": "F52",
+    "decouverte_moins_premiere_j": 22.93,
+    "jours_avant_suite": 10.94,
+    "premiere": "2025-10-19",
+    "mag_med_24h": 22.67,
+    "n_3h": 3,
+    "arc_h_3h": 0.884,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 0.402,
+    "cibles_3h": 2,
+    "cibles_jours_3h": [
+     10.9,
+     39.0
+    ],
+    "n_24h": 3,
+    "arc_h_24h": 0.884,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 0.402,
+    "cibles_24h": 2,
+    "cibles_jours_24h": [
+     10.9,
+     39.0
+    ],
+    "strate_3h": true,
+    "strate_24h": false
+   },
+   {
+    "des": "2025 XH3",
+    "lignes": 67,
+    "lues": 67,
+    "champs_non_nuls": [
+     "OBS80"
+    ],
+    "arc_total_j": 151.8,
+    "station_decouverte": "F52",
+    "decouverte_moins_premiere_j": 84.02,
+    "jours_avant_suite": 84.02,
+    "premiere": "2025-09-17",
+    "mag_med_24h": 21.97,
+    "n_3h": 3,
+    "arc_h_3h": 0.425,
+    "stations_3h": 1,
+    "mvt_deg_j_3h": 1.224,
+    "cibles_3h": 0,
+    "cibles_jours_3h": [],
+    "n_24h": 3,
+    "arc_h_24h": 0.425,
+    "stations_24h": 1,
+    "mvt_deg_j_24h": 1.224,
+    "cibles_24h": 0,
+    "cibles_jours_24h": [],
+    "strate_3h": false,
+    "strate_24h": false
+   }
+  ]
+ },
+ "population": {
+  "n": 60,
+  "n_banc": 20,
+  "banc_absents_de_neo_recents": [],
+  "first_obs": [
+   "2025-09-02",
+   "2025-11-10"
+  ],
+  "last_obs": [
+   "2025-10-18",
+   "2026-11-07"
+  ],
+  "resume": {
+   "q": {
+    "count": 60.0,
+    "mean": 1.01,
+    "std": 0.224,
+    "min": 0.24,
+    "25%": 0.951,
+    "50%": 1.047,
+    "75%": 1.142,
+    "max": 1.3
+   },
+   "e": {
+    "count": 60.0,
+    "mean": 0.488,
+    "std": 0.156,
+    "min": 0.188,
+    "25%": 0.389,
+    "50%": 0.51,
+    "75%": 0.566,
+    "max": 0.926
+   },
+   "i": {
+    "count": 60.0,
+    "mean": 13.272,
+    "std": 18.674,
+    "min": 0.97,
+    "25%": 4.498,
+    "50%": 7.685,
+    "75%": 15.14,
+    "max": 134.0
+   },
+   "H": {
+    "count": 60.0,
+    "mean": 22.387,
+    "std": 1.746,
+    "min": 17.57,
+    "25%": 21.258,
+    "50%": 22.665,
+    "75%": 23.67,
+    "max": 25.04
+   },
+   "data_arc": {
+    "count": 60.0,
+    "mean": 100.983,
+    "std": 73.626,
+    "min": 31.0,
+    "25%": 46.5,
+    "50%": 68.0,
+    "75%": 144.5,
+    "max": 406.0
+   },
+   "n_obs_used": {
+    "count": 60.0,
+    "mean": 87.1,
+    "std": 53.651,
+    "min": 41.0,
+    "25%": 54.75,
+    "50%": 72.0,
+    "75%": 100.25,
+    "max": 309.0
+   }
+  },
+  "classes": {
+   "Amor": 35,
+   "Apollo": 24,
+   "Aten": 1
+  },
+  "classes_banc": {
+   "Amor": 14,
+   "Apollo": 6
+  },
+  "banc_contre_autres": {
+   "q": {
+    "med_banc": 1.052,
+    "med_autres": 1.0445,
+    "p_mannwhitney": 0.678,
+    "p_ks": 0.36
+   },
+   "e": {
+    "med_banc": 0.52155,
+    "med_autres": 0.49515,
+    "p_mannwhitney": 0.466,
+    "p_ks": 0.644
+   },
+   "i": {
+    "med_banc": 6.145,
+    "med_autres": 8.719999999999999,
+    "p_mannwhitney": 0.339,
+    "p_ks": 0.36
+   },
+   "H": {
+    "med_banc": 22.97,
+    "med_autres": 22.515,
+    "p_mannwhitney": 0.51,
+    "p_ks": 0.918
+   },
+   "data_arc": {
+    "med_banc": 56.5,
+    "med_autres": 79.5,
+    "p_mannwhitney": 0.064,
+    "p_ks": 0.253
+   },
+   "n_obs_used": {
+    "med_banc": 64.5,
+    "med_autres": 73.5,
+    "p_mannwhitney": 0.969,
+    "p_ks": 0.644
+   }
+  },
+  "spearman": {
+   "q": {
+    "q": 1.0,
+    "e": -0.316,
+    "i": -0.137,
+    "H": 0.057,
+    "data_arc": -0.103,
+    "n_obs_used": -0.086
+   },
+   "e": {
+    "q": -0.316,
+    "e": 1.0,
+    "i": -0.042,
+    "H": -0.249,
+    "data_arc": -0.248,
+    "n_obs_used": 0.209
+   },
+   "i": {
+    "q": -0.137,
+    "e": -0.042,
+    "i": 1.0,
+    "H": -0.628,
+    "data_arc": 0.084,
+    "n_obs_used": -0.073
+   },
+   "H": {
+    "q": 0.057,
+    "e": -0.249,
+    "i": -0.628,
+    "H": 1.0,
+    "data_arc": -0.341,
+    "n_obs_used": -0.149
+   },
+   "data_arc": {
+    "q": -0.103,
+    "e": -0.248,
+    "i": 0.084,
+    "H": -0.341,
+    "data_arc": 1.0,
+    "n_obs_used": 0.158
+   },
+   "n_obs_used": {
+    "q": -0.086,
+    "e": 0.209,
+    "i": -0.073,
+    "H": -0.149,
+    "data_arc": 0.158,
+    "n_obs_used": 1.0
+   }
+  },
+  "paires_p_inf_005": [
+   {
+    "paire": "q-e",
+    "rho": -0.316,
+    "p": 0.014
+   },
+   {
+    "paire": "i-H",
+    "rho": -0.628,
+    "p": 0.0
+   },
+   {
+    "paire": "H-data_arc",
+    "rho": -0.341,
+    "p": 0.0078
+   }
+  ],
+  "retrogrades": [
+   {
+    "pdes": "2025 VP",
+    "i": 134.0,
+    "banc": true
+   }
+  ],
+  "H_inf_20": 8,
+  "H_sup_24": 12
+ },
+ "banc_vs_sbdb": [
+  {
+   "des": "2025 RH2",
+   "lues": 51,
+   "n_obs_used": 48,
+   "ecart_n": 3,
+   "arc_total_j": 62.94,
+   "data_arc": 63,
+   "H": 24.89,
+   "mag_med_24h": 20.18
+  },
+  {
+   "des": "2025 RK1",
+   "lues": 279,
+   "n_obs_used": 277,
+   "ecart_n": 2,
+   "arc_total_j": 219.82,
+   "data_arc": 220,
+   "H": 21.0,
+   "mag_med_24h": 22.17
+  },
+  {
+   "des": "2025 SJ15",
+   "lues": 105,
+   "n_obs_used": 105,
+   "ecart_n": 0,
+   "arc_total_j": 33.64,
+   "data_arc": 33,
+   "H": 24.7,
+   "mag_med_24h": 20.36
+  },
+  {
+   "des": "2025 SN3",
+   "lues": 60,
+   "n_obs_used": 60,
+   "ecart_n": 0,
+   "arc_total_j": 63.86,
+   "data_arc": 64,
+   "H": 22.19,
+   "mag_med_24h": 20.4
+  },
+  {
+   "des": "2025 SV",
+   "lues": 86,
+   "n_obs_used": 86,
+   "ecart_n": 0,
+   "arc_total_j": 89.85,
+   "data_arc": 90,
+   "H": 23.0,
+   "mag_med_24h": 21.01
+  },
+  {
+   "des": "2025 SW",
+   "lues": 290,
+   "n_obs_used": 309,
+   "ecart_n": -19,
+   "arc_total_j": 47.24,
+   "data_arc": 47,
+   "H": 22.94,
+   "mag_med_24h": 18.2
+  },
+  {
+   "des": "2025 SX14",
+   "lues": 62,
+   "n_obs_used": 62,
+   "ecart_n": 0,
+   "arc_total_j": 50.73,
+   "data_arc": 51,
+   "H": 21.47,
+   "mag_med_24h": 20.63
+  },
+  {
+   "des": "2025 TO8",
+   "lues": 125,
+   "n_obs_used": 119,
+   "ecart_n": 6,
+   "arc_total_j": 31.05,
+   "data_arc": 31,
+   "H": 23.09,
+   "mag_med_24h": 18.65
+  },
+  {
+   "des": "2025 TZ2",
+   "lues": 148,
+   "n_obs_used": 147,
+   "ecart_n": 1,
+   "arc_total_j": 137.74,
+   "data_arc": 138,
+   "H": 22.71,
+   "mag_med_24h": 22.08
+  },
+  {
+   "des": "2025 UE12",
+   "lues": 43,
+   "n_obs_used": 43,
+   "ecart_n": 0,
+   "arc_total_j": 57.6,
+   "data_arc": 58,
+   "H": 23.7,
+   "mag_med_24h": 22.53
+  },
+  {
+   "des": "2025 UF4",
+   "lues": 102,
+   "n_obs_used": 101,
+   "ecart_n": 1,
+   "arc_total_j": 38.29,
+   "data_arc": 38,
+   "H": 23.36,
+   "mag_med_24h": 20.240000000000002
+  },
+  {
+   "des": "2025 UG2",
+   "lues": 59,
+   "n_obs_used": 59,
+   "ecart_n": 0,
+   "arc_total_j": 42.44,
+   "data_arc": 42,
+   "H": 23.66,
+   "mag_med_24h": 20.64
+  },
+  {
+   "des": "2025 UG5",
+   "lues": 57,
+   "n_obs_used": 57,
+   "ecart_n": 0,
+   "arc_total_j": 55.01,
+   "data_arc": 55,
+   "H": 19.91,
+   "mag_med_24h": 21.869999999999997
+  },
+  {
+   "des": "2025 UO6",
+   "lues": 49,
+   "n_obs_used": 49,
+   "ecart_n": 0,
+   "arc_total_j": 30.88,
+   "data_arc": 31,
+   "H": 22.08,
+   "mag_med_24h": 21.259999999999998
+  },
+  {
+   "des": "2025 UT12",
+   "lues": 52,
+   "n_obs_used": 52,
+   "ecart_n": 0,
+   "arc_total_j": 31.69,
+   "data_arc": 32,
+   "H": 20.59,
+   "mag_med_24h": 20.74
+  },
+  {
+   "des": "2025 VA4",
+   "lues": 41,
+   "n_obs_used": 41,
+   "ecart_n": 0,
+   "arc_total_j": 42.17,
+   "data_arc": 42,
+   "H": 24.54,
+   "mag_med_24h": 21.095
+  },
+  {
+   "des": "2025 VB7",
+   "lues": 75,
+   "n_obs_used": 75,
+   "ecart_n": 0,
+   "arc_total_j": 110.96,
+   "data_arc": 111,
+   "H": 23.36,
+   "mag_med_24h": 21.64
+  },
+  {
+   "des": "2025 VP",
+   "lues": 112,
+   "n_obs_used": 112,
+   "ecart_n": 0,
+   "arc_total_j": 151.27,
+   "data_arc": 151,
+   "H": 17.57,
+   "mag_med_24h": 19.905
+  },
+  {
+   "des": "2025 VU2",
+   "lues": 55,
+   "n_obs_used": 55,
+   "ecart_n": 0,
+   "arc_total_j": 87.95,
+   "data_arc": 88,
+   "H": 24.4,
+   "mag_med_24h": 22.67
+  },
+  {
+   "des": "2025 XH3",
+   "lues": 67,
+   "n_obs_used": 67,
+   "ecart_n": 0,
+   "arc_total_j": 151.8,
+   "data_arc": 152,
+   "H": 22.15,
+   "mag_med_24h": 21.97
+  }
+ ],
+ "banc_spearman_H_mag24": -0.046,
+ "banc_spearman_H_mvt24": 0.324,
+ "anomalies": {
+  "dates_futures": 0,
+  "stations_sans_parallaxe": {},
+  "stations_inconnues_obscodes": [],
+  "mag_hors_10_26": 0,
+  "apophis_derniere_mesure_sol": "2021-05-20",
+  "apophis_derniere_ligne": "2022-04-09",
+  "fichiers_obs_2025": 20,
+  "table_sauts_derniere": "2017-01-01"
+ },
+ "duree_s": 16.7
+}
