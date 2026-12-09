@@ -27,6 +27,10 @@ _CLASSES = [_PAIRE]
 _CRITERES = {"objets_min_par_cellule": int, "part_cellules_min": float}
 
 SCHEMAS = {
+    "tournoi_lois": {
+        "source": str, "plis": int, "graine": int, "bootstrap": int, "phases": [str],
+        "nuit_ecart_j": float, "gbm": {"max_iter": int, "learning_rate": float, "max_leaf_nodes": int, "min_samples_leaf": int},
+    },
     "loi_precision": {
         "source": str,
         "objets_apprentissage": [str], "objets_test": [str],

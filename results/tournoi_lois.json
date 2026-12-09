@@ -1,5 +1,6 @@
 {
  "config": {
+  "source": "pipeline/41_tournoi_lois.py (exploratoire, non scellé)",
   "plis": 10,
   "graine": 2026,
   "bootstrap": 2000,
@@ -7,7 +8,14 @@
    "apprentissage",
    "test",
    "replication"
-  ]
+  ],
+  "nuit_ecart_j": 0.4,
+  "gbm": {
+   "max_iter": 300,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 20
+  }
  },
  "cellules": 1839,
  "objets": 179,

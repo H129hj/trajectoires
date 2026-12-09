@@ -9,10 +9,11 @@ import json, math
 import numpy as np
 from scipy.optimize import least_squares
 from sklearn.ensemble import HistGradientBoostingRegressor
+from trajectoires import config
 from trajectoires import corps_neuf as c
 from trajectoires.chemins import RESULTS, REGISTRY
 
-CFG = dict(plis=10, graine=2026, bootstrap=2000, phases=['apprentissage', 'test', 'replication'])
+CFG = config.charge('tournoi_lois')
 S2 = json.load(open(REGISTRY / 'loi_precision_v2_scellee_2026-12-09.json'))['coefficients']
 CAP = math.log10(648000.0)
 
@@ -20,7 +21,7 @@ CAP = math.log10(648000.0)
 def nuits(des, L):
     """Nombre de nuits distinctes (écart > 0,4 j) parmi les mesures de la durée L, depuis les données brutes."""
     o, _ = c.obs_objet(des); t = np.sort([x[1] for x in o]); t = t[t <= t[0] + L + 1e-9]
-    return int(1 + np.sum(np.diff(t) > 0.4)) if len(t) else 0
+    return int(1 + np.sum(np.diff(t) > CFG['nuit_ecart_j'])) if len(t) else 0
 
 
 def lignes():
@@ -66,8 +67,7 @@ def candidats():
         return lambda Q: np.minimum(X(Q) @ b, CAP), b
     def gbm(A):
         X = lambda Q: np.stack([Q['la'], Q['lh'], Q['ln'], Q['ls'], Q['lm']], 1)
-        m = HistGradientBoostingRegressor(max_iter=300, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=20,
-                                          loss='absolute_error', random_state=0).fit(X(A), A['y'])
+        m = HistGradientBoostingRegressor(**CFG['gbm'], loss='absolute_error', random_state=0).fit(X(A), A['y'])
         return lambda Q: m.predict(X(Q)), None
     return {'modèle nul (médiane par horizon)': nul,
             'loi v2 figée (scellée)': v2_fige,

@@ -40,6 +40,7 @@ comme scellé.
 | `images_dev.json` | chaîne image, champ de développement ZTF 520 c11 q4 | 35 (lue par 38, 39) | scellé |
 | `images_test.json` | test image : règle de tirage, inflation 1,56, seuils H1 à H4 | 36, 37 | 36 scellé, 37 lit |
 | `tournoi_images.json` | tournoi des algorithmes (détection, centroïde, calibration) | 39 | non scellé |
+| `tournoi_lois.json` | tournoi des modèles de la loi de précision (validation croisée par objet) | 41 | non scellé |
 | `labo.json` | données du laboratoire visuel | 34 | non scellé |
 | `labo_images.json` | données du labo image | 38 | non scellé |
 | `horizon_apophis.json` | horizon de prévisibilité d'Apophis | 25 | non scellé |
