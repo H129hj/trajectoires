@@ -60,5 +60,8 @@ pred = dict(objet='99942 Apophis', evenement='approche terrestre de 2029', date_
             n_obs=int(garde.sum()), rms_arcsec=round(rms, 4), modele='Soleil, 8 planètes, Lune, Pluton, relativité du Soleil, Yarkovsky transverse A2/r² ; optique seule, poids uniformes, sans débiaisage',
             juge='mesures de 2029 (astrométrie et radar), pas le JPL')
 txt = json.dumps(pred, ensure_ascii=False, indent=1, sort_keys=True)
-open(REGISTRY / 'apophis_2029_scelle.json', 'w').write(txt)
+sceau = REGISTRY / 'apophis_2029_scelle.json'
+if sceau.exists():   # un sceau ne se réécrit jamais : la relance écrit à côté, pour comparaison
+    sceau = RESULTS / 'apophis_2029_rejeu.json'
+open(sceau, 'w').write(txt)
 print(txt); print('SHA-256', hashlib.sha256(txt.encode()).hexdigest())
