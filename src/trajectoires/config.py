@@ -27,6 +27,11 @@ _CLASSES = [_PAIRE]
 _CRITERES = {"objets_min_par_cellule": int, "part_cellules_min": float}
 
 SCHEMAS = {
+    "tournoi_orbites": {
+        "source": str, "objet": str, "prereg_objets": str, "objets": dict, "processus": int, "graine": str,
+        "sigma_plancher_arcsec": float, "tache_A": dict, "tache_B": dict, "statistiques": dict,
+        "regle_gagnant": {"A": str, "B": str}, "ablation": dict,
+    },
     "orbite_pixels": {
         "source": str, "objet": str, "nom": str, "jd_debut": float, "jd_fin": float, "duree_ajustement_j": float,
         "decoupe_arcsec": int, "rayon_gaia_deg": float, "g_max_gaia": float, "seuil_detection": float,

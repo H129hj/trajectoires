@@ -311,7 +311,7 @@ CONTROLES = {
 # clés lues seulement par un script non scellé (37) : rien à comparer à un script scellé ni à un préenregistrement
 LIBRES = {"images_test": ("verdict.",)}
 # configs sans aucun script scellé derrière : elles pilotent un script non scellé, le schéma est leur seul garde
-SANS_SCELLE = {"tournoi_images", "tournoi_lois", "orbite_pixels", "labo", "labo_images", "horizon_apophis", "integrateur", "croissance_chaos", "figure_loi"}
+SANS_SCELLE = {"tournoi_images", "tournoi_orbites", "tournoi_lois", "orbite_pixels", "labo", "labo_images", "horizon_apophis", "integrateur", "croissance_chaos", "figure_loi"}
 # scripts non scellés qui lisent leurs paramètres dans une config (et ne doivent plus les écrire en dur)
 MIGRES = ("25_horizon_apophis", "27_figure_loi", "30_convergence_integrateur", "31_verdict_loi", "33_croissance_chaos",
           "34_labo_donnees", "37_verdict_images", "38_labo_images", "39_tournoi_images", "41_tournoi_lois", "42_orbite_depuis_pixels")
