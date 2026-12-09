@@ -1,0 +1,8 @@
+[Sylvester] 2025 SW, 3 h (4 obs) : valeurs singulières de Fisher^(1/2) = [4.05e+07 4.05e+07 3.10e+05 3.10e+05 6.88e+01 5.97e+00] ; rapport max/min = 6.8e+06
+[Sylvester] 2025 SW, 24 h (34 obs) : valeurs singulières de Fisher^(1/2) = [5.74e+07 5.74e+07 1.28e+07 1.28e+07 1.30e+05 9.01e+03] ; rapport max/min = 6.4e+03
+[Liouville] Apophis, 30 j, sans relativité : det Φ = 1.000000 ; |Φ| max = 31.9
+[Liouville] Apophis, 1826 j, sans relativité : det Φ = 0.967011 ; |Φ| max = 5.28e+03
+[Gromov] 2025 SW (24 h), J+0 : ν symplectiques = [7.203e-15 7.754e-15 3.864e-09] ; √det(x_k, v_k) = [8.042e-11 2.119e-09 1.665e-09] ; min aire / ν_min = 11164.91 (doit rester ≥ 1)
+[Gromov] 2025 SW (24 h), J+7 : ν symplectiques = [7.221e-15 7.782e-15 3.864e-09] ; √det(x_k, v_k) = [8.318e-11 2.118e-09 1.663e-09] ; min aire / ν_min = 11518.94 (doit rester ≥ 1)
+[Gromov] 2025 SW (24 h), J+30 : ν symplectiques = [7.446e-15 1.164e-14 3.864e-09] ; √det(x_k, v_k) = [1.730e-10 2.292e-09 1.745e-09] ; min aire / ν_min = 23236.89 (doit rester ≥ 1)
+[Plan b] Apophis 2029 : périgée 38,176 km, v∞ = 5.84 km/s (JPL : 5,84), b = 48,487 km ; rayon de capture focalisé = 13,783 km ; marge b/b_capture = 3.52

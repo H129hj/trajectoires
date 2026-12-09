@@ -1,0 +1,116 @@
+[
+ {
+  "nom": "Apophis déc. 2004",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   3.654989226666391,
+   1.011439337872252,
+   0.9823014825871049
+  ]
+ },
+ {
+  "nom": "2025 SW (1re nuit)",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 20,
+  "racines": [
+   1.0144792961816536
+  ]
+ },
+ {
+  "nom": "2025 UF4 (1re nuit)",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   0.9949464920517843
+  ]
+ },
+ {
+  "nom": "2025 TO8 (1re nuit)",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   1.0525037611555292
+  ]
+ },
+ {
+  "nom": "2025 SV (1re nuit)",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   1.961901467181877,
+   1.1954868554235214,
+   0.8437971118783909
+  ]
+ },
+ {
+  "nom": "2025 RK1 (1re nuit)",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 20,
+  "racines": [
+   1.5953457750093114
+  ]
+ },
+ {
+  "nom": "hasard 0",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 18,
+  "racines": [
+   1.2523713647277608
+  ]
+ },
+ {
+  "nom": "hasard 1",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 20,
+  "racines": [
+   0.489319243350624
+  ]
+ },
+ {
+  "nom": "hasard 2",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 18,
+  "racines": [
+   2.03800880924339
+  ]
+ },
+ {
+  "nom": "hasard 3",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   2.3989660578532943,
+   1.0860911189839704
+  ]
+ },
+ {
+  "nom": "hasard 4",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   2.6385210271119863
+  ]
+ },
+ {
+  "nom": "hasard 5",
+  "irreductible": true,
+  "S8": true,
+  "n_types": 19,
+  "racines": [
+   1.1345688348378302,
+   0.7314010876940947
+  ]
+ }
+]

@@ -1,0 +1,1 @@
+[Plan b] Apophis 2029 (sans adoucissement) : périgée 38,131.6 km à JD 2462240.40706, v au périgée 7.42 km/s, v∞ = 5.841 km/s (JPL : 5,841), b = 48,424 km ; rayon de capture focalisé = 13,773 km ; b/b_capture = 3.52
