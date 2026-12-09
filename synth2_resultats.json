@@ -1,0 +1,1036 @@
+[
+ {
+  "des": "2025 SJ15",
+  "fenetre_j": 1.0,
+  "n_nuit": 4,
+  "arc_h": 23.49,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 2,
+  "acceptation": 0.376,
+  "rhat_log_rho": 1.0,
+  "n_ech": 15360,
+  "admissibles": 1010,
+  "tires": 3000,
+  "chi2_min": 25.429763908176866,
+  "cibles": [
+   {
+    "jours": 7.0,
+    "rang": 0.489,
+    "rayon95_arcmin": 2.653
+   },
+   {
+    "jours": 33.63,
+    "rang": 0.629,
+    "rayon95_arcmin": 4.238
+   }
+  ]
+ },
+ {
+  "des": "2025 UO6",
+  "fenetre_j": 1.0,
+  "n_nuit": 8,
+  "arc_h": 19.47,
+  "synthetique": true,
+  "sigma": 0.784,
+  "ddl": 10,
+  "acceptation": 0.399,
+  "rhat_log_rho": 2.843,
+  "n_ech": 15360,
+  "admissibles": 1246,
+  "tires": 3000,
+  "chi2_min": 29.855763530525415,
+  "cibles": [
+   {
+    "jours": 2.0,
+    "rang": 0.133,
+    "rayon95_arcmin": 0.835
+   },
+   {
+    "jours": 4.19,
+    "rang": 0.207,
+    "rayon95_arcmin": 5.35
+   },
+   {
+    "jours": 30.87,
+    "rang": 0.152,
+    "rayon95_arcmin": 518.839
+   }
+  ]
+ },
+ {
+  "des": "2025 TO8",
+  "fenetre_j": 1.0,
+  "n_nuit": 15,
+  "arc_h": 20.76,
+  "synthetique": true,
+  "sigma": 2.576,
+  "ddl": 24,
+  "acceptation": 0.369,
+  "rhat_log_rho": 1.057,
+  "n_ech": 15360,
+  "admissibles": 1381,
+  "tires": 3000,
+  "chi2_min": 3669.649612436493,
+  "cibles": [
+   {
+    "jours": 1.76,
+    "rang": 0.358,
+    "rayon95_arcmin": 0.793
+   },
+   {
+    "jours": 3.18,
+    "rang": 0.482,
+    "rayon95_arcmin": 2.144
+   },
+   {
+    "jours": 7.68,
+    "rang": 0.312,
+    "rayon95_arcmin": 4.853
+   },
+   {
+    "jours": 31.04,
+    "rang": 0.312,
+    "rayon95_arcmin": 7.558
+   }
+  ]
+ },
+ {
+  "des": "2025 VU2",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 0.88,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.494,
+  "rhat_log_rho": 1.77,
+  "n_ech": 15360,
+  "admissibles": 1097,
+  "tires": 3000,
+  "chi2_min": 1.777137448180746,
+  "cibles": [
+   {
+    "jours": 10.94,
+    "rang": 0.985,
+    "rayon95_arcmin": 10172.576
+   },
+   {
+    "jours": 38.95,
+    "rang": 0.658,
+    "rayon95_arcmin": 10454.711
+   }
+  ]
+ },
+ {
+  "des": "2025 SN3",
+  "fenetre_j": 1.0,
+  "n_nuit": 22,
+  "arc_h": 18.14,
+  "synthetique": true,
+  "sigma": 1.302,
+  "ddl": 38,
+  "acceptation": 0.362,
+  "rhat_log_rho": 1.001,
+  "n_ech": 15360,
+  "admissibles": 1302,
+  "tires": 3000,
+  "chi2_min": 557.7035759988635,
+  "cibles": [
+   {
+    "jours": 1.53,
+    "rang": 0.662,
+    "rayon95_arcmin": 0.283
+   },
+   {
+    "jours": 8.72,
+    "rang": 0.868,
+    "rayon95_arcmin": 4.006
+   },
+   {
+    "jours": 37.75,
+    "rang": 1.0,
+    "rayon95_arcmin": 9.513
+   }
+  ]
+ },
+ {
+  "des": "2025 VB7",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 0.27,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.004,
+  "rhat_log_rho": 2.615,
+  "n_ech": 11767,
+  "admissibles": 1080,
+  "tires": 3000,
+  "chi2_min": 0.7955664011008006,
+  "cibles": [
+   {
+    "jours": 35.88,
+    "rang": 0.708,
+    "rayon95_arcmin": 9639.046
+   }
+  ]
+ },
+ {
+  "des": "2025 RH2",
+  "fenetre_j": 1.0,
+  "n_nuit": 11,
+  "arc_h": 21.0,
+  "synthetique": true,
+  "sigma": 20185.881,
+  "ddl": 16,
+  "acceptation": 0.007,
+  "rhat_log_rho": 1.653,
+  "n_ech": 13714,
+  "admissibles": 459,
+  "tires": 3000,
+  "chi2_min": 64620413343.24739,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.742,
+    "rayon95_arcmin": 9846.843
+   },
+   {
+    "jours": 9.92,
+    "rang": 0.769,
+    "rayon95_arcmin": 9952.645
+   },
+   {
+    "jours": 40.85,
+    "rang": 0.784,
+    "rayon95_arcmin": 10102.191
+   }
+  ]
+ },
+ {
+  "des": "2025 SX14",
+  "fenetre_j": 1.0,
+  "n_nuit": 7,
+  "arc_h": 13.27,
+  "synthetique": true,
+  "sigma": 7.183,
+  "ddl": 8,
+  "acceptation": 0.306,
+  "rhat_log_rho": 1.0,
+  "n_ech": 15360,
+  "admissibles": 1386,
+  "tires": 3000,
+  "chi2_min": 2369.822630352369,
+  "cibles": [
+   {
+    "jours": 3.68,
+    "rang": 0.285,
+    "rayon95_arcmin": 145.061
+   },
+   {
+    "jours": 10.84,
+    "rang": 0.062,
+    "rayon95_arcmin": 25.585
+   },
+   {
+    "jours": 30.88,
+    "rang": 0.021,
+    "rayon95_arcmin": 24.496
+   }
+  ]
+ },
+ {
+  "des": "2025 VA4",
+  "fenetre_j": 1.0,
+  "n_nuit": 4,
+  "arc_h": 0.41,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 2,
+  "acceptation": 0.594,
+  "rhat_log_rho": 2.362,
+  "n_ech": 15360,
+  "admissibles": 1238,
+  "tires": 3000,
+  "chi2_min": 5.739288963695705,
+  "cibles": [
+   {
+    "jours": 5.0,
+    "rang": 0.427,
+    "rayon95_arcmin": 437.818
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.535,
+    "rayon95_arcmin": 1892.047
+   }
+  ]
+ },
+ {
+  "des": "2025 SV",
+  "fenetre_j": 1.0,
+  "n_nuit": 10,
+  "arc_h": 18.08,
+  "synthetique": true,
+  "sigma": 0.771,
+  "ddl": 14,
+  "acceptation": 0.37,
+  "rhat_log_rho": 1.079,
+  "n_ech": 15360,
+  "admissibles": 1107,
+  "tires": 3000,
+  "chi2_min": 893.371032758897,
+  "cibles": [
+   {
+    "jours": 2.0,
+    "rang": 0.507,
+    "rayon95_arcmin": 0.761
+   },
+   {
+    "jours": 4.04,
+    "rang": 0.532,
+    "rayon95_arcmin": 1.382
+   },
+   {
+    "jours": 8.99,
+    "rang": 0.53,
+    "rayon95_arcmin": 1.662
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.53,
+    "rayon95_arcmin": 1.532
+   }
+  ]
+ },
+ {
+  "des": "2025 RK1",
+  "fenetre_j": 1.0,
+  "n_nuit": 8,
+  "arc_h": 20.72,
+  "synthetique": true,
+  "sigma": 0.5,
+  "ddl": 10,
+  "acceptation": 0.366,
+  "rhat_log_rho": 1.361,
+  "n_ech": 15360,
+  "admissibles": 1440,
+  "tires": 3000,
+  "chi2_min": 8.442583005099396,
+  "cibles": [
+   {
+    "jours": 3.01,
+    "rang": 0.993,
+    "rayon95_arcmin": 1.033
+   },
+   {
+    "jours": 10.8,
+    "rang": 0.994,
+    "rayon95_arcmin": 20.315
+   },
+   {
+    "jours": 31.77,
+    "rang": 0.978,
+    "rayon95_arcmin": 351.806
+   }
+  ]
+ },
+ {
+  "des": "2025 UT12",
+  "fenetre_j": 1.0,
+  "n_nuit": 15,
+  "arc_h": 22.34,
+  "synthetique": true,
+  "sigma": 0.542,
+  "ddl": 24,
+  "acceptation": 0.324,
+  "rhat_log_rho": 11.74,
+  "n_ech": 15360,
+  "admissibles": 1499,
+  "tires": 3000,
+  "chi2_min": 39.27745636502618,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.86,
+    "rayon95_arcmin": 0.102
+   },
+   {
+    "jours": 9.58,
+    "rang": 0.463,
+    "rayon95_arcmin": 5.638
+   },
+   {
+    "jours": 31.68,
+    "rang": 0.626,
+    "rayon95_arcmin": 40.094
+   }
+  ]
+ },
+ {
+  "des": "2025 UE12",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 23.09,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.405,
+  "rhat_log_rho": 1.001,
+  "n_ech": 15360,
+  "admissibles": 1121,
+  "tires": 3000,
+  "chi2_min": 685.8438366711316,
+  "cibles": [
+   {
+    "jours": 2.01,
+    "rang": 0.796,
+    "rayon95_arcmin": 0.144
+   },
+   {
+    "jours": 10.14,
+    "rang": 0.836,
+    "rayon95_arcmin": 0.196
+   },
+   {
+    "jours": 39.44,
+    "rang": 0.881,
+    "rayon95_arcmin": 3.391
+   }
+  ]
+ },
+ {
+  "des": "2025 TZ2",
+  "fenetre_j": 1.0,
+  "n_nuit": 3,
+  "arc_h": 0.92,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.061,
+  "rhat_log_rho": 1.964,
+  "n_ech": 15297,
+  "admissibles": 1209,
+  "tires": 3000,
+  "chi2_min": 1.1474037834143587,
+  "cibles": [
+   {
+    "jours": 1.65,
+    "rang": 0.859,
+    "rayon95_arcmin": 84.628
+   },
+   {
+    "jours": 4.92,
+    "rang": 0.743,
+    "rayon95_arcmin": 9863.505
+   },
+   {
+    "jours": 38.8,
+    "rang": 0.427,
+    "rayon95_arcmin": 8162.349
+   }
+  ]
+ },
+ {
+  "des": "2025 UG5",
+  "fenetre_j": 1.0,
+  "n_nuit": 13,
+  "arc_h": 23.33,
+  "synthetique": true,
+  "sigma": 0.531,
+  "ddl": 20,
+  "acceptation": 0.379,
+  "rhat_log_rho": 1.016,
+  "n_ech": 15360,
+  "admissibles": 1783,
+  "tires": 3000,
+  "chi2_min": 23.78855950590698,
+  "cibles": [
+   {
+    "jours": 1.85,
+    "rang": 0.903,
+    "rayon95_arcmin": 0.426
+   },
+   {
+    "jours": 3.81,
+    "rang": 0.858,
+    "rayon95_arcmin": 3.263
+   },
+   {
+    "jours": 7.86,
+    "rang": 0.867,
+    "rayon95_arcmin": 26.267
+   },
+   {
+    "jours": 34.87,
+    "rang": 0.343,
+    "rayon95_arcmin": 4732.746
+   }
+  ]
+ },
+ {
+  "des": "2025 UF4",
+  "fenetre_j": 1.0,
+  "n_nuit": 20,
+  "arc_h": 23.67,
+  "synthetique": true,
+  "sigma": 2.174,
+  "ddl": 34,
+  "acceptation": 0.36,
+  "rhat_log_rho": 1.035,
+  "n_ech": 15360,
+  "admissibles": 965,
+  "tires": 3000,
+  "chi2_min": 1451.4606166924352,
+  "cibles": [
+   {
+    "jours": 1.58,
+    "rang": 0.122,
+    "rayon95_arcmin": 0.188
+   },
+   {
+    "jours": 3.61,
+    "rang": 0.323,
+    "rayon95_arcmin": 1.378
+   },
+   {
+    "jours": 9.88,
+    "rang": 0.602,
+    "rayon95_arcmin": 6.576
+   },
+   {
+    "jours": 37.27,
+    "rang": 0.53,
+    "rayon95_arcmin": 20.528
+   }
+  ]
+ },
+ {
+  "des": "2025 SW",
+  "fenetre_j": 1.0,
+  "n_nuit": 34,
+  "arc_h": 23.27,
+  "synthetique": true,
+  "sigma": 0.5,
+  "ddl": 62,
+  "acceptation": 0.343,
+  "rhat_log_rho": 1.02,
+  "n_ech": 15360,
+  "admissibles": 1367,
+  "tires": 3000,
+  "chi2_min": 77.29215854367229,
+  "cibles": [
+   {
+    "jours": 1.51,
+    "rang": 0.298,
+    "rayon95_arcmin": 0.029
+   },
+   {
+    "jours": 3.34,
+    "rang": 0.583,
+    "rayon95_arcmin": 0.195
+   },
+   {
+    "jours": 7.03,
+    "rang": 0.698,
+    "rayon95_arcmin": 0.722
+   },
+   {
+    "jours": 30.08,
+    "rang": 0.706,
+    "rayon95_arcmin": 3.704
+   }
+  ]
+ },
+ {
+  "des": "2025 UO6",
+  "fenetre_j": 0.125,
+  "n_nuit": 6,
+  "arc_h": 2.44,
+  "synthetique": true,
+  "sigma": 12.405,
+  "ddl": 6,
+  "acceptation": 0.311,
+  "rhat_log_rho": 1.0,
+  "n_ech": 15360,
+  "admissibles": 1246,
+  "tires": 3000,
+  "chi2_min": 5740.183307955501,
+  "cibles": [
+   {
+    "jours": 1.01,
+    "rang": 0.69,
+    "rayon95_arcmin": 505.375
+   },
+   {
+    "jours": 4.19,
+    "rang": 0.693,
+    "rayon95_arcmin": 515.996
+   },
+   {
+    "jours": 30.87,
+    "rang": 0.699,
+    "rayon95_arcmin": 462.614
+   }
+  ]
+ },
+ {
+  "des": "2025 TO8",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 1.02,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 2,
+  "acceptation": 0.338,
+  "rhat_log_rho": 1.145,
+  "n_ech": 15360,
+  "admissibles": 1312,
+  "tires": 3000,
+  "chi2_min": 3.471957563532507,
+  "cibles": [
+   {
+    "jours": 1.04,
+    "rang": 0.723,
+    "rayon95_arcmin": 2523.751
+   },
+   {
+    "jours": 3.18,
+    "rang": 0.687,
+    "rayon95_arcmin": 71.967
+   },
+   {
+    "jours": 7.68,
+    "rang": 0.681,
+    "rayon95_arcmin": 48.761
+   },
+   {
+    "jours": 31.04,
+    "rang": 0.278,
+    "rayon95_arcmin": 269.265
+   }
+  ]
+ },
+ {
+  "des": "2025 VU2",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.88,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.485,
+  "rhat_log_rho": 1.585,
+  "n_ech": 15360,
+  "admissibles": 1144,
+  "tires": 3000,
+  "chi2_min": 0.6409166440175413,
+  "cibles": [
+   {
+    "jours": 10.94,
+    "rang": 0.648,
+    "rayon95_arcmin": 10682.409
+   },
+   {
+    "jours": 38.95,
+    "rang": 0.039,
+    "rayon95_arcmin": 10573.767
+   }
+  ]
+ },
+ {
+  "des": "2025 SN3",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.64,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.449,
+  "rhat_log_rho": 1.414,
+  "n_ech": 15360,
+  "admissibles": 1392,
+  "tires": 3000,
+  "chi2_min": 2.2322825298074354,
+  "cibles": [
+   {
+    "jours": 1.53,
+    "rang": 0.536,
+    "rayon95_arcmin": 150.886
+   },
+   {
+    "jours": 8.72,
+    "rang": 0.5,
+    "rayon95_arcmin": 203.043
+   },
+   {
+    "jours": 37.75,
+    "rang": 0.521,
+    "rayon95_arcmin": 247.98
+   }
+  ]
+ },
+ {
+  "des": "2025 VB7",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.27,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.409,
+  "rhat_log_rho": 1.272,
+  "n_ech": 15240,
+  "admissibles": 1165,
+  "tires": 3000,
+  "chi2_min": 0.10643507987565266,
+  "cibles": [
+   {
+    "jours": 35.88,
+    "rang": 0.72,
+    "rayon95_arcmin": 9675.968
+   }
+  ]
+ },
+ {
+  "des": "2025 RH2",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.6,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.288,
+  "rhat_log_rho": 1.021,
+  "n_ech": 15360,
+  "admissibles": 1055,
+  "tires": 3000,
+  "chi2_min": 1.3030152321664965,
+  "cibles": [
+   {
+    "jours": 1.08,
+    "rang": 0.525,
+    "rayon95_arcmin": 105.035
+   },
+   {
+    "jours": 9.92,
+    "rang": 0.413,
+    "rayon95_arcmin": 8965.08
+   },
+   {
+    "jours": 40.85,
+    "rang": 0.859,
+    "rayon95_arcmin": 8087.186
+   }
+  ]
+ },
+ {
+  "des": "2025 SX14",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.86,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.456,
+  "rhat_log_rho": 1.394,
+  "n_ech": 15360,
+  "admissibles": 1452,
+  "tires": 3000,
+  "chi2_min": 1.9674889242941749,
+  "cibles": [
+   {
+    "jours": 1.03,
+    "rang": 0.427,
+    "rayon95_arcmin": 14.799
+   },
+   {
+    "jours": 3.68,
+    "rang": 0.297,
+    "rayon95_arcmin": 22.184
+   },
+   {
+    "jours": 10.84,
+    "rang": 0.142,
+    "rayon95_arcmin": 22.204
+   },
+   {
+    "jours": 30.88,
+    "rang": 0.303,
+    "rayon95_arcmin": 32.223
+   }
+  ]
+ },
+ {
+  "des": "2025 VA4",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.41,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 2,
+  "acceptation": 0.192,
+  "rhat_log_rho": 1.166,
+  "n_ech": 15300,
+  "admissibles": 1224,
+  "tires": 3000,
+  "chi2_min": 0.5809803670285377,
+  "cibles": [
+   {
+    "jours": 5.0,
+    "rang": 0.754,
+    "rayon95_arcmin": 588.274
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.754,
+    "rayon95_arcmin": 5842.844
+   }
+  ]
+ },
+ {
+  "des": "2025 SV",
+  "fenetre_j": 0.125,
+  "n_nuit": 7,
+  "arc_h": 2.49,
+  "synthetique": true,
+  "sigma": 0.5,
+  "ddl": 8,
+  "acceptation": 0.383,
+  "rhat_log_rho": 1.0,
+  "n_ech": 15360,
+  "admissibles": 1152,
+  "tires": 3000,
+  "chi2_min": 9.737244060795714,
+  "cibles": [
+   {
+    "jours": 2.0,
+    "rang": 0.866,
+    "rayon95_arcmin": 44.602
+   },
+   {
+    "jours": 4.04,
+    "rang": 0.614,
+    "rayon95_arcmin": 44.038
+   },
+   {
+    "jours": 8.99,
+    "rang": 0.547,
+    "rayon95_arcmin": 43.532
+   },
+   {
+    "jours": 30.03,
+    "rang": 0.725,
+    "rayon95_arcmin": 41.391
+   }
+  ]
+ },
+ {
+  "des": "2025 RK1",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.92,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.005,
+  "rhat_log_rho": 2.621,
+  "n_ech": 11976,
+  "admissibles": 1480,
+  "tires": 3000,
+  "chi2_min": 1.7921394204442118,
+  "cibles": [
+   {
+    "jours": 3.01,
+    "rang": 0.449,
+    "rayon95_arcmin": 9955.412
+   },
+   {
+    "jours": 10.8,
+    "rang": 0.701,
+    "rayon95_arcmin": 10254.025
+   },
+   {
+    "jours": 31.77,
+    "rang": 0.576,
+    "rayon95_arcmin": 8925.679
+   }
+  ]
+ },
+ {
+  "des": "2025 UT12",
+  "fenetre_j": 0.125,
+  "n_nuit": 8,
+  "arc_h": 2.34,
+  "synthetique": true,
+  "sigma": 2.62,
+  "ddl": 10,
+  "acceptation": 0.344,
+  "rhat_log_rho": 1.001,
+  "n_ech": 15360,
+  "admissibles": 1462,
+  "tires": 3000,
+  "chi2_min": 296.9021515942026,
+  "cibles": [
+   {
+    "jours": 1.66,
+    "rang": 0.997,
+    "rayon95_arcmin": 52.244
+   },
+   {
+    "jours": 9.58,
+    "rang": 0.995,
+    "rayon95_arcmin": 145.79
+   },
+   {
+    "jours": 31.68,
+    "rang": 0.993,
+    "rayon95_arcmin": 168.617
+   }
+  ]
+ },
+ {
+  "des": "2025 TZ2",
+  "fenetre_j": 0.125,
+  "n_nuit": 3,
+  "arc_h": 0.92,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 0,
+  "acceptation": 0.326,
+  "rhat_log_rho": 1.005,
+  "n_ech": 15360,
+  "admissibles": 1208,
+  "tires": 3000,
+  "chi2_min": 2.1419451119585515,
+  "cibles": [
+   {
+    "jours": 1.12,
+    "rang": 0.398,
+    "rayon95_arcmin": 60.289
+   },
+   {
+    "jours": 4.92,
+    "rang": 0.031,
+    "rayon95_arcmin": 10054.883
+   },
+   {
+    "jours": 38.8,
+    "rang": 0.814,
+    "rayon95_arcmin": 5782.043
+   }
+  ]
+ },
+ {
+  "des": "2025 UG5",
+  "fenetre_j": 0.125,
+  "n_nuit": 8,
+  "arc_h": 2.18,
+  "synthetique": true,
+  "sigma": 0.538,
+  "ddl": 10,
+  "acceptation": 0.386,
+  "rhat_log_rho": 1.026,
+  "n_ech": 15360,
+  "admissibles": 1737,
+  "tires": 3000,
+  "chi2_min": 9.94072053595361,
+  "cibles": [
+   {
+    "jours": 1.85,
+    "rang": 0.44,
+    "rayon95_arcmin": 9075.17
+   },
+   {
+    "jours": 3.81,
+    "rang": 0.032,
+    "rayon95_arcmin": 10698.835
+   },
+   {
+    "jours": 7.86,
+    "rang": 0.53,
+    "rayon95_arcmin": 10780.201
+   },
+   {
+    "jours": 34.87,
+    "rang": 0.809,
+    "rayon95_arcmin": 10634.199
+   }
+  ]
+ },
+ {
+  "des": "2025 UF4",
+  "fenetre_j": 0.125,
+  "n_nuit": 9,
+  "arc_h": 2.51,
+  "synthetique": true,
+  "sigma": 0.595,
+  "ddl": 12,
+  "acceptation": 0.374,
+  "rhat_log_rho": 1.011,
+  "n_ech": 15360,
+  "admissibles": 978,
+  "tires": 3000,
+  "chi2_min": 27.122324031050013,
+  "cibles": [
+   {
+    "jours": 1.58,
+    "rang": 0.002,
+    "rayon95_arcmin": 46.091
+   },
+   {
+    "jours": 3.61,
+    "rang": 0.432,
+    "rayon95_arcmin": 483.217
+   },
+   {
+    "jours": 9.88,
+    "rang": 0.195,
+    "rayon95_arcmin": 3214.238
+   },
+   {
+    "jours": 37.27,
+    "rang": 0.182,
+    "rayon95_arcmin": 1603.718
+   }
+  ]
+ },
+ {
+  "des": "2025 SW",
+  "fenetre_j": 0.125,
+  "n_nuit": 4,
+  "arc_h": 0.48,
+  "synthetique": true,
+  "sigma": 0.8,
+  "ddl": 2,
+  "acceptation": 0.562,
+  "rhat_log_rho": 1.867,
+  "n_ech": 15360,
+  "admissibles": 1387,
+  "tires": 3000,
+  "chi2_min": 3.1494029487922774,
+  "cibles": [
+   {
+    "jours": 1.51,
+    "rang": 0.703,
+    "rayon95_arcmin": 109.724
+   },
+   {
+    "jours": 3.34,
+    "rang": 0.728,
+    "rayon95_arcmin": 397.077
+   },
+   {
+    "jours": 7.03,
+    "rang": 0.738,
+    "rayon95_arcmin": 2524.573
+   },
+   {
+    "jours": 30.08,
+    "rang": 0.744,
+    "rayon95_arcmin": 8930.452
+   }
+  ]
+ }
+]
