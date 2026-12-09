@@ -32,6 +32,8 @@ SCEAUX = {
     "prereg_replication_loi_2026-12-09.json": "c984ffa70fcdfb92eb93110c5a61db80621fcbd37535b4445d382fbe875a6b6f",
     "prereg_replication_loi_correctif_2026-12-09.json": "45d9fcfaf61d5d39dd9b57e102ac26aa030accee00adb1ecc79b47718abea0d7",
     "additif_audit_2026-12-09.json": "c4a80b7485a6552b4b8cba9149b02fd756ca785323e1c0f69751a3705e69aece",
+    "verdict_honnetete_2026-12-09.json": "6c18b1c92a57426ffe5431f1fc938e4cad32b63992dcff149e2ec60046d16299",
+    "additif_replication_reprise_2026-12-09.json": "cb81d609c7baea1df2fb2709af20977772aa95d7550112b1a97a41c88964f5aa",
 }
 
 

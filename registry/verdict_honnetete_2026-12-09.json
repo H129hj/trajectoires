@@ -1,0 +1,49 @@
+{
+ "date_utc": "2026-12-09T14:55:17+00:00",
+ "objet": "Verdict T2 : honnêteté de l'incertitude annoncée (ellipse à 95 %) contre les vraies observations futures, 80 géocroiseurs",
+ "preregistrement": "registry/prereg_honnetete_2026-12-09.json",
+ "sha256_resultats": "375ea6b4bc387c2bc50c031139870159d0722ff829af0fd216c721ba35c9adbd",
+ "regle": "moyenne sur les objets de la couverture pondérée par cellule, pour L = 4, 8 et 16 jours ; intervalles bootstrap sur les objets (4 000 tirages, graine 0) donnés pour information, la règle porte sur la moyenne",
+ "couverture": {
+  "formelle": {
+   "2": 0.623,
+   "4": 0.717,
+   "8": 0.774,
+   "16": 0.804,
+   "32": 0.87
+  },
+  "robuste": {
+   "2": 0.338,
+   "4": 0.456,
+   "8": 0.614,
+   "16": 0.657,
+   "32": 0.808
+  },
+  "objets": {
+   "2": 63,
+   "4": 49,
+   "8": 41,
+   "16": 53,
+   "32": 51
+  },
+  "ic95_bootstrap": {
+   "formelle_16": [
+    0.707,
+    0.891
+   ],
+   "robuste_16": [
+    0.542,
+    0.769
+   ],
+   "robuste_8": [
+    0.487,
+    0.746
+   ]
+  }
+ },
+ "H1": "TENUE : l'ellipse formelle est trop petite, 71,7 %, 77,4 % et 80,4 % à 4, 8 et 16 jours, toutes sous 85 %",
+ "H2": "RÉFUTÉE : l'ellipse robuste (sandwich par blocs station × nuit) couvre 45,6 %, 61,4 % et 65,7 %, hors de [85 ; 99] %. Elle fait PIRE que la formelle",
+ "observation_non_prevue": "exploratoire, non testée par la règle : le facteur robuste/formel est inférieur à 1 pour 70 % des ajustements et dépend du nombre de blocs. Moins de 5 blocs : facteur médian 0,20, couverture robuste 18,9 %. 5 à 9 : 0,65 et 45,9 %. 10 à 19 : 0,85 et 69,0 %. 20 et plus (29 ajustements) : 1,10 et 92,9 %. C'est le biais connu du sandwich non corrigé quand les blocs sont peu nombreux (Cameron et Miller 2015, J. Human Resources 50(2)) : la covariance robuste n'est fiable qu'à partir d'une vingtaine de blocs",
+ "suite": "préenregistrer sur un tirage neuf une correction pour petits nombres de blocs (jackknife par bloc, dit CR3) et une règle « formelle gonflée tant que blocs < 20 », comparées à la formelle",
+ "verdict": "l'incertitude annoncée par un ajustement classique est trop optimiste sur tout géocroiseur (H1). Le remède robuste ne marche que sur les arcs longs à nombreux blocs ; sur les arcs courts il aggrave l'excès de confiance (H2 réfutée)"
+}
