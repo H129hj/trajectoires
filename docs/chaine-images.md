@@ -143,3 +143,29 @@ seulement, et on prédit toutes les poses suivantes.
   l'ajustement (0,013″) ne veut rien dire, et la différence peut tenir à la chance. Il faut le refaire sur une dizaine
   d'objets, avec préenregistrement : comparaison appariée « nos pixels contre MPC » et bootstrap sur les objets.
 
+## Des pixels à l'orbite : réplication préenregistrée sur 10 objets (M28)
+
+`pipeline/43_replication_orbite_pixels.py`, puis `pipeline/46_reprise_orbite_pixels.py`. Préenregistrement, verdict,
+additif et résultat de reprise dans `registry/` (tags `prereg-orbite-pixels`, `verdict-orbite-pixels`,
+`additif-orbite-pixels-reprise`).
+
+| Objet | Issue | Nos pixels | MPC |
+|---|---|---|---|
+| Quintenmatsijs | suivi complet (6 positions à nous, 26 au MPC) | **117″** | 230″ |
+| Vaasa | suivi complet après reprise réseau | 33,5″ | **13,6″** |
+| 1995 UX5, 1989 KF, 2001 OV60, Boyan | 3 ou 4 positions ZTF dans la fenêtre de 7 jours (6 exigées) | — | — |
+| 1999 NN11, Sveta, Starr | ajustement numériquement instable (valeurs infinies) | — | — |
+| Davidvito | aucune racine de Gauss ne converge | — | — |
+
+- **Verdict :** H1 non concluante (2 objets retenus, 6 exigés). H2 tenue : nos mesures sont justes à 0,048″.
+- **Le défaut de protocole découvert, puis corrigé :** la règle ne distinguait pas panne réseau et échec de méthode.
+  La reprise, déclarée avant d'être lancée, montre que ce n'était pas le vrai goulot.
+- **Le vrai goulot :** ZTF ne repasse que quelques nuits par semaine. En 7 jours, la plupart des objets n'ont que 3 ou 4
+  poses. Notre chaîne, nourrie d'une seule station, n'a pas assez de positions. Quand elle en a juste assez, l'ajustement
+  diverge 4 fois sur 10.
+- **Ce que ça change :** Cindygraber était favorable (6 poses en 6 jours). Sur les 3 objets suivis jusqu'au bout, nos
+  pixels prédisent mieux 2 fois sur 3. C'est un indice, pas une preuve. La justesse des mesures, elle, se réplique.
+- **Suite :** fixer la fenêtre en nombre de poses plutôt qu'en jours, ou joindre nos positions à celles du MPC, avec un
+  nouveau préenregistrement. Rendre l'ajustement robuste aux arcs pauvres : un départ par la grille de la nuit unique
+  plutôt que par Gauss.
+

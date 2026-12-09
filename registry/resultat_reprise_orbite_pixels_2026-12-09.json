@@ -1,0 +1,29 @@
+{
+ "date_utc": "2026-12-09T18:02:58+00:00",
+ "objet": "Résultat de la reprise déclarée (additif_orbite_pixels_reprise) : nouvelle tentative des 5 pannes réseau",
+ "additif": "registry/additif_orbite_pixels_reprise_2026-12-09.json",
+ "verdict_inchange": "registry/verdict_orbite_pixels_2026-12-09.json",
+ "sha256_resultats": "3595dccf5470f75e373294eacfb5ec9d59be6a6e3ba9e0d7764a26845cd2e8e0",
+ "sha256_objets": {
+  "results/orbite_pixels/1507.json": "c783612d9995ba76d27d09aaa6b04d2c60356f9915bd10969d6989b6facbd377",
+  "results/orbite_pixels/17430.json": "a779fefa370231f46bbeabfe0c3ced47e05fa6435473f27bf4db49444c3497e0",
+  "results/orbite_pixels/3681.json": "641c7bcddeff93cee3c49c058f339e19df97b531efd2447cd013a06c35041c37",
+  "results/orbite_pixels/88333.json": "2df776785349f35e0d99abd89224451b970e138944b29caab66484ab390a2a73"
+ },
+ "reprise": {
+  "Vaasa": "suivi complet du premier coup : nos pixels 33,5″, MPC 13,6″ (le MPC fait mieux)",
+  "1989 KF": "3 positions à nous dans la fenêtre (6 exigées)",
+  "2001 OV60": "4 positions à nous",
+  "Boyan": "4 positions à nous",
+  "Starr": "échec de méthode : valeurs infinies ou NaN dans l'ajustement"
+ },
+ "objets_retenus": 2,
+ "H1": "NON CONCLUANTE : 2 objets retenus sur 10 (6 exigés) ; Quintenmatsijs en faveur de nos pixels (117″ contre 230″), Vaasa en faveur du MPC (33,5″ contre 13,6″)",
+ "H2": "TENUE : erreur médiane de nos mesures 0,048″ sur les 2 objets",
+ "bilan_des_10": {
+  "suivis_jusqu_a_la_prediction": 2,
+  "trop_peu_de_positions_ZTF_en_7_jours": 4,
+  "echecs_de_methode": 4
+ },
+ "lecture": "la panne réseau n'était pas le vrai goulot. Une fenêtre de 7 jours ne donne à ZTF que 3 ou 4 poses pour la plupart des objets (cadence de quelques nuits par semaine), sous le minimum de 6. Et l'ajustement sur si peu de positions échoue numériquement 4 fois sur 10. M25 ne se généralise pas tel quel : sur les 3 objets suivis jusqu'au bout (Cindygraber compris), nos pixels prédisent mieux 2 fois sur 3"
+}

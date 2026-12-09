@@ -34,6 +34,8 @@ Les cas particuliers ci-dessous, d'Apophis aux nuits de 3 h, sont des points de 
 
 Sources : `results/valide-sortie.txt`, `registry/apophis_2029_scelle.json`, `results/audit_yark2029.log`, `results/aveugle_O1_resultats.json`, `results/aveugle_O1bis_resultats.json` (médianes par fenêtre, deux tirages de 20 objets).
 
+**Remonter jusqu'aux pixels.** « Données brutes » peut aussi vouloir dire les images elles-mêmes. Nous avons donc mesuré nos propres positions sur les pixels de ZTF. Sur des champs jamais vus, elles sont deux fois plus justes que le catalogue livré par ZTF : 0,087″ contre 0,176″ (T12, `verdict-test-images`). Nourrie de ces positions, notre chaîne d'orbite a battu les positions du MPC sur un premier objet : 27″ contre 123″ à J+74 (M25). La réplication préenregistrée sur 10 objets ne tranche pas (T14, `verdict-orbite-pixels`, M28) : 2 objets seulement vont jusqu'à la prédiction, et chacun donne raison à un côté. La justesse de nos mesures se réplique (0,048″). Ce qui bloque est la cadence d'une seule station, trop peu de poses en 7 jours, et la fragilité de l'ajustement sur un arc pauvre.
+
 **Ce qui limite la prédiction, du plus fort au plus faible.**
 1. **La durée d'observation.** Une nuit mesure bien la direction de l'objet, très mal sa distance et sa vitesse radiale. À 3 h, ces deux inconnues restent libres ; à 24 h, la courbure du mouvement commence à les fixer.
 2. **Les erreurs réelles des télescopes.** Les mesures d'une même station, une même nuit, se trompent ensemble. En tenir compte multiplie l'incertitude de Yarkovsky par 3,55 et celle de 2029 par 5.

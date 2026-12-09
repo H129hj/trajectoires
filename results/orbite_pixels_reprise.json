@@ -1,0 +1,101 @@
+{
+ "additif": "registry/additif_orbite_pixels_reprise_2026-12-09.json",
+ "objets": [
+  {
+   "num": "35991",
+   "nom": "1999 NN11",
+   "exclu": "échec du suivi : Array must not contain infs or NaNs"
+  },
+  {
+   "num": "9213",
+   "nom": "1995 UX5",
+   "exclu": "4 positions à nous, 35 au MPC, 9 poses à prédire"
+  },
+  {
+   "num": "9569",
+   "nom": "Quintenmatsijs",
+   "V": 17.8,
+   "n_nous": 6,
+   "n_mpc": 26,
+   "stations_mpc": 6,
+   "poses_predites": 31,
+   "horizon_max_j": 70.88,
+   "err_pred_nous": 117.1379,
+   "err_pred_mpc": 230.3186,
+   "err_mesure_nous": 0.0483,
+   "mesures": 37
+  },
+  {
+   "num": "20345",
+   "nom": "Davidvito",
+   "exclu": "échec du suivi : aucune racine de Gauss ne converge"
+  },
+  {
+   "num": "4118",
+   "nom": "Sveta",
+   "exclu": "échec du suivi : Array must not contain infs or NaNs"
+  },
+  {
+   "num": "17430",
+   "nom": "1989 KF",
+   "exclu": "3 positions à nous, 23 au MPC, 22 poses à prédire",
+   "essais": [
+    "3 positions à nous, 23 au MPC, 22 poses à prédire"
+   ]
+  },
+  {
+   "num": "88333",
+   "nom": "2001 OV60",
+   "exclu": "4 positions à nous, 13 au MPC, 9 poses à prédire",
+   "essais": [
+    "4 positions à nous, 13 au MPC, 9 poses à prédire"
+   ]
+  },
+  {
+   "num": "3681",
+   "nom": "Boyan",
+   "exclu": "4 positions à nous, 23 au MPC, 29 poses à prédire",
+   "essais": [
+    "4 positions à nous, 23 au MPC, 29 poses à prédire"
+   ]
+  },
+  {
+   "num": "1507",
+   "nom": "Vaasa",
+   "V": 17.5,
+   "n_nous": 6,
+   "n_mpc": 25,
+   "stations_mpc": 5,
+   "poses_predites": 27,
+   "horizon_max_j": 69.8,
+   "err_pred_nous": 33.498,
+   "err_pred_mpc": 13.5991,
+   "err_mesure_nous": 0.0475,
+   "mesures": 33,
+   "essais": [
+    "suivi complet"
+   ]
+  },
+  {
+   "num": "4150",
+   "nom": "Starr",
+   "exclu": "échec du suivi : Array must not contain infs or NaNs",
+   "essais": [
+    "échec du suivi : Array must not contain infs or NaNs"
+   ]
+  }
+ ],
+ "objets_retenus": 2,
+ "wilcoxon_p_unilateral": NaN,
+ "rapport_median_nous_sur_mpc": 1.1192795433547207,
+ "ic95_log10_rapport": [
+  -0.29363157809399293,
+  0.3915087108908642
+ ],
+ "part_objets_nous_meilleurs": 0.5,
+ "err_mesure_mediane_nous": 0.0479,
+ "hypotheses": {
+  "H1": "non concluante (trop peu d'objets)",
+  "H2": "tenue"
+ }
+}
