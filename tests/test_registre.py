@@ -8,6 +8,7 @@ from trajectoires.chemins import REGISTRY
 SCEAUX = {
     "prereg_2026-12-09.json": "2c4022b473372853255dccf70be295ee69998a62d45a7a627731ccdd888bdc4d",
     "apophis_2029_scelle.json": "3d349597867c9ec2035dce0124bc782251912f93eef8b25a0af03f134ea5f2d4",
+    "verdict_O3_2026-12-09.json": "9337edacb3a3f96c66ce6e6ee71bdc053eaae37a09e2aa9f47a5d80d977a38ae",
 }
 
 

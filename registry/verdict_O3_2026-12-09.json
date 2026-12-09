@@ -1,0 +1,26 @@
+{
+ "consequence": "O1 n'est pas lancé comme résultat (règle du préenregistrement). Itération 4 seulement sur décision de l'équipe.",
+ "couverture_50": 0.653,
+ "couverture_95": 0.888,
+ "critere": "région à 50 % dans [40 ; 60] %, à 95 % dans [88 ; 99] %, sur les 32 cas (registry/prereg_2026-12-09.json)",
+ "date_utc": "2026-12-09T10:42:09+00:00",
+ "diagnostic": "σ mal estimé : vrai bruit 0,5″ ; σ fixé à 0,8″ quand ddl < 4 (10 cas sur 15 à 3 h), σ médian 1,43″ et jusqu'à 146391″ à 24 h (minimum de la grille manqué).",
+ "fichier_source": "results/synth_grille_resultats.json",
+ "n_cas": 32,
+ "n_cibles": 98,
+ "objectif": "O3 porte synthétique, méthode grille",
+ "par_strate": {
+  "24h": {
+   "c50": 0.765,
+   "c95": 0.882,
+   "n": 51
+  },
+  "3h": {
+   "c50": 0.532,
+   "c95": 0.894,
+   "n": 47
+  }
+ },
+ "sha256_source": "a03953346ff5aeb422a933be0cb332f0e2e1b7029a0b207f015effdba6ee3ca5",
+ "verdict": "réfuté : la région à 50 % couvre 65 %, hors de [40 ; 60]. La région à 95 % tient de justesse (88,8 %)."
+}
