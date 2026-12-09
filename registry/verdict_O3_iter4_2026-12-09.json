@@ -1,0 +1,33 @@
+{
+ "consequence": "O1 peut être lancé avec la méthode gelée par registry/prereg_iter4_2026-12-09.json.",
+ "couverture_50": 0.408,
+ "couverture_95": 0.939,
+ "critere": "région à 50 % dans [40 ; 60] %, à 95 % dans [88 ; 99] %, 32 cas (registry/prereg_iter4_2026-12-09.json)",
+ "date_utc": "2026-12-09T11:24:38+00:00",
+ "fichier_source": "results/synth_grille4_resultats.json",
+ "ic95_50": [
+  0.277,
+  0.544
+ ],
+ "ic95_95": [
+  0.86,
+  0.99
+ ],
+ "n_cas": 32,
+ "n_cibles": 98,
+ "objectif": "O3 porte synthétique, itération 4 (grille_adaptative)",
+ "par_strate": {
+  "24h": {
+   "c50": 0.412,
+   "c95": 0.902,
+   "n": 51
+  },
+  "3h": {
+   "c50": 0.404,
+   "c95": 0.979,
+   "n": 47
+  }
+ },
+ "sha256_source": "dc2f934c3acc1a5f17cef5acd29c41a2d81743459a6f17baed51e8b33371e630",
+ "verdict": "passée : 40,8 % à 50 % (au bord bas de [40 ; 60]) et 93,9 % à 95 %. Le cœur reste un peu étroit ; l'intervalle bootstrap à 50 % est large ([27,7 ; 54,4])."
+}
