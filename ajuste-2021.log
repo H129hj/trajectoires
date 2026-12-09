@@ -1,0 +1,24 @@
+observations optiques au sol lisibles : 8162 (2453079.6 -> 2459355.3)
+Gauss : [(np.float64(0.1336), np.float64(0.9823))] UA (distance, rayon)
+  arc déc. 2004 (ρ=0.134) it0: rms=203.032"  gardées 396/396  |dx|=6761262.9 km
+  arc déc. 2004 (ρ=0.134) it1: rms=102.546"  gardées 396/396  |dx|=1453682.6 km
+  arc déc. 2004 (ρ=0.134) it2: rms=10.220"  gardées 396/396  |dx|=173402.7 km
+  arc déc. 2004 (ρ=0.134) it3: rms=0.577"  gardées 396/396  |dx|=2195.1 km
+  arc déc. 2004 (ρ=0.134) it4: rms=0.554"  gardées 396/396  |dx|=4.1 km
+  arc déc. 2004 (ρ=0.134) it5: rms=0.554"  gardées 396/396  |dx|=0.8 km
+  arc -> JD 2453500.5 it0: rms=3.745"  gardées 913/913  |dx|=19497.9 km
+  arc -> JD 2453500.5 it1: rms=0.507"  gardées 913/913  |dx|=18.5 km
+  arc -> JD 2453500.5 it2: rms=0.473"  gardées 908/913  |dx|=17.6 km
+  arc -> JD 2453500.5 it3: rms=0.473"  gardées 908/913  |dx|=0.0 km
+  arc -> JD 2454500.5 it0: rms=0.505"  gardées 1403/1403  |dx|=28.6 km
+  arc -> JD 2454500.5 it1: rms=0.426"  gardées 1403/1403  |dx|=0.0 km
+  arc -> JD 2454500.5 it2: rms=0.400"  gardées 1398/1403  |dx|=2.5 km
+  arc -> JD 2454500.5 it3: rms=0.400"  gardées 1398/1403  |dx|=0.0 km
+  arc -> JD 2459215.5 it0: rms=1.431"  gardées 4651/4651  |dx|=9.4 km
+  arc -> JD 2459215.5 it1: rms=0.356"  gardées 4651/4651  |dx|=0.0 km
+  arc -> JD 2459215.5 it2: rms=0.335"  gardées 4640/4651  |dx|=1.0 km
+  arc -> JD 2459215.5 it3: rms=0.335"  gardées 4640/4651  |dx|=0.0 km
+état à JD 2453366.2153928704 (TDB) : [-6.78164093e-04  9.19053310e-01  3.41679749e-01 -1.65407497e-02
+  2.91400771e-03  6.58609117e-04]
+1σ position (km) : [7.68078343 3.29130302 4.00449528]
+rms 0.335" sur 4640 obs ; 24 s
