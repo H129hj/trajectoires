@@ -1,0 +1,53 @@
+{
+ "corrige": {
+  "registry/apophis_2029_scelle.json": {
+   "fichier_calcul": "results/audit_yark_cluster.log",
+   "lecture_corrigee": "le σ scellé (3,9 km) et le σ(A2) formel supposent des erreurs indépendantes. Erreurs groupées par station-nuit (sandwich) : σ(A2) = 2,589e-15 (3,55 fois le formel), A2/σ = 10,6 ; par station 8,9 σ ; écart au JPL 0,6 σ. σ(2029) robuste ≈ 20,7 km selon l'auditeur. Le sceau n'est pas modifié : il sera jugé par les mesures de 2029"
+  },
+  "registry/verdict_O1_2026-12-09.json": {
+   "strate_24h": {
+    "lecture_corrigee": "réfuté selon la règle ; 2 objets sur 9, 8 et 7 cibles : statistiquement peu concluant",
+    "lecture_scellee": "réfuté"
+   },
+   "strate_3h": {
+    "chiffres": {
+     "c50_J+1/2": 0.364,
+     "c50_J+30/60": 0.077,
+     "c50_toutes": 0.439,
+     "c95_J+1/2": 0.909,
+     "c95_J+30/60": 1.0
+    },
+    "lecture_corrigee": "non corroboré",
+    "lecture_scellee": "corroboré",
+    "motif": "le critère « région à 50 % dans [35 ; 65] % » ne disait pas s'il s'applique toutes cibles confondues ou par fenêtre d'horizon, alors que le critère à 95 % est écrit par fenêtre. La lecture toutes cibles (43,9 %) avait été retenue sans le déclarer. Par fenêtre : 36,4 % à J+1/2, 7,7 % à J+30/60 (1 cible sur 13). La région à 95 % à J+30/60 couvre 100 % mais son rayon atteint des milliers de minutes d'arc : non informative"
+   }
+  },
+  "registry/verdict_O3_iter4_2026-12-09.json": {
+   "lecture_corrigee": "passée de justesse (une cible au-dessus de la borne), banc non représentatif, flux aléatoire non apparié"
+  },
+  "registry/verdict_iter5_T5ab_2026-12-09.json": {
+   "lecture_corrigee": "auto-cohérence : b simulé = b supposé ; ne teste pas le réel"
+  },
+  "registry/verdict_yarkovsky_fin_arc_2026-12-09.json": {
+   "lecture_corrigee": "appui faible : test conçu après l'échec de la validation croisée, fenêtre qui coïncide avec la dérive des résidus vue par l'EDA"
+  }
+ },
+ "date_utc": "2026-12-09T12:36:49+00:00",
+ "empreintes": {
+  "pipeline/audit/o1.py": "1c4474315ce397fd23f6ee880684532d0f09de754767a420c0c9cce993decd8b",
+  "pipeline/audit/rang.py": "97b5e28999db07258851cffa123e90bc31c9b59953f6d8ade24d9f1f2227b50f",
+  "pipeline/audit/yark2.py": "825b0397f04cbfbedf17b793c6ca0026668380a212be0255318f0a5753f3f3b3",
+  "pipeline/audit/yark_cluster.py": "78534c0fba7d5156943a7bf6886b626168e6772c84364f0c39d75c3dd9cae15c",
+  "results/audit_o1.log": "f33ca5ccefee7d003d431a9ac6220d4bce6aa0d5e7e4412e3dc92aa18a6396d5",
+  "results/audit_rang.log": "0fa959e5bf5dcc42a753ad0685c94c76d07424bce99027fcc7047eb193b36554",
+  "results/audit_yark_cluster.log": "ae45fd21d7c2257d947b73bd5a00daaabb1e0c90f4447e923e1f38f5da4c3e30",
+  "results/aveugle_O1_resultats.json": "d17ca38fabc6a5d992d87b4a3e442cbf3dc2291463f1ae83a0b95764ba2d6c62"
+ },
+ "objet": "Additif d'audit : lecture corrigée de verdicts déjà scellés (aucun fichier scellé n'est réécrit)",
+ "regle_de_lecture_O1bis": {
+  "decision": "le critère T5c (identique à O1) sera lu PAR FENÊTRE pour les deux niveaux (50 % et 95 %), lecture la plus exigeante ; la lecture toutes cibles sera aussi publiée, comme information. Une région à 95 % de rayon médian supérieur à 600′ à une fenêtre est déclarée non informative à cette fenêtre",
+  "reserve": "toutes les couvertures restent sous la réserve de l'angle mort du rang isotrope (M12, results/audit_rang.log)",
+  "transparence": "additif écrit pendant qu'O1-bis tournait (pipeline/20) ; les lignes brutes de 2 objets (2025 SS1, 2025 TD12) ont été vues dans le journal avant ce scellement, aucune couverture agrégée n'a été calculée"
+ },
+ "source": "audit adversarial par un agent Opus indépendant, en lecture seule (docs/audit/2026-12-09.md) ; chiffres recalculés par l'équipe"
+}
